@@ -78,7 +78,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**Final Fight Anniversary Edition**](games/ffightae/README.md) (2022, by [Arcade Atavism](https://www.patreon.com/arcade_atavism)) | `ffightae_cps2`, made from your `ffight` and `sfa3` by [its installer](https://github.com/originalgrego/FinalFightAE-CPS2-Installer) | Arcade Atavism's CPS-2 remake of Final Fight: three players, QSound, a stage to start at, score attack, stage viewer |
 | [**Captain Commando**](games/captcomm/README.md) (1991, CPS-1) | `captcomm` (World 911202) | Beat-'em-up: four players, widescreen, a stage to start at, score attack, stage viewer |
 | [**The King of Dragons**](games/kod/README.md) (1991, CPS-1, early) | `kod` (World 910805) | Fantasy beat-'em-up: three players, or four with the port's own, five characters who level up, a stage to start at, score attack, stage viewer |
-| [**Mercs**](games/mercs/README.md) (1990, CPS-1, early) | `mercs` (World 900302), `mercsur1` (USA 900302), `mercsj` (Japan 900302) | Run-and-gun on an upright screen: three players, a mission to start at, score attack, stage and model viewers, free play, cheats |
+| [**Mercs**](games/mercs/README.md) (1990, CPS-1, early) | `mercs` (World 900302), `mercsur1` (USA 900302), `mercsj` (Japan 900302) | Run-and-gun on an upright screen: three players, or four with the port's own, a mission to start at, score attack, stage and model viewers, free play, cheats |
 | [**Saturday Night Slam Masters**](games/slammast/README.md) (1993, CPS-1, early) | `slammastu` (USA 930713) | Wrestling: up to four players, free play, cheats |
 | [**Muscle Bomber Duo**](games/mbombrd/README.md) (1993, CPS-1, early) | `mbombrd` (World 931206) | Wrestling, two against two: up to four players, widescreen, free play, cheats |
 | [**Ring of Destruction**](games/ringdest/README.md) (1994, CPS-2, early) | `ringdest` (Europe 940902) | Fighting: free play, cheats |
@@ -102,9 +102,9 @@ Each game's page has all it does, with pictures.
 
 [Alien vs. Predator](games/avsp/README.md#four-players), [Armored Warriors](games/armwar/README.md#four-players),
 [Cadillacs and Dinosaurs](games/dino/README.md#four-players) (`dino`), [Warriors of
-Fate](games/wof/README.md#four-players) and [The King of Dragons](games/kod/README.md#four-players) were made for three
-players; the port adds a fourth. Choose "Four, one chute" or "Four, a chute each" in the Board page's **Players**
-setting: the fourth has its own panel and "4P" cursor, credits and place in the high scores, and the enemies come as for
+Fate](games/wof/README.md#four-players), [The King of Dragons](games/kod/README.md#four-players) and
+[Mercs](games/mercs/README.md#four-players) were made for three players; the port adds a fourth. Choose "Four, one
+chute" or "Four, a chute each" (Mercs says "slot") in the Board page's **Players** setting: the fourth has its own panel and "4P" cursor, credits and place in the high scores, and the enemies come as for
 three.
 
 ## Training mode

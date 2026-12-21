@@ -4,6 +4,7 @@
 // Mercs: the game's own features (free play, the cheats), and what it has of the toolkit's (title.cpp, modes.cpp,
 // music.cpp).
 #include "beat.h"
+#include "four.h"
 #include "game.h"
 #include "lift.h"
 #include "machine.h"
@@ -19,6 +20,7 @@ void ModesBeforeFrame(Machine &machine);
 void ModesFrame(Machine &machine);
 void ModesState(Archive &ar);
 void RegisterModes();
+void SetFourPlayers(bool four); // four.cpp
 void TitleFrame(Machine &machine);
 void TitleState(Archive &ar);
 void RegisterTitle();
@@ -31,15 +33,17 @@ namespace {
     constexpr uint32_t kBootFrames = 240; // (the board's start: its settings are worked out by frame 200)
 
     // How many play, and on how many coin slots (bank B: bit 3 three slots, bit 4 three players), by the Players choice:
-    // As the board is set, Two one slot, Three one slot, Three a slot each. (Two on three slots is not a setting: the
-    // board stops at an error.)
-    enum { kPlayersAsSet, kTwo, kThreeOneSlot, kThreeSlots };
+    // As the board is set, Two one slot, Three one slot, Three a slot each, Four one slot, Four a slot each. (Two on
+    // three slots is not a setting: the board stops at an error.) Four is the port's own (four.cpp): three's switches,
+    // and a fourth.
+    enum { kPlayersAsSet, kTwo, kThreeOneSlot, kThreeSlots, kFourOneSlot, kFourSlots };
     void PlayersFrame(Machine &machine) {
         const int players = ChoicesLeftOut() ? kPlayersAsSet : FeatureValue("board_player_mode");
+        SetFourPlayers(players >= kFourOneSlot);
         if (players == kPlayersAsSet) {
             return;
         }
-        static constexpr uint8_t kSwitches[] = {0, 0x00, 0x10, 0x18};
+        static constexpr uint8_t kSwitches[] = {0, 0x00, 0x10, 0x18, 0x10, 0x18};
         machine.dip[1] = static_cast<uint8_t>((machine.dip[1] & ~0x18) | kSwitches[players]);
     }
 
@@ -58,6 +62,9 @@ namespace {
                 SetRam8(credits, 1);
             }
         }
+        if (four::g_four && (machine.players[3] & kStart) && Ram8(four::SlotOf4() + 7) == 0) {
+            SetRam8(four::SlotOf4() + 7, 1);
+        }
     }
 
     // 0059DC: a hit is about to come off a record's health (d0 from it): a player's, with infinite health or in the
@@ -74,12 +81,16 @@ namespace {
                 return false;
             }
         }
+        if (four::IsFourth(record)) {
+            c.d[0] &= ~0xFFu;
+        }
         return false;
     }
 
     // 0020E4: a game has just been set to begin, its stage cleared: the stage chosen put in (the viewer's, or Start at
     // mission's)
     bool GameBegins(M68K &) {
+        four::NewGame4();
         if (beat::Viewing()) {
             SetRam8(kStage, static_cast<uint8_t>(beat::ViewedStage())); // (the viewer's)
             return false;
@@ -104,11 +115,12 @@ namespace {
     }
 
     void Cheats() {
-        for (int n = 0; n < kPlayers; n++) {
-            if (Ram8(kPlayerState + n) != kStatePlaying) {
+        for (int n = 0; n < kPlayers + 1; n++) {
+            const bool fourth = n == kPlayers;
+            if (fourth ? !four::g_four || Ram8(four::kState4) != kStatePlaying : Ram8(kPlayerState + n) != kStatePlaying) {
                 continue;
             }
-            const uint32_t player = Player(n);
+            const uint32_t player = fourth ? four::kFourth : Player(n);
             if (FeatureOn("infinite_health") && Ram8(player + kHealth) < Ram8(player + kHealthMost)) {
                 SetRam8(player + kHealth, Ram8(player + kHealthMost));
             }
@@ -131,6 +143,7 @@ namespace {
     void Frame(Machine &machine) {
         ModesFrame(machine);
         TitleFrame(machine);
+        four::Colours();
     }
 } // namespace
 
@@ -138,15 +151,15 @@ void RegisterGame() {
     Game &g = TheGame();
     g.vertical = true; // (the monitor stood on end: the port shows the picture upright)
     // Players in the match, on the host's Online page: as many as the Board page's Players seats (as set: three)
-    g.coopMost = 3;
+    g.coopMost = 4;
     g.coopPlayers = [] {
         const int mode = ChoicesLeftOut() ? kPlayersAsSet : FeatureValue("board_player_mode");
-        return mode == kTwo ? 2 : 3;
+        return mode >= kFourOneSlot ? 4 : mode == kTwo ? 2 : 3;
     };
     g.features.push_back({"board_player_mode", "Board", "Players",
                           "How many can play at once, and whether they share one coin slot or have one each. A new board: "
-                          "three, a slot each. Takes effect after Reset.",
-                          0, {"As the board is set", "Two, one slot", "Three, one slot", "Three, a slot each"}});
+                          "three, a slot each. Four is the port's own: a fourth Merc, in green. Takes effect after Reset.",
+                          0, {"As the board is set", "Two, one slot", "Three, one slot", "Three, a slot each", "Four, one slot", "Four, a slot each"}});
     g.features.push_back({"free_play", "Game", "Free play", "Start works without a coin (the board has no free play: Start gives a credit).",
                           kFeatureEnhanced});
     RegisterTitle();
@@ -160,6 +173,15 @@ void RegisterGame() {
     AddHook(kGameBegins, "GameBegins", GameBegins);
     AddHook(kClockCount, "ClockCount", ClockCount);
     RegisterModes();
+    four::RegisterPlay();
+    four::RegisterTargets();
+    four::RegisterOwn();
+    four::RegisterOver();
+    four::RegisterMission();
+    four::RegisterWorld();
+    four::RegisterRank();
+    four::RegisterSeat();
+    four::RegisterIntro();
     RegisterMusic(g);
 
     g.beforeFrame = BeforeFrame;

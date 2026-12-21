@@ -5,12 +5,12 @@
 
 An unofficial native PC port of the arcade game *Mercs* (Capcom, 1990, CPS-1 board; *Senjou no Ookami II* in Japan)
 for macOS, Linux (Steam Deck included) and Windows, made by static recompilation: a vertical run-and-gun for up to
-three players, with free play, cheats, a mission to start at, a score attack, attract mode choices and viewers for its
-missions and its three Mercs, on its upright screen.
+three players, or four with the port's own fourth, with free play, cheats, a mission to start at, a score attack,
+attract mode choices and viewers for its missions and its three Mercs, on its upright screen.
 
-> **Early.** The game plays from its start through its first missions, with one player and with three, and its code is
-> checked frame by frame against the interpreter, but it has been played on few machines and controllers yet, and not
-> to its ending. Expect rough edges, and please [report what you find](#feedback-and-contributing).
+> **Early.** The game has been played through with the fourth player, and its code is checked frame by frame against the
+> interpreter, but it has been played on few machines and controllers yet. Expect rough edges, and please [report what
+> you find](#feedback-and-contributing).
 
 **No game files are included.** You need your own copy of the game: the arcade ROM set `mercs` (World, 900302), from a
 board you own. This project cannot help you get one.
@@ -27,7 +27,8 @@ The game's 68000 program is translated ahead of time into C++ and compiled into 
 program; what the program expects of the board is code written for this project, not an emulator.
 
 - **Three players at once**, as the board has them, each with a keyboard layout or a gamepad of their own: three
-  Mercs sent to free the former President, through seven missions on foot and in the vehicles they find.
+  Mercs sent to free the former President, through seven missions on foot and in the vehicles they find. Or
+  **four**, with a fourth Merc of the port's own ([below](#four-players)).
 - **The upright screen**: the board's monitor stood on end, and the port shows its picture standing up.
 - Plays with a keyboard, a gamepad or an arcade stick; every key and button can be changed, for each player, in the
   launcher, where the buttons are called what the game calls them: **Shoot** and **Mega Crash**.
@@ -56,7 +57,7 @@ program; what the program expects of the board is code written for this project,
   coins to start), each as the board is set unless you choose; or the game's own test menu from the in-game menu.
 - **The ranking kept**: the board forgets its ranking at power off; the port keeps it in your saves folder.
 - **Straight to the title**: at a start or a reset, the board's start, the warning and the story run unseen.
-- **Online**: two or three players on their own machines (or two at one), with rollback.
+- **Online**: two, three or four players on their own machines (or two at one), with rollback.
 - The picture your way (Display page): sharp, whole pixels or smooth; 4:3, square pixels or the whole screen; and
   the window's size. Run-ahead takes a frame or two of input lag away.
 - Your ROM set is only ever read. Settings, save states and the board's settings go in your own user folder, or
@@ -66,6 +67,34 @@ program; what the program expects of the board is code written for this project,
 
 ![The model viewer: Joseph Gibson walking, large](../../docs/screenshots/mercs/model-viewer.png)
 
+## Four players
+
+Mercs is a three-player game. The port adds a fourth player of its own, which the board's program does not have.
+
+- The Board page's **Players** setting has "Four, a slot each" and "Four, one slot".
+- The fourth is Charlie Nash: Joseph Gibson, player 1's Merc, in green. It joins with Start at the screen before a game
+  (where the credits show four, and "1P,2P,3P OR 4P PUSH START") or at any time in a mission, and can start a game
+  alone.
+- Four equal panels: the score over the portrait at the top, the Mega Crashes and health at the bottom, the fourth's
+  at the right with its portrait turned to face the others. The words (PUSH START, INSERT COIN, CONTINUE, GAME OVER,
+  NAME) are the game's own letters, a word a line, to fit a quarter of the upright screen.
+- Its own coin slot, credits, continue countdown and game over; the game ends when the last of the four is out, and
+  the fourth's name goes in the ranking as the others' do.
+- Enemies go for the fourth as for the others, its shots and its Mega Crash score for it, and the four keep each
+  other from walking through one another.
+- At a mission's end: its column in the tally, with the time's bonus, its Mega Crash bonus and its vitality; its place
+  beside the others at the next mission; and, when it has the most health left, the picture after the boss is its own
+  (player 1's Merc turned, in green). In the ending it walks to the plane with the other three.
+- The story's fourth Merc: after Thomas Clarke's card, Charlie Nash's: Joseph Gibson's card turned left to right,
+  portrait and background, the portrait in green, his name in the cards' red letters.
+- Vehicles: the jeep keeps its three seats (the fourth walks alongside); the tank has a fourth, at the back between
+  its two side riders, with its own ENTER mark: with three aboard, the fourth boards it as they did. The one-seat ones
+  go to whoever gets there first.
+- Online too: with Players in the match at 4 on the host's Online page, a match is for four people, one or two at each
+  machine ([how](../../docs/ONLINE.md)).
+
+![Four players in mission 1](../../docs/screenshots/mercs/four-players.png)
+
 ## What you need
 
 - The ROM set `mercs` (*Mercs*, World 900302): `mercs.zip` or a folder with the set's files. The launcher checks every
@@ -73,7 +102,7 @@ program; what the program expects of the board is code written for this project,
   Japanese one (`mercsj`, *Senjou no Ookami II*) play too: their program is this one's but for the region. The later
   USA revision (`mercsu`, 900608) is another program to the port, and will not do yet.
 - One of: macOS 13 or later (Apple silicon or Intel); Linux x86_64 or SteamOS; Windows 10 or 11, 64-bit.
-- For three players: three gamepads, or keys chosen for the other players on the Controllers page.
+- For three or four players: a gamepad each, or keys chosen for the other players on the Controllers page.
 
 ## Playing
 
