@@ -23,6 +23,7 @@ void TitleFrame(Machine &machine);
 void TitleState(Archive &ar);
 void RegisterTitle();
 void RegisterMusic(Game &g);
+bool ViewerClockStill(); // viewer.cpp
 
 namespace {
     using namespace mercs;
@@ -59,9 +60,11 @@ namespace {
         }
     }
 
-    // 0059DC: a hit is about to come off a record's health (d0 from it): a player's, with infinite health, is spared
+    // 0059DC: a hit is about to come off a record's health (d0 from it): a player's, with infinite health or in the
+    // viewers, is spared
     bool Damage(M68K &c) {
-        if (ChoicesLeftOut() || !FeatureOn("infinite_health")) {
+        const bool viewing = beat::Viewing() && !beat::Starting();
+        if (!viewing && (ChoicesLeftOut() || !FeatureOn("infinite_health"))) {
             return false;
         }
         const uint32_t record = c.a[1] & 0xFFFFFF;
@@ -74,8 +77,13 @@ namespace {
         return false;
     }
 
-    // 0020E4: a game has just been set to begin, its stage cleared: the stage chosen put in
+    // 0020E4: a game has just been set to begin, its stage cleared: the stage chosen put in (the viewer's, or Start at
+    // mission's)
     bool GameBegins(M68K &) {
+        if (beat::Viewing()) {
+            SetRam8(kStage, static_cast<uint8_t>(beat::ViewedStage())); // (the viewer's)
+            return false;
+        }
         if (ChoicesLeftOut()) {
             return false;
         }
@@ -86,9 +94,9 @@ namespace {
         return false;
     }
 
-    // 003A40: the clock is about to be counted down a second: with infinite time, it is not
+    // 003A40: the clock is about to be counted down a second: with infinite time (or in the viewers), it is not
     bool ClockCount(M68K &c) {
-        if (ChoicesLeftOut() || !FeatureOn("infinite_time")) {
+        if (!ViewerClockStill() && (ChoicesLeftOut() || !FeatureOn("infinite_time"))) {
             return false;
         }
         c.pc = kClockCounted;

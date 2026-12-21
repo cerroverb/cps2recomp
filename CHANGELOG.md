@@ -6,8 +6,15 @@
   1990 vertical run-and-gun for up to three players at one machine or online, on its upright screen. Free play (the
   board has none: Start gives a credit), straight to the title, a mission to start at, cheats (infinite health, infinite
   Mega Crash, infinite time), score attack, attract mode (all of it, or only the title, the demonstrations, the story or
-  the ranking), the custom soundtrack, the ranking kept from one play to the next, and the board's settings on the Board
-  page (players and coin slots, difficulty, continue, demo sound, two coins to start).
+  the ranking), a stage viewer (each mission up to its boss) and a model viewer (Joseph Gibson, Thomas Clarke and Howard
+  Powell, walking, aiming and more), the custom soundtrack, the ranking kept from one play to the next, and the board's
+  settings on the Board page (players and coin slots, difficulty, continue, demo sound, two coins to start).
+- **The stage viewer, one way** (`beat.h`'s `oneWay`): for a game that only ever scrolls on (Mercs draws the rows
+  coming in ahead, and its stages' own scrolling is not undone going back), the viewer goes along the way only and at
+  its end begins the stage again. In a vertical game, up and down move it along the way too (up goes on).
+- **The model viewer's larger sizes** (`beat.h`'s `largeLift`): how far above its feet they centre the character, 48 as
+  before; 0 centres it on the place the game's sources give, for a small character or a vertical game's, whose picture
+  lies on its side.
 - **The King of Dragons** (early; `games/kod`, set `kod`, World 910805, and `kodj`, Japan 910805): Capcom's 1991
   fantasy beat-'em-up on the classic CPS-1, for up to three players at one machine or online, or four with the port's own
   fourth player (the Board page's Players: its panel among four of 12 columns, the title's four chutes), with the Elf,

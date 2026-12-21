@@ -5,8 +5,8 @@
 
 An unofficial native PC port of the arcade game *Mercs* (Capcom, 1990, CPS-1 board; *Senjou no Ookami II* in Japan)
 for macOS, Linux (Steam Deck included) and Windows, made by static recompilation: a vertical run-and-gun for up to
-three players, with free play, cheats, a mission to start at, a score attack and attract mode choices, on its upright
-screen.
+three players, with free play, cheats, a mission to start at, a score attack, attract mode choices and viewers for its
+missions and its three Mercs, on its upright screen.
 
 > **Early.** The game plays from its start through its first missions, with one player and with three, and its code is
 > checked frame by frame against the interpreter, but it has been played on few machines and controllers yet, and not
@@ -42,6 +42,11 @@ program; what the program expects of the board is code written for this project,
     demonstrations, only the story and the three Mercs, or only the ranking.
   - **Score attack**: one player and one credit from the start, no continue and no cheats, for the best score, which
     is kept.
+  - **Stage viewer**: a mission with nobody in it, from its start up to its boss, by itself at the speed you choose
+    or with the stick (up goes on). The game only ever scrolls on, so the viewer does too, and begins the mission again
+    at the boss.
+  - **Model viewer**: Joseph Gibson, Thomas Clarke or Howard Powell by himself, at any size, on the mission chosen or
+    on white or black, moved with player 1's controls or going through his animations (walking, aiming and more).
 - **Custom soundtrack**: your own music files in place of the board's music ([how](../../docs/SOUNDTRACK.md)); the
   game names its pieces in `songs.txt`.
 - **Rapid fire**: a button held down is pressed again and again, for the first button (Shoot) or for both.
@@ -58,6 +63,8 @@ program; what the program expects of the board is code written for this project,
   beside the launcher in [portable mode](../../docs/LAUNCHER.md#portable-mode).
 
 ![Three players in mission 1](../../docs/screenshots/mercs/three-players.png)
+
+![The model viewer: Joseph Gibson walking, large](../../docs/screenshots/mercs/model-viewer.png)
 
 ## What you need
 

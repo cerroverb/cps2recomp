@@ -59,8 +59,31 @@
 - **Sound**: the sound program's table of songs is at 1002 after a byte of their number (0x5A); its music is songs
   00-12, the sound effects from 22. The show's demonstrations play 02 and 03.
 
+- **The camera**: the second scroll screen's record at A5-6F30 (FF10D0): its place across (up the upright picture) and
+  up and down (across it) as 16.16 longs, and its speeds (+10, +12: 0x100 a pixel a frame). Its routine (023EF2, every
+  frame from 004438) works the speeds out from the players, at most 3 pixels a frame and only the ways the stage allows
+  (A5-6F18), then from 024186 adds them, runs the stage's own scrolling (by A5-7117: the third screen's, which in
+  mission 1's canyon runs 0x180 ahead and moves half as much across) and keeps the place within the stage. 004E50 draws
+  a row of the second screen as the camera crosses 16 pixels (the row behind when it goes back, unless A5-70FD); 004ED8
+  the third's.
+- **The stage viewer**: a game begun unseen at the mission (the stage put in at 0020E4), then the camera's speeds the
+  viewer's at 023EF2. The game only ever scrolls on, and its stages' own scrolling is not undone going back (mission 1's
+  third screen stays ahead): the viewer goes one way (beat.h's `oneWay`) and begins the mission again at its boss. Up
+  and down move it too (a vertical game's way goes up its picture). The ways are the camera's places playing each
+  mission to its boss; mission 7, the airfield, keeps the game's camera.
+- **The Mercs' animations**: a player's +74 is the address of three tables (each player's own, the same pictures in his
+  colours 0, 1, 2): walking (rows of eight frames, a direction each, a row a step, FFFF after), aiming (sixteen frames)
+  and two more animations (FFFF after each). A frame is three words: its time (low byte), the picture (+0C, from tile
+  2600) and the attributes (+0A: the block and colours). 0243D2 steps them (+22 the direction, +2A the step, +23 the
+  time left); 005BD4 draws each object as one block from +2, +6 less half its size, and 02461A lists it unless +40's bit
+  0 (a flicker); +27 draws it in colours 1F (a flash). Player 1 is Joseph Gibson (the headset on the panel), player 2
+  Thomas Clarke, player 3 Howard Powell (the sunglasses).
+- **The model viewer**: the Merc chosen's tables in player 1's record, his frames held by passing 0243D2, no flash or
+  flicker; his object told by a frame's picture and block in his colours. The board's picture lies on its side, so the
+  larger sizes centre him on his middle (beat.h's `largeLift` 0), not above his feet.
+
 ## Not done yet
 
-- **Stage viewer and model viewer**: the camera and the Mercs' animations are not found yet.
+- **The model viewer's other animations**: the vehicles' (+78) and the falls' (+7C) tables are not listed yet.
 - **The music's names**: only the songs heard in the first missions are named; the others are named by number.
 - **mercsu** (USA 900608): another program; a port of its own, or its differences, are still to be made.
