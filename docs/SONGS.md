@@ -21,6 +21,7 @@ no name for yet by number.
 - [Marvel Super Heroes](#marvel-super-heroes) (22)
 - [Marvel Super Heroes vs. Street Fighter](#marvel-super-heroes-vs-street-fighter) (29)
 - [Marvel vs. Capcom](#marvel-vs-capcom) (28)
+- [Mercs](#mercs) (19)
 - [Night Warriors](#night-warriors) (24)
 - [Progear](#progear) (10)
 - [Progear Japan](#progear-japan) (10)
@@ -439,6 +440,30 @@ no name for yet by number.
 | `staff_roll` | `1D` | Staff roll |
 | `game_over` | `0A` | Game over |
 | `rankings` | `2F` | The rankings |
+
+## Mercs
+
+| File name | Number | What it is |
+|---|---|---|
+| `mission_1` | `02` | Mission 1 |
+| `mission_2` | `03` | Mission 2 |
+| `mission_3` | `04` | Mission 3 |
+| `mission_4` | `05` | Mission 4 |
+| `mission_5` | `06` | Mission 5 |
+| `mission_6` | `07` | Mission 6 |
+| `mission_7` | `0F` | Mission 7 (and Mission 3's last part) |
+| `boss` | `08` | Boss |
+| `boss_2` | `09` | Boss 2 |
+| `mission_clear` | `0E` | Mission Clear (played once) |
+| `game_over` | `0D` | Game Over (played once) |
+| `best_fighters` | `0A` | Best Fighters |
+| `theme_00` | `00` | Theme 00 |
+| `theme_01` | `01` | Theme 01 |
+| `theme_0b` | `0B` | Theme 0B |
+| `theme_0c` | `0C` | Theme 0C |
+| `theme_10` | `10` | Theme 10 |
+| `theme_11` | `11` | Theme 11 |
+| `theme_12` | `12` | Theme 12 |
 
 ## Night Warriors
 

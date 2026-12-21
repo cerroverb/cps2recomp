@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Mercs** (early; `games/mercs`, set `mercs`, World 900302, and `mercsur1` and `mercsj`, USA and Japan 900302): Capcom's
+  1990 vertical run-and-gun for up to three players at one machine or online, on its upright screen. Free play (the
+  board has none: Start gives a credit), straight to the title, a mission to start at, cheats (infinite health, infinite
+  Mega Crash, infinite time), score attack, attract mode (all of it, or only the title, the demonstrations, the story or
+  the ranking), the custom soundtrack, the ranking kept from one play to the next, and the board's settings on the Board
+  page (players and coin slots, difficulty, continue, demo sound, two coins to start).
 - **The King of Dragons** (early; `games/kod`, set `kod`, World 910805, and `kodj`, Japan 910805): Capcom's 1991
   fantasy beat-'em-up on the classic CPS-1, for up to three players at one machine or online, or four with the port's own
   fourth player (the Board page's Players: its panel among four of 12 columns, the title's four chutes), with the Elf,
