@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- **Eco Fighters** (early; `games/ecofghtr`, set `ecofghtru`, USA 940215): Capcom's horizontal shoot-'em-up of 1994 on the
+  CPS-2, for two players at one machine or online, whose ships turn a weapon on an arm all the way round. Free play (the
+  board's own), straight to the title, a start at any of the seven stages, cheats (infinite ships, the arm at its highest
+  level, enemies who fall in one hit, invincibility for each player), training mode at any stage or its boss with the arm
+  you choose, the hit boxes of the ships, the enemies and their shots, score attack, caravan, boss rush, the stage viewer,
+  attract mode (all of it, or only the story, the title, the demonstrations, the arms or the high scores), the custom
+  soundtrack with every song named, the high scores kept from one play to the next and the board's settings on the Board
+  page.
 - **X-Men: Children of the Atom: Juggernaut, Magneto and Akuma on the character screen** (Hidden characters, Game page:
   **Beside the grid**). They have a row of their own under the grid, with their faces, pictures and names: move down to
   it and press any button, no code. Start held with a punch still works, and is what the choice **Hold Start** (On, before)
