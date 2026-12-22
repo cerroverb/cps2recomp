@@ -28,7 +28,7 @@ has all it does, with pictures.
 ### CPS-1 games
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Title&nbsp;screen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Game | ROM set | Notes |
-| --- | --- | --- | --- |
+| :---: | --- | --- | --- |
 | <a href="games/1941/README.md"><img src="docs/screenshots/1941/title.png" height="120" alt="The title screen: 1941: Counter Attack"></a> | [**1941: Counter Attack**](games/1941/README.md) (1990) | `1941u` (USA 900227) | Capcom's vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
 | <a href="games/dino/README.md"><img src="docs/screenshots/dino/title.png" width="160" alt="The title screen: Cadillacs and Dinosaurs"></a> | [**Cadillacs and Dinosaurs**](games/dino/README.md) (1993) | `dino` (World 930201), [`dinoj`](games/dinoj/README.md) (Japan 930201) | Beat-'em-up: three players, or four with the port's own in `dino`, a stage to start at, score attack |
 | <a href="games/captcomm/README.md"><img src="docs/screenshots/captcomm/title.png" width="160" alt="The title screen: Captain Commando"></a> | [**Captain Commando**](games/captcomm/README.md) (1991) | `captcomm` (World 911202) | Beat-'em-up: four players, widescreen, a stage to start at, score attack, stage viewer |
@@ -50,9 +50,9 @@ has all it does, with pictures.
 ### CPS-2 games
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Title&nbsp;screen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Game | ROM set | Notes |
-| --- | --- | --- | --- |
+| :---: | --- | --- | --- |
 | <a href="games/1944/README.md"><img src="docs/screenshots/1944/title.png" width="160" alt="The title screen: 1944: The Loop Master"></a> | [**1944: The Loop Master**](games/1944/README.md) (2000) | `1944u` (USA 000620) | Raizing's vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush, all sixteen stages |
-| <a href="games/x19xx/README.md"><img src="docs/screenshots/x19xx/title.png" height="120" alt="The title screen: 19XX: The War Against Destiny"></a> | [**19XX: The War Against Destiny**](games/x19xx/README.md) (1995) | `19xxu` (USA 951207) | Vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
+| <a href="games/x19xx/README.md"><img src="docs/screenshots/x19xx/title-screen.png" height="120" alt="The title screen: 19XX: The War Against Destiny"></a> | [**19XX: The War Against Destiny**](games/x19xx/README.md) (1995) | `19xxu` (USA 951207) | Vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
 | <a href="games/avsp/README.md"><img src="docs/screenshots/avsp/title.png" width="160" alt="The title screen: Alien vs. Predator"></a> | [**Alien vs. Predator**](games/avsp/README.md) (1994) | `avspu` (USA 940520) | Beat-'em-up: three players, or four with the port's own, a stage to start at, score attack |
 | <a href="games/armwar/README.md"><img src="docs/screenshots/armwar/title.png" width="160" height="120" alt="The title screen: Armored Warriors"></a> | [**Armored Warriors**](games/armwar/README.md) (1994) | `armwar` (Europe 941024) | Mech beat-'em-up: three players, or four with the port's own, a stage to start at, score attack, stage and model viewers, free play, cheats |
 | <a href="games/csclub/README.md"><img src="docs/screenshots/csclub/title-all.png" width="160" alt="The title screen: Capcom Sports Club"></a> | [**Capcom Sports Club**](games/csclub/README.md) (1997) | `csclub` (Europe 971017) | Soccer, basketball and tennis, or one alone (Kick Stars, Smash Stars, Dunk Stars); soccer co-op and golden goal, extra and secret teams; widescreen, cheats |
