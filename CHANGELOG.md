@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **Mercs** (early; `games/mercs`, set `mercs`, World 900302, and `mercsur1` and `mercsj`, USA and Japan 900302): Capcom's
+- **Mercs** (`games/mercs`, set `mercs`, World 900302, and `mercsur1` and `mercsj`, USA and Japan 900302): Capcom's
   1990 vertical run-and-gun for up to three players at one machine or online, or four with the port's own fourth player,
   on its upright screen. Free play (the board has none: Start gives a credit), straight to the title, a mission to start
   at, cheats (infinite health, infinite Mega Crash, infinite time), score attack, attract mode (all of it, or only the

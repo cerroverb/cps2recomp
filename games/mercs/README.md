@@ -8,10 +8,6 @@ for macOS, Linux (Steam Deck included) and Windows, made by static recompilation
 three players, or four with the port's own fourth, with free play, cheats, a mission to start at, a score attack,
 attract mode choices and viewers for its missions and its three Mercs, on its upright screen.
 
-> **Early.** The game has been played through with the fourth player, and its code is checked frame by frame against the
-> interpreter, but it has been played on few machines and controllers yet. Expect rough edges, and please [report what
-> you find](#feedback-and-contributing).
-
 **No game files are included.** You need your own copy of the game: the arcade ROM set `mercs` (World, 900302), from a
 board you own. This project cannot help you get one.
 
