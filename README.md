@@ -64,6 +64,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**Armored Warriors**](games/armwar/README.md) (1994) | `armwar` (Europe 941024) | Mech beat-'em-up: three players, or four with the port's own, a stage to start at, score attack, stage and model viewers, free play, cheats |
 | [**Dungeons & Dragons: Tower of Doom**](games/ddtod/README.md) (1993, early) | `ddtod` (Europe 940412) | Fantasy beat-'em-up: four players with four buttons each, four characters who level up, the shops and the map's choices, five languages, score attack, free play, cheats |
 | [**Dungeons & Dragons: Shadow over Mystara**](games/ddsom/README.md) (1996, early) | `ddsomu` (USA 960619) | Fantasy beat-'em-up: four players with four buttons each, six characters who level up and cast spells, score attack, free play, cheats |
+| [**Battle Circuit**](games/batcir/README.md) (1997, early) | `batcir` (Europe 970319) | Beat-'em-up: four players, five bounty hunters and the shop's upgrades, score attack, free play, cheats |
 | [**Street Fighter II: The World Warrior**](games/sf2/README.md) (1991, CPS-1) | `sf2` (World 910522) | The first, eight characters to choose; on the classic CPS-1 |
 | [**Street Fighter II: Champion Edition**](games/sf2ce/README.md) (1992, CPS-1) | `sf2ce` (World 920513) | The bosses playable, mirror matches; on the classic CPS-1 |
 | [**Street Fighter II: Champion Edition (Japan)**](games/sf2cej/README.md) (1992, CPS-1) | `sf2cejb` (Japan 920513), [`sf2cejc`](games/sf2cejc/README.md) (Japan 920803) | The Japanese board's own program: Japanese names and quotes, versus on 1 credit |
@@ -75,6 +76,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**The Punisher**](games/punisher/README.md) (1993, CPS-1) | `punisheru` (USA 930422), [`punisherj`](games/punisherj/README.md) (Japan 930422) | Beat-'em-up: two players, a stage to start at, score attack |
 | [**Warriors of Fate**](games/wof/README.md) (1992, CPS-1) | `wof` (World 921031) | Beat-'em-up: three players, or four with the port's own, widescreen, a round to start at, score attack, stage viewer |
 | [**Final Fight**](games/ffight/README.md) (1989, CPS-1) | `ffight` (World, set 1) | Beat-'em-up: two players, a stage to start at, score attack, stage viewer |
+| [**Ultra Final Fighter**](games/ffightsf2/README.md) (CPS-1 mod) | `ffightsf2`, made from your `ffight` and `usf2u` by the [Super Final Fighter](https://github.com/TimeLincoln/super-final-fighter) ROM builder | Final Fight with the cast of Ultra Street Fighter II's backport: their moves, supers and endings, a block, a character select. Two more versions, from your `ssf2t` or `ssf2`: **Super Final Fighter Turbo** (`ffightst`) and **Super Final Fighter** (`ffights2`) |
 | [**Final Fight Anniversary Edition**](games/ffightae/README.md) (2022, by [Arcade Atavism](https://www.patreon.com/arcade_atavism)) | `ffightae_cps2`, made from your `ffight` and `sfa3` by [its installer](https://github.com/originalgrego/FinalFightAE-CPS2-Installer) | Arcade Atavism's CPS-2 remake of Final Fight: three players, QSound, a stage to start at, score attack, stage viewer |
 | [**Captain Commando**](games/captcomm/README.md) (1991, CPS-1) | `captcomm` (World 911202) | Beat-'em-up: four players, widescreen, a stage to start at, score attack, stage viewer |
 | [**The King of Dragons**](games/kod/README.md) (1991, CPS-1, early) | `kod` (World 910805) | Fantasy beat-'em-up: three players, or four with the port's own, five characters who level up, a stage to start at, score attack, stage viewer |
@@ -231,6 +233,9 @@ Linux, the Steam Deck and Windows can play each other.
 - **Run-ahead** (Auto picks as many frames as this machine can afford, never past the game's own lag) **Early frame** (experimental: a press starts the next frame at once: about 6 ms less lag) and, in the fighting games (not the Slam Masters ones), **One frame less** (experimental: the picture the game holds back a frame shown at once: 16 ms less lag, the game the same; [how it is measured](docs/LATENCY.md)), the board's operator settings, free play, rapid fire, and straight to the title at start-up.
 - **Your high scores kept**: the ranking stays from one play to the next (the board forgets it at power off).
 - **A custom soundtrack**: your own music files in place of the board's music ([how](docs/SOUNDTRACK.md)).
+- **CPS+ 2.0 soundtracks**. Put the `.cpk` files in `soundtracks/` beside `settings.ini` or in your custom soundtrack
+  folder. For a supported game, choose **CPS+ soundtrack** and **Pack volume** on the Sound page. **Original** lets
+  you use the board's music or your custom soundtrack. Packs are off during online play.
 - **Multi game**: play several games one after another, such as an endless battle through every stage of each
   ([more](docs/MODES.md#multi-game)).
 - **A launcher in the in-game menu's look**: your games as a grid of their last screens, title screens or covers
@@ -344,7 +349,7 @@ The repository holds no game data and nothing derived from it.
 
 This project is not affiliated with, endorsed by, or sponsored by Capcom or Marvel. *Street Fighter*, *Super Puzzle
 Fighter*, *Super Gem Fighter*, *Pocket Fighter*, *Vampire Savior*, *Vampire Hunter*, *Night Warriors*, *Darkstalkers*, *Mega Man*,
-*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Progear*, *Dimahoo*, *1941: Counter Attack*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
+*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Dimahoo*, *1941: Counter Attack*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
 *The Punisher* and their characters are trademarks of Marvel Characters, Inc.; *Alien vs. Predator*, *Cadillacs and Dinosaurs*,
 *Warriors of Fate* and *Dungeons & Dragons* are trademarks of their owners; "CPS-1", "CPS-2" and "QSound" are names and trademarks of their
 owners, used here only to say what the programs work with.
