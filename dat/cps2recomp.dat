@@ -316,6 +316,8 @@
 	</game>
 	<game name="batcir">
 		<description>Battle Circuit (Europe 970319)</description>
+		<year>1997</year>
+		<manufacturer>Capcom</manufacturer>
 		<rom name="btce.03" size="524288" crc="bc60484b" sha1="9b4e46d0f3d96edcd1c3707409507a5027c69039"/>
 		<rom name="btce.04" size="524288" crc="457d55f6" sha1="19a39ec30166d4b797babe9d70328ac572d1f916"/>
 		<rom name="btce.05" size="524288" crc="e86560d7" sha1="a978a7f5e0069cd78c8588c2d91b825796c723a5"/>
@@ -1280,6 +1282,24 @@
 		<rom name="hs2.02" merge="hs2.02" size="131072" crc="2d8794aa" sha1="c634affdc2568020cce6af97b4fa79925d9943f3"/>
 		<rom name="hs2.11m" merge="hs2.11m" size="8388608" crc="0e15c359" sha1="176108b0d76d821a849324680aba0cd04b5016c1"/>
 		<rom name="hsf2j.key" size="20" crc="19455a93" sha1="925cee29b37cb7a4048383ac715ad96f83280d37"/>
+	</game>
+	<game name="knights">
+		<description>Knights of the Round (World 911127)</description>
+		<year>1991</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="kr_23e.8f" size="524288" crc="1b3997eb" sha1="724b68eff319fcdf0dd3bc1eb6662996c1f6ecd9"/>
+		<rom name="kr_22.7f" size="524288" crc="d0b671a9" sha1="9865472c5fc3f617345e23b5de5a9ba177945b5a"/>
+		<rom name="kr-5m.3a" size="524288" crc="9e36c1a4" sha1="772daae74e119371dfb76fde9775bda78a8ba125"/>
+		<rom name="kr-7m.5a" size="524288" crc="c5832cae" sha1="a188cf401cd3a2909b377d3059f14d22ec3b0643"/>
+		<rom name="kr-1m.4a" size="524288" crc="f095be2d" sha1="0427d1574062f277a9d04440019d5638b05de561"/>
+		<rom name="kr-3m.6a" size="524288" crc="179dfd96" sha1="b1844e69da7ab13474da569978d5b47deb8eb2be"/>
+		<rom name="kr-6m.7a" size="524288" crc="1f4298d2" sha1="4b162a7f649b0bcd676f8ca0c5eee9a1250d6452"/>
+		<rom name="kr-8m.9a" size="524288" crc="37fa8751" sha1="b88b39d1f08621f15a5620095aef998346fa9891"/>
+		<rom name="kr-2m.8a" size="524288" crc="0200bc3d" sha1="c900b1be2b4e49b951e5c1e3fd1e19d21b82986e"/>
+		<rom name="kr-4m.10a" size="524288" crc="0bb2b4e7" sha1="983b800925d58e4aeb4e5105f93ed5faf66d009c"/>
+		<rom name="kr_09.11a" size="65536" crc="5e44d9ee" sha1="47a7503321be8d52b5c44af838e3bb82ee15a415"/>
+		<rom name="kr_18.11c" size="131072" crc="da69d15f" sha1="9616207e693bae85705f786cef60b9f6951b5067"/>
+		<rom name="kr_19.12c" size="131072" crc="bfc654e9" sha1="01b3d92e4dedf55ea3933d387c7ddb9ba2549773"/>
 	</game>
 	<game name="kod">
 		<description>The King of Dragons (World 910805)</description>

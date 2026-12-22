@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Knights of the Round** (early; `games/knights`, set `knights`, World 911127): Capcom's 1991 beat-'em-up on the
+  classic CPS-1, for up to three players at one machine or online, with Lancelot, Arthur and Perceval. Free play (the
+  board's own), straight to the title, a start at any of the seven stages, cheats (infinite health, lives and time, and
+  enemies who fall in one hit), score attack, attract mode (all of it, or only the title, the story, the knights, how to
+  play, the demonstrations or the ranking), a stage viewer for every part of every stage, the custom soundtrack, the
+  ranking kept from one play to the next and the board's DIP switches on the Board page.
 - **X-Men: Children of the Atom: Juggernaut, Magneto and Akuma on the character screen** (Hidden characters, Game page:
   **Beside the grid**). They have a row of their own under the grid, with their faces, pictures and names: move down to
   it and press any button, no code. Start held with a punch still works, and is what the choice **Hold Start** (On, before)
