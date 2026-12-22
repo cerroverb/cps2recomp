@@ -55,6 +55,7 @@ has all it does, with pictures.
 | <a href="games/x19xx/README.md"><img src="docs/screenshots/x19xx/title-screen.png" height="120" alt="The title screen: 19XX: The War Against Destiny"></a> | [**19XX: The War Against Destiny**](games/x19xx/README.md) (1995) | `19xxu` (USA 951207) | Vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
 | <a href="games/avsp/README.md"><img src="docs/screenshots/avsp/title.png" width="160" alt="The title screen: Alien vs. Predator"></a> | [**Alien vs. Predator**](games/avsp/README.md) (1994) | `avspu` (USA 940520) | Beat-'em-up: three players, or four with the port's own, a stage to start at, score attack |
 | <a href="games/armwar/README.md"><img src="docs/screenshots/armwar/title.png" width="160" height="120" alt="The title screen: Armored Warriors"></a> | [**Armored Warriors**](games/armwar/README.md) (1994) | `armwar` (Europe 941024) | Mech beat-'em-up: three players, or four with the port's own, a stage to start at, score attack, stage and model viewers, free play, cheats |
+| <a href="games/batcir/README.md"><img src="docs/screenshots/batcir/title.png" width="160" alt="The title screen: Battle Circuit"></a> | [**Battle Circuit**](games/batcir/README.md) (1997, early) | `batcir` (Europe 970319) | Beat-'em-up: four players, five bounty hunters and the shop's upgrades, score attack, free play, cheats |
 | <a href="games/csclub/README.md"><img src="docs/screenshots/csclub/title-all.png" width="160" alt="The title screen: Capcom Sports Club"></a> | [**Capcom Sports Club**](games/csclub/README.md) (1997) | `csclub` (Europe 971017) | Soccer, basketball and tennis, or one alone (Kick Stars, Smash Stars, Dunk Stars); soccer co-op and golden goal, extra and secret teams; widescreen, cheats |
 | <a href="games/cybots/README.md"><img src="docs/screenshots/cybots/title.png" width="160" alt="The title screen: Cyberbots: Fullmetal Madness"></a> | [**Cyberbots: Fullmetal Madness**](games/cybots/README.md) (1995) | `cybots` (Europe 950424) | Giant robots on four buttons; Super-8, Gaits, Warlock and Killer Bee at a switch |
 | <a href="games/cybotsj/README.md"><img src="docs/screenshots/cybotsj/title.png" width="160" alt="The title screen: Cyberbots (Japan)"></a> | [**Cyberbots (Japan)**](games/cybotsj/README.md) (1995) | `cybotsj` (Japan 950420) | Cyberbots' Japanese version; its story in English with the [English Restoration](games/cybotsj/README.md#in-english) patch, and the [EX](games/cybotsj/README.md#cyberbots-ex) patch: four more pilots, a console mode |
@@ -241,6 +242,9 @@ Linux, the Steam Deck and Windows can play each other.
 - **Run-ahead** (Auto picks as many frames as this machine can afford, never past the game's own lag) **Early frame** (experimental: a press starts the next frame at once: about 6 ms less lag) and, in the fighting games (not the Slam Masters ones), **One frame less** (experimental: the picture the game holds back a frame shown at once: 16 ms less lag, the game the same; [how it is measured](docs/LATENCY.md)), the board's operator settings, free play, rapid fire, and straight to the title at start-up.
 - **Your high scores kept**: the ranking stays from one play to the next (the board forgets it at power off).
 - **A custom soundtrack**: your own music files in place of the board's music ([how](docs/SOUNDTRACK.md)).
+- **CPS+ 2.0 soundtracks**. Put the `.cpk` files in `soundtracks/` beside `settings.ini` or in your custom soundtrack
+  folder. For a supported game, choose **CPS+ soundtrack** and **Pack volume** on the Sound page. **Original** lets
+  you use the board's music or your custom soundtrack. Packs are off during online play.
 - **Multi game**: play several games one after another, such as an endless battle through every stage of each
   ([more](docs/MODES.md#multi-game)).
 - **A launcher in the in-game menu's look**: your games as a grid of their last screens, title screens or covers
@@ -354,7 +358,7 @@ The repository holds no game data and nothing derived from it.
 
 This project is not affiliated with, endorsed by, or sponsored by Capcom or Marvel. *Street Fighter*, *Super Puzzle
 Fighter*, *Super Gem Fighter*, *Pocket Fighter*, *Vampire Savior*, *Vampire Hunter*, *Night Warriors*, *Darkstalkers*, *Mega Man*,
-*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Progear*, *Dimahoo*, *1941: Counter Attack*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
+*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Dimahoo*, *1941: Counter Attack*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
 *The Punisher* and their characters are trademarks of Marvel Characters, Inc.; *Alien vs. Predator*, *Cadillacs and Dinosaurs*,
 *Warriors of Fate* and *Dungeons & Dragons* are trademarks of their owners; "CPS-1", "CPS-2" and "QSound" are names and trademarks of their
 owners, used here only to say what the programs work with.
