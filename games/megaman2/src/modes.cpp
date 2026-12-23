@@ -34,8 +34,6 @@ namespace {
         "Parts: Mech Dragon", "Parts: Wily Machine",
     };
 
-    constexpr uint32_t kBootFrames = 520; // (the show begins at frame 492)
-
     int16_t S16(uint32_t at) {
         return static_cast<int16_t>(Ram16(at));
     }
@@ -61,6 +59,11 @@ namespace {
         }
     }
 
+    // A game's credit put in (two, with the board set to "2 to start and 1 to go on")
+    void PutCredit() {
+        SetRam8(kCredits, Ram8(kStartTwo) ? 2 : 1);
+    }
+
     // --- the stage viewer ---
 
     bool InGame() {
@@ -78,7 +81,7 @@ namespace {
         if (Ram8(kShow)) {
             // (a credit, then Start)
             if (Ram8(kCredits) == 0) {
-                SetRam8(kCredits, 1);
+                PutCredit();
             }
             machine.players[0] = press ? kStart : 0;
         } else if (InGame() && Ram16(kPart) == kPartCharacters) {
@@ -213,7 +216,7 @@ void RegisterModes() {
         return machine.frame > kBootFrames && Ram8(kShow) && Ram16(kStep) >= (beat::AttractShow() == kShowAll ? kShowQSound : kShowStory);
     };
     d.canStart = [](const Machine &machine) { return machine.frame > kBootFrames && Ram8(kShow); };
-    d.credit = [] { SetRam8(kCredits, Ram8(kStartTwo) ? 2 : 1); };
+    d.credit = PutCredit;
     d.credits = [] { return static_cast<int>(Ram8(kCredits)); };
     d.inGame = InGame;
     d.score = [] { return FromBcd(Ram32(Player(0) + kScore)); };

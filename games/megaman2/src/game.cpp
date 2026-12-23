@@ -33,7 +33,6 @@ namespace {
         bool skipping = false, fast = false;
         int32_t frames = 0;
     } g_title;
-    constexpr uint32_t kBootFrames = 520; // (the show begins at frame 492)
 
     void TitleFrame(Machine &machine) {
         // (a mode of the menu started: its start is its own, and so is running unseen)

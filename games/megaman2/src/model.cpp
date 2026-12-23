@@ -30,15 +30,15 @@ namespace {
     struct Boss {
         const char *name;
         uint8_t character, fight;
-        int lower;          // (as kLowerLarge)
+        int lower = 12;     // (as kLowerLarge)
         bool flies = false; // (he has no feet to stand on: he stays where his entrance leaves him)
     };
     constexpr Boss kBossModels[] = {
-        {"Shadow Man", 0x0E, 0, 12},    {"Plant Man", 0x05, 1, 12},    {"Gyro Man", 0x09, 2, 12},     {"Centaur Man", 0x12, 3, 12},
-        {"Bubble Man", 0x0B, 4, 12},    {"Heat Man", 0x02, 5, 12},     {"Cut Man", 0x00, 8, 12},      {"Stone Man", 0x11, 9, 12},
-        {"Shade Man", 0x06, 10, 12},    {"Elec Man", 0x0A, 11, 12},    {"Dive Man", 0x10, 12, 12},    {"Slash Man", 0x07, 13, 12},
-        {"Guts Man", 0x01, 16, 12},     {"Pharaoh Man", 0x0F, 17, 12}, {"Air Man", 0x0C, 18, 12},     {"Quick Man", 0x0D, 19, 12},
-        {"Gemini Man", 0x03, 20, 12},   {"Napalm Man", 0x04, 21, 12},  {"Mad Grinder", 0x14, 6, 0},   {"Yellow Devil", 0x08, 14, 0},
+        {"Shadow Man", 0x0E, 0},      {"Plant Man", 0x05, 1},      {"Gyro Man", 0x09, 2},   {"Centaur Man", 0x12, 3},
+        {"Bubble Man", 0x0B, 4},      {"Heat Man", 0x02, 5},       {"Cut Man", 0x00, 8},    {"Stone Man", 0x11, 9},
+        {"Shade Man", 0x06, 10},      {"Elec Man", 0x0A, 11},      {"Dive Man", 0x10, 12},  {"Slash Man", 0x07, 13},
+        {"Guts Man", 0x01, 16},       {"Pharaoh Man", 0x0F, 17},   {"Air Man", 0x0C, 18},   {"Quick Man", 0x0D, 19},
+        {"Gemini Man", 0x03, 20},     {"Napalm Man", 0x04, 21},    {"Mad Grinder", 0x14, 6, 0}, {"Yellow Devil", 0x08, 14, 0},
         {"Mech Dragon", 0x13, 22, 0, true}, {"Wily Machine", 0x15, 7, 0, true},
     };
     // The boss a character of the viewer's is (none: one of the four)
@@ -74,44 +74,33 @@ namespace {
         return then == 0 || then == 0xFD ? frame + kFrameSize : Long(Program(frame + kFrameSize)) & 0xFFFFFF;
     }
 
-    // (the tables' own addresses are read by the program from beside its code, so deciphered; the tables are data). A
-    // table ends where the first animation begins, a player's plain ones where the others do.
-    std::vector<std::vector<uint32_t>> BossLists(const Boss &boss) {
-        const uint32_t table = Long(ProgramOpcodes(kBossAnimations + 4u * boss.character));
-        std::vector<std::vector<uint32_t>> lists(1);
-        uint32_t first = 0xFFFFFF;
-        for (uint32_t at = table; at < first; at += 4) {
+    // The animations a table (at `at`) begins, each once. It ends at `to`, or where the first of them is (`first`, which the
+    // tables of one character share), or with what cannot be one: they are all after `base`.
+    void ReadTable(uint32_t at, uint32_t to, uint32_t base, uint32_t &first, std::vector<uint32_t> &list) {
+        for (; at < to && at < first; at += 4) {
             const uint32_t frame = Long(Program(at));
-            if (frame <= table || frame > table + 0x8000) {
+            if (frame <= base || frame > base + 0x8000) {
                 break;
             }
             first = std::min(first, frame);
-            if (std::find(lists[0].begin(), lists[0].end(), frame) == lists[0].end()) {
-                lists[0].push_back(frame);
+            if (std::find(list.begin(), list.end(), frame) == list.end()) {
+                list.push_back(frame);
             }
         }
-        return lists;
     }
+    // (the tables' own addresses are read by the program from beside its code, so deciphered; the tables are data)
     std::vector<std::vector<uint32_t>> Lists(int character) {
+        uint32_t first = 0xFFFFFF;
         if (const Boss *boss = BossOf(character)) {
-            return BossLists(*boss);
+            const uint32_t table = Long(ProgramOpcodes(kBossAnimations + 4u * boss->character));
+            std::vector<std::vector<uint32_t>> lists(1);
+            ReadTable(table, first, table, first, lists[0]);
+            return lists;
         }
         const uint32_t plain = Long(ProgramOpcodes(kAnimations + 4u * character)), shooting = Long(ProgramOpcodes(kAnimationsShooting + 4u * character));
         std::vector<std::vector<uint32_t>> lists(2);
-        uint32_t first = 0xFFFFFF;
-        for (uint32_t list = 0; list < 2; list++) {
-            const uint32_t from = list == 0 ? plain : shooting, to = list == 0 ? shooting : first;
-            for (uint32_t at = from; at < to && at < first; at += 4) {
-                const uint32_t frame = Long(Program(at));
-                if (frame <= shooting || frame > shooting + 0x8000) {
-                    break;
-                }
-                first = std::min(first, frame);
-                if (std::find(lists[list].begin(), lists[list].end(), frame) == lists[list].end()) {
-                    lists[list].push_back(frame);
-                }
-            }
-        }
+        ReadTable(plain, shooting, shooting, first, lists[0]);
+        ReadTable(shooting, first, shooting, first, lists[1]);
         return lists;
     }
 

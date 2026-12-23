@@ -40,10 +40,11 @@ constexpr uint32_t kFreePlay = At(0x9A), kStartTwo = At(0x9B), kCoins1 = At(0x64
 
 // 1 from the show's start (001888) to a game's (001F9C clears it)
 constexpr uint32_t kShow = At(0x81);
+constexpr uint32_t kBootFrames = 520; // the board's start is over by then (the show begins at frame 492)
 // The step (word), its own step (word) and that one's (words). In the show (001918's table): 0 and 2 the start, 4 QSound's
 // notice, 8 the advisory, C the logo, 10 and 20 the story with the title at its end, 14 and 24 a demonstration, 18 and 28
 // the high scores; the odd ones between are the fades, and 2C begins again. In a game the step is 2 and kPart says where.
-constexpr uint32_t kStep = At(0x0), kPart = At(0x4), kRound = At(0x8), kFight = At(0xC), kSub = At(0x10);
+constexpr uint32_t kStep = At(0x0), kPart = At(0x4), kRound = At(0x8), kFight = At(0xC);
 enum : uint16_t {
     kShowQSound = 0x04,
     kShowStory = 0x10,
@@ -80,20 +81,17 @@ constexpr uint32_t Player(int n) {
 }
 constexpr uint32_t kState = 0x00;      // byte: 0 not there, 1 there, 2 and 3 being hit
 constexpr uint32_t kCharacter = 0x03;  // byte: a player's (0 Mega Man, 1 Proto Man, 2 Bass, 3 Duo), a boss's (0 to 15)
-constexpr uint32_t kStepOf = 0x04;     // byte: 2 playing, 4 beaten
 constexpr uint32_t kFlipped = 0x0A;    // byte: facing the other way
 constexpr uint32_t kX = 0x10, kY = 0x14; // words, up is more
-constexpr uint32_t kFrameNext = 0x18;  // long: the frame after the one shown
 constexpr uint32_t kAttack = 0x22, kHurt = 0x24; // words: its attack's box and its body's, from kBoxes (0: none)
 constexpr uint32_t kBoxes = 0x28;      // long: its boxes, each a place from its own (x, y) and half its width and height
-constexpr uint32_t kColours = 0x2E;    // (word)
 constexpr uint32_t kEnergy = 0x50;     // word: a player's 32 at the most (020AE6), a boss's 64 to 128 (03B1BA)
 constexpr uint32_t kScore = 0x90;      // long, BCD
 constexpr uint32_t kIn = 0xA8;         // byte: a player in the fight
 constexpr int kEnergyMost = 0x20;
-// A player's special weapons (01FCCC): how many, the one in hand, whether each of the six is had (bytes), and their energy
-// (words, 16 at the most: kWeaponMost)
-constexpr uint32_t kWeapons = 0x146, kWeaponHeld = 0x147, kWeaponHad = 0x149, kWeaponEnergy = 0x152;
+// A player's special weapons (01FCCC): how many, the one in hand (+147), whether each of the six is had (bytes), and
+// their energy (words, 16 at the most: kWeaponMost)
+constexpr uint32_t kWeapons = 0x146, kWeaponHad = 0x149, kWeaponEnergy = 0x152;
 constexpr int kWeaponCount = 6;
 constexpr uint32_t kWeaponMost = At(0x106);
 // Whether a player is in the game (byte, for player 1 at FF8380)
@@ -103,8 +101,8 @@ constexpr uint32_t kPlaying = 0x80;
 // (A0), whatever hit it
 constexpr uint32_t kPlayerHurt = 0x01FE1C, kEnemyHurt = 0x01FE8C;
 
-// The hit test, in every frame of a fight, and the lists it goes through, which 010080 to 0100BC make as the objects run: of words, down from an end,
-// and how many: the players' shots, the enemies, the enemies' shots
+// The hit test, in every frame of a fight, and the lists it goes through, which 010080 to 0100BC make as the objects run:
+// of words, down from an end, and how many: the players' shots, the enemies, the enemies' shots
 constexpr uint32_t kHitTest = 0x01F5E2, kHitTestOver = 0x01F87E;
 constexpr uint32_t kShotsEnd = At(0x7370), kEnemiesEnd = At(0x73F0), kEnemyShotsEnd = At(0x7430);
 constexpr uint32_t kShots = At(0x718D), kEnemies = At(0x718F), kEnemyShots = At(0x7190);
