@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Forgotten Worlds** (early; `games/forgottn`, set `forgottn`, CPS-1, World, and with it `forgottna`, World, and `forgottnuaa`,
+  USA): Capcom's flying soldiers of 1988, the first game on the CPS-1, for two players at one machine or online. The arcade's
+  stick, turned to aim, is two buttons, or a gamepad's right stick. Training mode at any of the nine stages or its boss, score
+  attack, caravan, boss rush, the stage viewer, **a model viewer** (the soldiers and 37 enemies and bosses: any shooting game can
+  have one now), hit boxes, free play (the board has none), a start at any stage, cheats (infinite vitality, a full purse,
+  enemies who fall in one hit), the custom soundtrack with every song named, the ranking kept from one play to the next and the
+  board's switches on the Board page.
 - **Super Turbo, Cammy's stage**: the lower background no longer jumps sideways for a frame now and then. The port let the
   game's mid-screen interrupt in late (docs/TIMING.md). Online, both players need this version.
 - **Custom music volume** (Sound): how loud a custom soundtrack plays beside the game's effects and voices, from 100% down to
