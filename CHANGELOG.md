@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Custom music volume** (Sound): how loud a custom soundtrack plays beside the game's effects and voices, from 100% down to
+  off, changed as you play and kept for each game. It is on top of any `volume` in `soundtrack.ini`.
 - **Eco Fighters** (early; `games/ecofghtr`, set `ecofghtru`, USA 940215): Capcom's horizontal shoot-'em-up of 1994 on the
   CPS-2, for two players at one machine or online, whose ships turn a weapon on an arm all the way round. Free play (the
   board's own), straight to the title, a start at any of the seven stages, cheats (infinite ships, the arm at its highest
@@ -14,6 +16,9 @@
   **Beside the grid**). They have a row of their own under the grid, with their faces, pictures and names: move down to
   it and press any button, no code. Start held with a punch still works, and is what the choice **Hold Start** (On, before)
   gives alone.
+- **X-Men: Children of the Atom: a computer opponent in the alternative modes no longer goes astray.** In survival, ring out
+  and the others the computer took player 2 over without the game's own preparation, and could stop the fighters being drawn
+  and the clock running.
 - **CPS+ 2.0 soundtracks** (by strygo, arcadepatches.com): put a game's `.cpk` packs in `soundtracks/` beside `settings.ini`, then
   choose the recording and its volume on the Sound page. The board still plays the effects.
 - **The QSound games are quieter, as the board is**: their sound came out about 6 dB too loud. A custom soundtrack is louder
@@ -24,6 +29,11 @@
   (infinite health, and infinite time: the stage's LIMIT TIME stands still), score attack, attract mode (all of it, or only
   the story or the demonstrations), the custom soundtrack, and the board's settings on the Board page (players and chutes,
   difficulty, lives, extra lives, continue, demo sound).
+- **X-Men: Children of the Atom from Japan's last ROM set** (`games/xmcotaj`, `xmcotaj`, 950105, and the USA, Asia, European
+  and Hispanic sets of that date), with everything the European release has, in that game's tile, in the **Version** list.
+  And **its English Restoration**, strygo's patch from [arcadepatches.com](https://arcadepatches.com/xmcota-restoration/):
+  the whole win quotes, story scenes, endings and Continue tips in English (`xmcotare`), or in Japanese with the same fixes
+  (`xmcotarej`). Its kit makes both from your own `xmcotaj` set.
 - **Marvel Super Heroes EX rc3, Marvel Super Heroes vs. Street Fighter EX rc8 and X-Men vs. Street Fighter EX rc3**
   (strygo's 2026-12-14 releases) are the versions supported. The colour editor has X-Men's fifth colour for Storm and Rogue
   (medium kick). Sets made with the earlier kits (rc2, rc7, rc2) still play. The new kits call two of them `mshex.zip` (it
