@@ -65,6 +65,7 @@ the build tells you which one is missing or different.
 | [Cadillacs and Dinosaurs (Japan)](../games/dinoj/README.md) | `dinoj` | `dinoj` (Japan 930201) |
 | [The Punisher (Japan)](../games/punisherj/README.md) | `punisherj` | `punisherj` (Japan 930422) |
 | [Warriors of Fate](../games/wof/README.md) | `wof` | `wof` (World 921031) |
+| [Mega Man: The Power Battle](../games/megaman/README.md) | `megaman` | `megaman` (USA 951006) or `megamana` (Asia 951006) |
 | [Ghouls'n Ghosts (Japan)](../games/daimakair/README.md) | `daimakair` | `daimakair` (Japan, the resale version) |
 | [Capcom Sports Club](../games/csclub/README.md) | `csclub` | `csclub` (Europe 971017) |
 
