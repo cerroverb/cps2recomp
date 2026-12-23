@@ -228,7 +228,8 @@ void RegisterModes() {
     shmup::Description d;
     d.stages = {"Stage 1", "Stage 2", "Stage 3", "Stage 4", "Stage 5", "Stage 6", "Stage 7"};
     d.canStart = [](const Machine &) { return Ram16(kStep) != kStepStart; };
-    d.credit = [] { SetRam8(kCredits, 1); };
+    // (two, with the board set to "2 to start and 1 to go on")
+    d.credit = [] { SetRam8(kCredits, Ram8(kSetCoinMode) == kCoinModeStartTwo ? 2 : 1); };
     d.credits = [] { return static_cast<int>(Ram8(kCredits)); };
     d.toPlay = ToPlay;
     d.inGame = InGame;

@@ -5,8 +5,9 @@
 // and a choice is what the test menu would have set. The settings memory is read into the variables (ecofghtr.h) as the
 // board starts, and the game works out the coins, the difficulty's tables, the extra ships and the ships from them once,
 // from 000136: the choices are put in the variables there. The continue and the demo sound are read where they are used, and
-// free play is worked out from the coin mode in every frame (001828), so they are put in after every frame as well. The board's own go back in as the test switch is pressed, so that the test menu
-// (which edits the variables and saves them) shows and saves the board's own; the start after it takes the choices again.
+// free play is worked out from the coin mode in every frame (001828), so they are put in after every frame as well. The
+// board's own go back in as the test switch is pressed, so that the test menu (which edits the variables and saves them)
+// shows and saves the board's own; the start after it takes the choices again.
 #include "ecofghtr.h"
 #include "state.h"
 

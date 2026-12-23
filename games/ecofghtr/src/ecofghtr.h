@@ -25,7 +25,7 @@ constexpr uint32_t At(int32_t offset) {
 constexpr uint32_t kCredits = At(-0x7D16);
 // The game's own free play: the coin mode's last value; 001828 sets a flag (A5-7D14) from it in every frame, Start then takes
 // no credit (007EE0) and the screens say FREE PLAY
-constexpr uint8_t kCoinModeFreePlay = 9;
+constexpr uint8_t kCoinModeFreePlay = 9, kCoinModeStartTwo = 8;
 // The coins a credit takes and the credits they give (a byte each) for the two chutes, which 0015AE puts there by the coin
 // mode from the table at 001604
 constexpr uint32_t kCoins1 = At(-0x4B3A), kCoins2 = At(-0x4B32), kCoinTable = 0x001604;
@@ -44,8 +44,6 @@ constexpr uint32_t kSetCoinMode = At(-0x7D23), kSetContinue = At(-0x7D34), kSetD
 // the test menu's page is left (002732): 0015AE the coins, 001618 the difficulty's and the extend's tables, 00180C the ships.
 // 000136 is the boot's place just before the first, the settings memory read (000104).
 constexpr uint32_t kSettingsRead = 0x000136;
-// The ships a game begins with besides the one in play (byte, worked out at 00180C from the table at 001804: 1 to 4)
-constexpr uint32_t kShipsGiven = At(-0x7D2C);
 
 // --- what the game is doing ---
 
@@ -80,8 +78,6 @@ constexpr uint32_t kShow = At(-0x7D26);
 // The letters' pool (word: where its free ones are listed): 00778C sets it up for every scene, and the high scores alone run
 // with it cleared (007D50); the logos, in the same step, have it (dumps of both, in three rounds of the show)
 constexpr uint32_t kLetters = At(-0x5FFC);
-// Who plays (byte): bit 0 player 1, bit 1 player 2 (007F0C and 008830 set them, 008882 clears one)
-constexpr uint32_t kPlayersIn = At(-0x7D27);
 
 // --- the players ---
 
