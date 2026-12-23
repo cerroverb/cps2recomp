@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Mega Man 2: The Power Fighters** (early; `games/megaman2`, set `megaman2`, USA 960708, and with it `megaman2a`, Asia, and
+  `rockman2j`, Japan): Capcom's boss fights of 1996 on the CPS-2, for two players at one machine or online, as Mega Man, Proto
+  Man, Bass or Duo. Free play (the board's own), straight to the title, a start at any of the 24 fights of the three stories,
+  cheats (infinite energy, time and weapon energy, every weapon, bosses who fall in one hit), hit boxes, score attack, the
+  stage viewer, the model viewer with every animation of the four and of the 22 bosses, attract mode (all of it, or only the story, the
+  demonstrations or the high scores), the custom soundtrack with every song named, the high scores and best times kept from
+  one play to the next and the board's settings on the Board page.
 - **Custom music volume** (Sound): how loud a custom soundtrack plays beside the game's effects and voices, from 100% down to
   off, changed as you play and kept for each game. It is on top of any `volume` in `soundtrack.ini`.
 - **X-Men: Children of the Atom: Juggernaut, Magneto and Akuma on the character screen** (Hidden characters, Game page:
