@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Strider** (early; `games/strider`, set `strider`, CPS-1, USA, B-Board 89624B-2): Capcom's ninja of 1989, for one player or two
+  who take turns, at one machine or online. A start at any of 35 places in the five stages, score attack, the stage viewer
+  (any of those places, with nobody in it), a model viewer (Strider and 19 of those he meets), attract mode by its parts, hit boxes,
+  free play (the board's own), cheats (infinite health, lives and time, a sharper sword), the custom soundtrack with every song
+  named, the ranking kept from one play to the next and the board's switches on the Board page.
 - **Super Turbo, Cammy's stage**: the lower background no longer jumps sideways for a frame now and then. The port let the
   game's mid-screen interrupt in late (docs/TIMING.md). Online, both players need this version.
 - **Custom music volume** (Sound): how loud a custom soundtrack plays beside the game's effects and voices, from 100% down to
