@@ -8,6 +8,8 @@
   eight companions and 24 of those they fight), attract mode by its parts, hit boxes, free play (the board's own), cheats
   (infinite health, time and keys, a full gauge, one-hit knockouts), the custom soundtrack with its songs named, the ranking
   kept from one play to the next and the board's switches on the Board page.
+- Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
+
 - **The sticks can be given to any action**: each way of the right stick, and of the left one, in the launcher's
   Controllers page and in the game's own Set up buttons. The right stick was not heard at all. A way of the left stick
   given to something does that alone, so a stick can be turned a quarter for a screen held upright.
