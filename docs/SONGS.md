@@ -24,6 +24,7 @@ no name for yet by number.
 - [Marvel Super Heroes](#marvel-super-heroes) (22)
 - [Marvel Super Heroes vs. Street Fighter](#marvel-super-heroes-vs-street-fighter) (29)
 - [Marvel vs. Capcom](#marvel-vs-capcom) (28)
+- [Nemo](#nemo) (23)
 - [Night Warriors](#night-warriors) (24)
 - [Progear](#progear) (10)
 - [Progear Japan](#progear-japan) (10)
@@ -504,6 +505,34 @@ no name for yet by number.
 | `staff_roll` | `1D` | Staff roll |
 | `game_over` | `0A` | Game over |
 | `rankings` | `2F` | The rankings |
+
+## Nemo
+
+| File name | Number | What it is |
+|---|---|---|
+| `story` | `00` | The Story |
+| `stage_1` | `03` | Stage 1: King Morpheus |
+| `stage_1_boss` | `0A` | Stage 1's Boss |
+| `stage_2` | `01` | Stage 2: Slumber Land |
+| `stage_2_boss` | `1C` | Stage 2's Boss |
+| `stage_3` | `05` | Stage 3: Big Balloon |
+| `stage_3_boss` | `0C` | Stage 3's Boss |
+| `stage_4` | `06` | Stage 4: Police Station |
+| `cells` | `65` | The Cells (Stage 4) |
+| `stage_4_boss` | `0D` | Stage 4's Boss |
+| `nightmare_gate` | `14` | The Gate of Nightmare Land |
+| `stage_5` | `07` | Stage 5: Nightmare Land |
+| `ground_shakes` | `6E` | The Ground Shakes (Stage 5) |
+| `stage_5_boss` | `0E` | Stage 5's Boss |
+| `stage_6` | `08` | Stage 6: Nightmare Castle |
+| `stage_6_boss` | `0F` | Stage 6's Boss |
+| `stage_7` | `09` | Stage 7: Nightmare King |
+| `last_boss` | `10` | The Nightmare King |
+| `stage_clear` | `16` | Stage Clear (played once) |
+| `ending` | `5D` | Ending |
+| `awake` | `5C` | Awake |
+| `name` | `19` | A Name for the Ranking |
+| `name_done` | `18` | The Name Given (played once) |
 
 ## Night Warriors
 
