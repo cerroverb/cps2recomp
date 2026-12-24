@@ -7,6 +7,16 @@
   (any of those places, with nobody in it), a model viewer (Strider and 19 of those he meets), attract mode by its parts, hit boxes,
   free play (the board's own), cheats (infinite health, lives and time, a sharper sword), the custom soundtrack with every song
   named, the ranking kept from one play to the next and the board's switches on the Board page.
+- Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
+
+- **The sticks can be given to any action**: each way of the right stick, and of the left one, in the launcher's
+  Controllers page and in the game's own Set up buttons. The right stick was not heard at all. A way of the left stick
+  given to something does that alone, so a stick can be turned a quarter for a screen held upright.
+- **Set up buttons in the launcher keeps the right stick**, which a layout saved before has not got (Reset to default, or
+  set it up again).
+- **Frame time graph** (Display, off by default): how long this machine works on each frame, as bars against the board's
+  own frame time, in the top right corner: green with time to spare, yellow, then red at the line where frames begin to
+  drop, so how close a game is to that shows while it still runs at full speed.
 - **A loading screen** while the game is run unseen to where something begins (straight to the title, a training session or
   another mode's start, a viewer's stage, a long jump in a replay), in place of the game seen racing there.
 - **A red close button in the launcher**, always at its top right: with a gamepad, Right along the tabs gets to it. It was
