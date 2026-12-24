@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
+  missed. Recordings stay stereo.
 - **U.N. Squadron** (early; `games/unsquad`, set `unsquad`, CPS-1, USA): Capcom's horizontal shooter of 1989, for one or two
   players together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and
   a model viewer (the three pilots' planes and 43 of those they fight), a start at any mission, hit boxes, free play (the board's
