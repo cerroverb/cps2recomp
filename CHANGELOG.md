@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
+  missed. Recordings stay stereo.
 - **Varth** (early; `games/varth`, set `varth`, CPS-1, World 920714): Capcom's vertical shooter of 1992, for one or two players
   together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and a model
   viewer (the two planes and 44 of those they fight), a start at any of the thirty areas, hit boxes, free play (the board's own),
