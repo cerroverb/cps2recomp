@@ -4,6 +4,11 @@
 
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Willow** (early; `games/willow`, set `willow`, CPS-1, World): Capcom's 1989 game of the film, for one player or two in turn, at one
+  machine or online. A start at any of the six stages, hit boxes, score attack, attract mode by its parts, a stage viewer (with the last
+  castle's rooms) and a model viewer (Willow, Madmartigan and 22 of those they meet), free play (the board's own), cheats (infinite lives,
+  vitality and time, plenty of gold, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one
+  play to the next and the board's DIP switches on the Board page.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
 
 - **The sticks can be given to any action**: each way of the right stick, and of the left one, in the launcher's

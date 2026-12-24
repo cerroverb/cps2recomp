@@ -1,6 +1,6 @@
 # Regions and patches
 
-Every ROM set CPS-2 Recomp plays: 143 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
+Every ROM set CPS-2 Recomp plays: 144 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
 included.
 
 <!-- Made by tools/versions.py from games/*/game.cfg and games/*/patched/*.cfg: change those, not this. -->
@@ -136,6 +136,7 @@ regions: they run on the same program, and play as the board plays in that regio
 | [The Punisher](../games/punisher/README.md) | `punisheru` (USA 930422) | – |
 | [The Punisher Japan](../games/punisherj/README.md) | `punisherj` (Japan 930422) | – |
 | [Warriors of Fate](../games/wof/README.md) | `wof` (World 921031) | – |
+| [Willow](../games/willow/README.md) | `willow` (World) | – |
 
 ## Patches
 
