@@ -1019,6 +1019,8 @@ void RegisterPortFeatures() {
         std::string(recomp::Tr("The picture drawn through one of RetroArch's shaders. CRT Geom: a curved arcade monitor. CRT "
                                   "Lottes and CRT Guest: flat monitors, sharp and bright. CRT Royale: the closest to a real "
                                   "monitor's glass and the slowest. CRT Light: lines and a faint mask, for a slow computer. "
+                                  "CRT DOS (by Retro Crisis, for a 4K screen): a sharp computer monitor, "
+                                  "clean, dirty (softer, the colours bleeding) or with scanlines. "
                                   "Scanlines: the lines alone, light, strong, as an OSSC draws them, or dark (a black line "
                                   "between each two, best with Whole pixels). xBRZ and ScaleFX: the pixels' edges made smooth "
                                   "lines and curves. Your own: the first .slangp preset in the shaders folder beside the "
@@ -1028,8 +1030,15 @@ void RegisterPortFeatures() {
                                   "(tools/librashader.sh makes it; docs/BUILDING.md)."));
     TheGame().features.push_back({"display_shader", "Display", "Shader", shaderDescription.c_str(),
                                   kFeatureMenuChoices,
-                                  {"Off", "CRT Geom", "CRT Lottes", "CRT Royale", "CRT Guest", "CRT Light", "Scanlines: light",
-                                   "Scanlines: strong", "Scanlines: OSSC", "Scanlines: dark", "xBRZ", "ScaleFX", "Your own"}});
+                                  {"Off", "CRT Geom", "CRT Lottes", "CRT Royale", "CRT Guest", "CRT Light",
+                                   "CRT DOS: clean", "CRT DOS: dirty", "CRT DOS: scanlines", "Scanlines: light",
+                                   "Scanlines: strong", "Scanlines: OSSC", "Scanlines: dark", "xBRZ", "ScaleFX", "Your own"},
+                                  // (kept by name since the CRT DOS presets came in among them: a saved number means what it did)
+                                  {"off", "crt", "crt-lottes", "crt-royale", "crt-guest", "crt-light",
+                                   "crt-dos-clean", "crt-dos-dirty", "crt-dos-scanlines",
+                                   "scanlines-light", "scanlines-strong", "scanlines-ossc", "scanlines-dark", "xbrz", "scalefx", "your-own"},
+                                  {"off", "crt", "crt-lottes", "crt-royale", "crt-guest", "crt-light",
+                                   "scanlines-light", "scanlines-strong", "scanlines-ossc", "scanlines-dark", "xbrz", "scalefx", "your-own"}});
     // (zoom: the camera, port/zoom.h, from the menu as well as the zoom's buttons; for this run only, as they are.
     // zoom_shortcuts: whether the gamepad/keyboard zoom chords work; kept in settings.ini, off in Pure)
     if (Zoom::Possible()) {
@@ -1804,7 +1813,10 @@ bool Port::Init(std::string &error) {
 namespace {
     const char *const kShaderPresets[] = {
         "crt/crt-geom-mini.slangp", "crt/crt-lottes.slangp", "crt/crt-royale.slangp", "crt/crt-guest-advanced-fast.slangp",
-        "crt/zfast-crt.slangp", "scanlines/scanline-fract.slangp", "pixel-art-scaling/sharp-bilinear-scanlines.slangp",
+        "crt/zfast-crt.slangp",
+        "retro-crisis/crt-dos-clean.slangp", "retro-crisis/crt-dos-dirty.slangp",
+        "retro-crisis/crt-dos-scanlines.slangp",
+        "scanlines/scanline-fract.slangp", "pixel-art-scaling/sharp-bilinear-scanlines.slangp",
         "scanlines/ossc.slangp", "scanlines/integer-scaling-scanlines.slangp",
         "edge-smoothing/xbrz/xbrz-freescale-multipass.slangp", "edge-smoothing/scalefx/scalefx.slangp",
     };
