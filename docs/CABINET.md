@@ -70,6 +70,7 @@ the in-game menu.
 | Cadillacs and Dinosaurs | `dino` |
 | Cadillacs and Dinosaurs Japan | `dinoj` |
 | Captain Commando | `captcomm` |
+| Carrier Air Wing | `cawing` |
 | Cyberbots: Fullmetal Madness | `cybots` |
 | Cyberbots: Fullmetal Madness Japan | `cybotsj` |
 | Darkstalkers | `dstlk` |
