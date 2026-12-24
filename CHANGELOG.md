@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
+  missed. Recordings stay stereo.
 - **Magic Sword** (early; `games/msword`, set `msword`, CPS-1, World 900725): Capcom's climb of 1990 up the fifty floors of the
   Dragon's Tower, for one or two players together, at one machine or online. A start at any floor, on either of the tower's two
   ways, with a companion to match; score attack, the stage viewer (any floor with nobody on it), a model viewer (the heroes, the
