@@ -36,6 +36,7 @@
 #include "../recomp-common/borderless.h"
 #include "../recomp-common/folders.h"
 #include "../recomp-common/menu.h"
+#include "../recomp-common/menu_theme_file.h"
 #include "../recomp-common/proxy.h"
 #include "../recomp-common/own_shaders.h"
 #include "../recomp-common/settings.h"
@@ -1601,6 +1602,12 @@ bool Port::Init(std::string &error) {
     RegisterPortFeatures();
     CpsPlusFeatures();
     LoadFeatures(opt.settingsPath, opt.features);
+    // (the menu's colours, its cog: one choice for the collection's games, kept beside the launcher's settings)
+#ifdef __ANDROID__
+    recomp::KeepTheme(opt.settingsPath); // (no desktop to show the themes' folder on)
+#else
+    recomp::KeepTheme(opt.settingsPath, recomp::sdl::OpenFolder);
+#endif
     // (match replays, for a game that keeps them: match_replay.h; the menu's Replays tab listed afresh as it opens)
     if (TheGame().fighting) {
         menu.replaysTab = true;
