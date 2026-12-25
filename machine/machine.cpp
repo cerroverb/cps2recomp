@@ -68,8 +68,13 @@ Machine::Machine(const RomSet &roms)
     sources.cpsB = cpsB;
     sources.objectRegs = objectRegs;
     sources.board = roms.board;
+    if (m_cps1 && roms.board.starsAt + native_video::Stars::kBytes <= roms.graphics.size() && (roms.board.starsEnable[0] | roms.board.starsEnable[1])) {
+        sources.stars.data = roms.graphics.data() + roms.board.starsAt;
+        std::copy(std::begin(roms.board.starsEnable), std::end(roms.board.starsEnable), sources.stars.enable);
+    }
+    m_stars = sources.stars.data != nullptr;
     video = Video(sources);
-    eeprom.eightBit = m_cps1;
+    eeprom.eightBit = m_cps1 && roms.board.qsound; // (the only classic board with one, Pang! 3's, has it by words)
     std::copy(std::begin(roms.board.dip), std::end(roms.board.dip), dip);
     if (m_cps1 && !roms.board.qsound) {
         m_classic = std::make_unique<Cps1Sound>(roms.samples.data(), roms.samples.size());
@@ -94,6 +99,7 @@ Machine::Machine(const RomSet &roms)
         }
         nativeVideo.SetGfx(&m_gfxTable);
     }
+    nativeVideo.SetStars(sources.stars);
     if (roms.board.plus) {
         nativeVideo.SetPlus();
         nativeVideo.secondHalf[0] = SecondHalf(0);
@@ -154,6 +160,8 @@ void Machine::Reset() {
     m_line = 0;
     m_lineStart = 0;
     cpu.cycles = 0;
+    memset(m_dial, 0, sizeof(m_dial));
+    memset(m_dialFrom, 0, sizeof(m_dialFrom));
     m_blankInterrupt = m_rasterInterrupt = false;
     m_rasterCounter[0] = m_rasterCounter[1] = m_rasterCounter[2] = 0;
     m_rasterReload[0] = m_rasterReload[1] = 0x1FF;
@@ -245,6 +253,9 @@ void Machine::RunFrame() {
     if (m_panelDrawing && m_unpanelled.size() != m_picture.size()) {
         m_unpanelled.assign(m_picture.size(), 0);
         m_panelPixels.assign(m_picture.size(), 0);
+    }
+    if (m_roms.board.dial) {
+        TurnDials();
     }
     do {
         RunLine();
@@ -409,10 +420,14 @@ void Machine::RunLine() {
         CpsPlusLine();
     }
 
+    if (m_stars) {
+        nativeVideo.starTime = video.starTime = native_video::StarTime(frame);
+    }
     if (nativeVideo.checking && m_line >= Video::kFirstLine && m_line < Video::kFirstLine + Video::kHeight) {
         // (the registers the line is drawn with, as the game's side has them: --video check)
         nativeVideo.frame = frame;
-        nativeVideo.BoardLayers(native_video::DecodeLayers(cpsA, cpsB, objectRegs, m_roms.board.layerControl, nativeVideo.cps1Masks),
+        nativeVideo.BoardLayers(native_video::DecodeLayers(cpsA, cpsB, objectRegs, m_roms.board.layerControl, nativeVideo.cps1Masks,
+                                                            nativeVideo.starTime),
                                 m_line - Video::kFirstLine);
     }
     if (drawing && m_line >= Video::kFirstLine && m_line < Video::kFirstLine + Video::kHeight) {
@@ -1004,7 +1019,9 @@ void Machine::WriteRegister(uint32_t address, uint16_t value, uint16_t mask) {
 // with their coin and Start (in both bytes). F1C006: the settings memory's data out. All 0 while pressed.
 uint16_t Machine::ReadCps1(uint32_t address) {
     const uint16_t p1 = players[0], p2 = players[1];
-    auto stick = [](uint16_t p) { return static_cast<uint16_t>(p & 0x7F); };
+    // (a quiz game's fourth button, the first kick's bit, is on the byte's top line)
+    const uint16_t lines = m_roms.board.fourButtons ? 0xFF : 0x7F;
+    auto stick = [lines](uint16_t p) { return static_cast<uint16_t>(p & lines); };
     if (address >= 0x800000 && address < 0x800008) {
         // (players 3 and 4's third button is in the bit over players 1 and 2's: Slam Masters)
         auto third = [](uint16_t p) { return static_cast<uint16_t>((p & 0x40) << 1); };
@@ -1031,6 +1048,19 @@ uint16_t Machine::ReadCps1(uint32_t address) {
         }
         return static_cast<uint16_t>((dip[bank] << 8) | 0xFF);
     }
+    if (m_roms.board.dial && address >= 0x800040 && address < 0x800060) {
+        // (the dials' uPD4701: player 1's count at 800052 (its low byte) and 800054 (its high four bits), player 2's at 80005A
+        // and 80005C, 12 bits from where the program last cleared it)
+        const int player = (address & 8) ? 1 : 0;
+        const uint16_t count = static_cast<uint16_t>((m_dial[player] - m_dialFrom[player]) & 0xFFF);
+        switch (address & 0x1E) {
+        case 0x12:
+        case 0x1A: return static_cast<uint16_t>(0xFF00 | (count & 0xFF));
+        case 0x14:
+        case 0x1C: return static_cast<uint16_t>(0xFF00 | (count >> 8));
+        default: return 0xFFFF;
+        }
+    }
     if (address == 0xF1C000 || address == 0xF1C002) {
         const uint16_t p = players[address == 0xF1C000 ? 2 : 3];
         const unsigned pressed = (p & 0x3F) | ((p & kCoin) ? 0x40 : 0) | ((p & kStart) ? 0x80 : 0);
@@ -1054,6 +1084,9 @@ uint16_t Machine::ReadCps1(uint32_t address) {
         return static_cast<uint16_t>(0xFF00 | (at < m_roms.soundProgram.size() ? m_roms.soundProgram[at] : 0xFF));
     }
     const Board &board = m_roms.board;
+    if (board.eepromRegister && address == 0x800140u + board.eepromRegister) {
+        return static_cast<uint16_t>(0xFFFE | (eeprom.DataOut() ? 1 : 0)); // (a B-board's own settings memory: romset.h)
+    }
     if (board.players34[0] && address >= 0x800140 && address < 0x800180 &&
         ((address & 0x3E) == board.players34[0] || (address & 0x3E) == board.players34[1])) {
         // The classic CPS-1's C-board with players 3 and 4 (Captain Commando), as a QSound board has them at F1C000
@@ -1086,13 +1119,21 @@ uint16_t Machine::ReadCps1(uint32_t address) {
         }
         // (a chip with an ID gives it at its register, which some games check as they start: romset.h's Board; no
         // multiplier, and nothing else, to read)
-        if (m_roms.board.idRegister && (address & 0x3E) == m_roms.board.idRegister) {
+        if (m_roms.board.idValue && (address & 0x3E) == m_roms.board.idRegister) {
             return m_roms.board.idValue;
         }
         return 0xFFFF;
     }
     Unmapped("read", address, cpu.pc);
     return 0xFFFF;
+}
+
+// A frame of each player's dial: turned one way or the other while the player's second or third button is held
+void Machine::TurnDials() {
+    for (int n = 0; n < 2; n++) {
+        const int turn = ((players[n] & kPunch3) ? 1 : 0) - ((players[n] & kPunch2) ? 1 : 0);
+        m_dial[n] = static_cast<uint16_t>((m_dial[n] + turn * dialStep + dialTurn[n]) & 0xFFF);
+    }
 }
 
 void Machine::WriteCps1(uint32_t address, uint16_t value, uint16_t mask) {
@@ -1109,6 +1150,12 @@ void Machine::WriteCps1(uint32_t address, uint16_t value, uint16_t mask) {
                 nativeVideo.BoardPalette(video.DecodePalette());
             }
             m_palettePending = boardTiming; // (... by DMA, in vertical blanking: LineDma)
+        }
+        return;
+    }
+    if (address == 0xF1C006 || (m_roms.board.eepromRegister && address == 0x800140u + m_roms.board.eepromRegister)) {
+        if (mask & 0x00FF) {
+            eeprom.SetLines(value & 0x80, value & 0x40, value & 0x01); // (select, clock, data in)
         }
         return;
     }
@@ -1140,12 +1187,6 @@ void Machine::WriteCps1(uint32_t address, uint16_t value, uint16_t mask) {
         }
         return;
     }
-    if (address == 0xF1C006) {
-        if (mask & 0x00FF) {
-            eeprom.SetLines(value & 0x80, value & 0x40, value & 0x01); // (select, clock, data in)
-        }
-        return;
-    }
     if (m_classic && address >= 0x800180 && address < 0x800190) {
         // The classic CPS-1's sound latches: a request (0x800180-0x800187) and the music's volume (0x800188-0x80018F),
         // which its Z80 reads at F008 and F00A
@@ -1163,6 +1204,11 @@ void Machine::WriteCps1(uint32_t address, uint16_t value, uint16_t mask) {
                 fprintf(stderr, "68000 latch %d = %02X (frame %llu)\n", address >= 0x800188 ? 2 : 1, value & 0xFF, static_cast<unsigned long long>(frame));
             }
         }
+        return;
+    }
+    if (m_roms.board.dial && (address == 0x800040 || address == 0x800048)) {
+        const int player = address == 0x800048 ? 1 : 0;
+        m_dialFrom[player] = m_dial[player]; // (the counter cleared, whatever is written)
         return;
     }
     if ((address >= 0x800030 && address < 0x800038) || address == 0xF1C004 || (address >= 0x800180 && address < 0x800190)) {
@@ -1290,7 +1336,8 @@ void Machine::BeginCheck() {
 void Machine::CheckWrite(uint32_t address, unsigned size, uint32_t value) {
     const unsigned bytes = 1u << size;
     for (unsigned i = 0; i < bytes; ++i) {
-        if (m_cps1 && ((address + i) & 0xFFFFFF) == 0xF1C007) {
+        const uint8_t own = m_roms.board.eepromRegister;
+        if (m_cps1 && (((address + i) & 0xFFFFFF) == 0xF1C007 || (own && ((address + i) & 0xFFFFFF) == 0x800141u + own))) {
             const uint8_t lines = static_cast<uint8_t>(value >> (8 * (bytes - 1 - i)));
             eeprom.SetLines(lines & 0x80, lines & 0x40, lines & 0x01);
         }
@@ -1393,6 +1440,10 @@ void Machine::Serialize(Archive &ar) {
     ar.Pod(m_rasterInterrupt);
     ar.Pod(m_rasterCounter);
     ar.Pod(m_rasterReload);
+    if (m_roms.board.dial) {
+        ar.Pod(m_dial);
+        ar.Pod(m_dialFrom);
+    }
     ar.Pod(m_objectBank);
     ar.Pod(m_soundRunning);
     ar.Pod(m_soundBank);
