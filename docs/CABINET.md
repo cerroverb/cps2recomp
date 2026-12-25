@@ -105,6 +105,7 @@ the in-game menu.
 | Night Warriors Japan | `vhuntj` |
 | Progear | `progear` |
 | Progear Japan | `progearj` |
+| Mega Man 2: The Power Fighters | `megaman2` |
 | Quiz & Dragons | `qad` |
 | Puzz Loop 2 | `pzloop2` |
 | Ring of Destruction | `ringdest` |

@@ -73,6 +73,7 @@ the build tells you which one is missing or different.
 | [Warriors of Fate](../games/wof/README.md) | `wof` | `wof` (World 921031) |
 | [Forgotten Worlds](../games/forgottn/README.md) | `forgottn` | `forgottn` (World, newer), `forgottna` (World) or `forgottnuaa` (USA) |
 | [Ghouls'n Ghosts (Japan)](../games/daimakair/README.md) | `daimakair` | `daimakair` (Japan, the resale version) |
+| [Mega Man 2: The Power Fighters](../games/megaman2/README.md) | `megaman2` | `megaman2` (USA 960708), `megaman2a` (Asia 960708) or `rockman2j` (Japan 960708) |
 | [Strider](../games/strider/README.md) | `strider` | `strider` (USA, B-Board 89624B-2) |
 | [Capcom Sports Club](../games/csclub/README.md) | `csclub` | `csclub` (Europe 971017) |
 | [Three Wonders](../games/3wonders/README.md) | `3wonders` | `3wonders` (World 910520) |
