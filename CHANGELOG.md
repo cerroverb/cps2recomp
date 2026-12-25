@@ -24,6 +24,9 @@
   animations, which made the character disappear for good or ended the round. Darkstalkers' Demitri had no animations at all.
   In Darkstalkers and Night Warriors a throw no longer carries the character away. In Vampire Hunter 2 four of Demitri's,
   which reset the game, are left out.
+- **Super Gem Fighter Mini Mix, model viewer**: the costumes are in their own colours (Sakura's bunny suit, Morrigan's nurse,
+  Ibuki's penguin), where they were drawn in the character's usual ones, and Play all goes through every animation: it
+  stopped at the first gap in a character's list, so many were never shown.
 - **Armored Warriors, model viewer**: on Stage 1 (1) it opens once the mech has landed, not with some fifteen seconds of empty
   space first.
 - **QSound as the chip makes it.** On the board every voice goes through the chip's own filters and delays, which is what
