@@ -54,6 +54,7 @@ the build tells you which one is missing or different.
 | [Progear (Japan)](../games/progearj/README.md) | `progearj` | `progearj` (Japan 010117) |
 | [Dimahoo](../games/dimahoo/README.md) | `dimahoo` | `dimahoou` (USA 000121) |
 | [1941: Counter Attack](../games/1941/README.md) | `1941` | `1941u` (USA 900227) |
+| [Carrier Air Wing](../games/cawing/README.md) | `cawing` | `cawing` (World 901012) |
 | [Varth](../games/varth/README.md) | `varth` | `varth` (World 920714) |
 | [U.N. Squadron](../games/unsquad/README.md) | `unsquad` | `unsquad` (USA) |
 | [19XX](../games/x19xx/README.md) | `x19xx` | `19xxu` (USA 951207) |
