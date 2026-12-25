@@ -94,6 +94,7 @@ the in-game menu.
 | Marvel Super Heroes vs. Street Fighter | `mshvsf` |
 | Marvel Super Heroes vs. Street Fighter Japan | `mshvsfj` |
 | Marvel vs. Capcom | `mvsc` |
+| Mercs | `mercs` |
 | Muscle Bomber Duo | `mbombrd` |
 | Night Warriors | `nwarr` |
 | Night Warriors Japan | `vhuntj` |
