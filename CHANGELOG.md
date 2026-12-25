@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Forgotten Worlds** (early; `games/forgottn`, set `forgottn`, CPS-1, World, and with it `forgottna`, World, and `forgottnuaa`,
+  USA): Capcom's flying soldiers of 1988, the first game on the CPS-1, for two players at one machine or online. The arcade's
+  stick, turned to aim, is two buttons, or a gamepad's right stick. Training mode at any of the nine stages or its boss, score
+  attack, caravan, boss rush, the stage viewer, **a model viewer** (the soldiers and 37 enemies and bosses: any shooting game can
+  have one now), hit boxes, free play (the board has none), a start at any stage, cheats (infinite vitality, a full purse,
+  enemies who fall in one hit), the custom soundtrack with every song named, the ranking kept from one play to the next and the
+  board's switches on the Board page.
 - **Marvel vs. Capcom, Cross Fever**: Start after a match is won gives the winner back at once, as on the board. It went
   into a taunt first when held for more than a frame, which cost the time for another combo.
 - **A menu while watching a match**: Esc (or the gamepad's menu button) opens a menu for spectators, where it only asked
