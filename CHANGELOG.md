@@ -36,6 +36,8 @@
   layers are the stage, each fighter and the panel, or the board's own. No browser, and nothing saved but the photos.
 - **Play in 3D** (same page; Start or P in View in 3D): the game goes on like that, from the angle chosen, with the health
   bars flat on the screen in the fighting games that tell them apart. Only the picture is changed. Not online.
+- **CRT DOS shaders** (Shader): three of Retro Crisis' presets, a sharp computer monitor made for a 4K screen: clean, dirty
+  (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
