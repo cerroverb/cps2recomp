@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Your own shaders, from the launcher**: Settings has Shader again, with **Open shaders folder**, one folder for every
+  game, and **Your own preset**, which chooses among the `.slangp` presets in it (the Display page has it too while
+  playing). RetroArch packs can go in whole. Presets already in a game's own `shaders` folder still work and come first.
+  A preset that can't be drawn now says why in the menu.
+- **Shaders of your own that 2.7.0 stopped loading**: it kept each game's files in a new place and left the old folder,
+  with its `shaders`, behind. The launcher now moves them over by itself, as it does the saves and settings.
 - **A menu while watching a match**: Esc (or the gamepad's menu button) opens a menu for spectators, where it only asked
   whether to stop: Network stats (the match's ping), text sizes, overlay opacity, names, chat, the picture and the sound.
   Only your own screen changes, and the match goes on.

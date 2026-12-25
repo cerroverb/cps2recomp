@@ -470,10 +470,18 @@ struct Port {
     int soundtrackValue = 0; // (the feature's choice: 1 on, 2 on with the playlist shuffled)
     std::string SoundtrackFolder() const;
     // The shader preset to draw with (shading.h): --shader's, or the Display page's Shader's; "" for none
-    std::string ShaderPreset() const;
+    // ("" with why it cannot be drawn, for Your own; or a preset, with the file of it that was not found)
+    std::string ShaderPreset(std::string &why) const;
+    // Your own's presets (recomp-common/own_shaders.h): this game's folder of them, beside its settings.ini, and the one
+    // every game shares, in the launcher's folder; and the one chosen, by name (settings.ini's [shader] own, "" for none)
+    struct ShaderFolders {
+        std::filesystem::path game, shared;
+    };
+    ShaderFolders OwnShaderFolders() const;
+    std::string OwnShader() const;
     // What the preset's own settings (the menu's Shader settings page) are kept under in settings.ini: the built-in
-    // shader's name ("crt-lottes"), "own:" and the file's name for Your own, "file:" and the file's for --shader
-    std::string ShaderKey() const;
+    // shader's name ("crt-lottes"), "own:" and the preset's name for Your own, "file:" and the file's for --shader
+    std::string ShaderKey(const std::string &preset) const;
     void SoundtrackFollow(); // (each frame: the feature switched on or off in the menu)
     // CPS+ 2.0 soundtrack packs (third_party/cpsplus2_audio.h): the loose .cpk files in the soundtrack folder and in
     // the soundtracks folder beside settings.ini whose directories name this set. The Sound page's CPS+ soundtrack
