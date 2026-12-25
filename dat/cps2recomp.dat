@@ -183,6 +183,30 @@
 		<rom name="19x.12m" merge="19x.12m" size="2097152" crc="d47c96e2" sha1="3c1b5563f8e7ee1c450b3592fcb319e928caec3c"/>
 		<rom name="19xxu.key" size="20" crc="77e67ba1" sha1="8c995bd00941ffe0145cb80e4f105ef8ef0a0001"/>
 	</game>
+	<game name="3wonders">
+		<description>Three Wonders (World 910520)</description>
+		<year>1991</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rte_30a.11f" size="131072" crc="ef5b8b33" sha1="2313168e5f10505ceece5fdaada0d30df3ca146c"/>
+		<rom name="rte_35a.11h" size="131072" crc="7d705529" sha1="b456629b5755b701cca8a438d24957367a260ec5"/>
+		<rom name="rte_31a.12f" size="131072" crc="32835e5e" sha1="9ec530561030a75a1283ff2aacc21e55613b682b"/>
+		<rom name="rte_36a.12h" size="131072" crc="7637975f" sha1="56935032eebd3e1c5059f6842b97001dae0aa55f"/>
+		<rom name="rt_28a.9f" size="131072" crc="054137c8" sha1="e4c406e0a32198323a5931093fbaa6836510b8ad"/>
+		<rom name="rt_33a.9h" size="131072" crc="7264cb1b" sha1="b367acb9f6579569321ecaa98a14e29dd775b9db"/>
+		<rom name="rte_29a.10f" size="131072" crc="cddaa919" sha1="0c98e95ad5033d2c5ade7651243e7ccdb4e35463"/>
+		<rom name="rte_34a.10h" size="131072" crc="ed52e7e5" sha1="352433ae484967d26376141e3a8a0f968b98fde6"/>
+		<rom name="rt-5m.7a" size="524288" crc="86aef804" sha1="723927ef3bf992d12395c52db051ece7bf57d5e5"/>
+		<rom name="rt-7m.9a" size="524288" crc="4f057110" sha1="b7d35c883a74cf4bfb242d9f15a0e40ed1ec111f"/>
+		<rom name="rt-1m.3a" size="524288" crc="902489d0" sha1="748ba416a8b9343059a3e7d8b93f02162feb1d0b"/>
+		<rom name="rt-3m.5a" size="524288" crc="e35ce720" sha1="6c1a87a1f819bdc20408b5a7823cf35a79d34110"/>
+		<rom name="rt-6m.8a" size="524288" crc="13cb0e7c" sha1="e429d594d9a7ff4cc6306e2796a9d6ad0fa25569"/>
+		<rom name="rt-8m.10a" size="524288" crc="1f055014" sha1="d64f5be9bb2ef761ca9b2e797dbc3554cf996a79"/>
+		<rom name="rt-2m.4a" size="524288" crc="e9a034f4" sha1="deb4cb5886705380b57d4fe9b9bf3c032e1d6227"/>
+		<rom name="rt-4m.6a" size="524288" crc="df0eea8b" sha1="5afa05654cccb0504bd44569d42fd68f08fd172f"/>
+		<rom name="rt_9.12b" size="65536" crc="abfca165" sha1="428069d3bdc45775854cd0e8abe447f134fe5492"/>
+		<rom name="rt_18.11c" size="131072" crc="26b211ab" sha1="0ea03fdd9edff41eacfc52aa9e0421c10968356b"/>
+		<rom name="rt_19.12c" size="131072" crc="dbe64ad0" sha1="09f2ad522fe75d7bcca094b8c6696c3733b539d5"/>
+	</game>
 	<game name="armwar">
 		<description>Armored Warriors (Europe 941024)</description>
 		<year>1994</year>
@@ -374,6 +398,23 @@
 		<rom name="ccj_09.12a" merge="cc_09.11a" size="65536" crc="698e8b58" sha1="b7a3d905a7ed2c430426ca2e185e3d7e75e752a1"/>
 		<rom name="ccj_18.11c" merge="cc_18.11c" size="131072" crc="6de2c2db" sha1="9a1eaba8d104f59a5e61f89679bb5de0c0c64364"/>
 		<rom name="ccj_19.12c" merge="cc_19.12c" size="131072" crc="b99091ae" sha1="b19197c7ad3aeaf5f41c26bf853b0c9b502ecfca"/>
+	</game>
+	<game name="cawing">
+		<description>Carrier Air Wing (World 901012)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="cae_30a.11f" size="131072" crc="91fceacd" sha1="4845999a96fee829264346ca399fdd64a8408001"/>
+		<rom name="cae_35a.11h" size="131072" crc="3ef03083" sha1="297dfc9ec1e0f07d6083bf5efaa0de8d0fb361fa"/>
+		<rom name="cae_31a.12f" size="131072" crc="e5b75caf" sha1="4d04220c78620867b7598deea5685bbe88298ae6"/>
+		<rom name="cae_36a.12h" size="131072" crc="c73fd713" sha1="fa202c252b2cc5972d42d634c466d89cf8b5d178"/>
+		<rom name="ca-32m.8h" size="524288" crc="0c4837d4" sha1="1c61958b43066b59d86eb4bae0b52c3109be4b07"/>
+		<rom name="ca-5m.7a" size="524288" crc="66d4cc37" sha1="d355ea64ff29d228dcbfeee72bcf11882bf1cd9d"/>
+		<rom name="ca-7m.9a" size="524288" crc="b6f896f2" sha1="bdb6820b81fbce77d7eacb01777af7c380490402"/>
+		<rom name="ca-1m.3a" size="524288" crc="4d0620fd" sha1="5f62cd551b6a230edefd81fa60c10c84186ca804"/>
+		<rom name="ca-3m.5a" size="524288" crc="0b0341c3" sha1="c31f0e78f49d94ea9dea20eb0cbd98a6c613bcbf"/>
+		<rom name="ca_9.12b" size="65536" crc="96fe7485" sha1="10466889dfc6bc8afd3075385e241a16372efbeb"/>
+		<rom name="ca_18.11c" size="131072" crc="4a613a2c" sha1="06e10644fc60925b85d2ca0888c9fa057bfe996a"/>
+		<rom name="ca_19.12c" size="131072" crc="74584493" sha1="5cfb15f1b9729323707972646313aee8ab3ac4eb"/>
 	</game>
 	<game name="csclub">
 		<description>Capcom Sports Club (Europe 971017)</description>
@@ -947,6 +988,64 @@
 		<rom name="vamex.12m" size="2097152" crc="816d255d" sha1="7fe50c315cb879ef9ba71aa8e4cc70e8a24a3617"/>
 		<rom name="vampj.key" merge="vampj.key" size="20" crc="8418cc6f" sha1="e7128ac94fc7c37a64e4640db08f1769215769e5"/>
 	</game>
+	<game name="dynwar">
+		<description>Dynasty Wars (USA, B-Board 89624B-?)</description>
+		<year>1989</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="30.11f" size="131072" crc="f9ec6d68" sha1="02912db2b48f77489b0b841c2a5414bfb49b93f4"/>
+		<rom name="35.11h" size="131072" crc="e41fff2f" sha1="a960c39c69f97b46d5efcbcd3e2bc652888094c4"/>
+		<rom name="31.12f" size="131072" crc="e3de76ff" sha1="fdc552312e10c91dd00bfa72e4e686ac356d2244"/>
+		<rom name="36.12h" size="131072" crc="7a13cfbf" sha1="c6b4d775a2e507fdefbb895cc75bb5bdb442218d"/>
+		<rom name="tkm-9.8h" size="524288" crc="93654bcf" sha1="c72daeb2a98d350568555059a3225343c219a1d2"/>
+		<rom name="tkm-5.7a" size="524288" crc="f64bb6a0" sha1="8c0ae0305704ad876bb1938e46550c68b0de8e8e"/>
+		<rom name="tkm-8.9a" size="524288" crc="21fe6274" sha1="f92e509d88d5e264be9c7812966d64ad9ac518e7"/>
+		<rom name="tkm-6.3a" size="524288" crc="0bf228cb" sha1="e72957155cb459c4dee50df2e53256f271528964"/>
+		<rom name="tkm-7.5a" size="524288" crc="1255dfb1" sha1="c943e3c989d5b20fbe24e38e54ee8ca294b3d182"/>
+		<rom name="tkm-1.8a" size="524288" crc="44f7661e" sha1="f29b5ad0c5dfd91a56a4a1084ce578cfe496dd6f"/>
+		<rom name="tkm-4.10a" size="524288" crc="a54c515d" sha1="bfa457cef7e29ae56ee9b10f60e233d82b4efc61"/>
+		<rom name="tkm-2.4a" size="524288" crc="ca5c687c" sha1="de47cb5a071ffb3ff408f60d45b79345032232a7"/>
+		<rom name="tkm-3.6a" size="524288" crc="f9fe6591" sha1="260da5f9e305cccd621b8b5b2073c79e161ddeb0"/>
+		<rom name="tke_17.12b" size="65536" crc="b3b79d4f" sha1="2b960545741d3b9a53ffbf3ed83030392aa02698"/>
+		<rom name="tke_18.11c" size="131072" crc="ac6e307d" sha1="b490ce625bb7ce0904b0fd121fbfbd5252790f7a"/>
+		<rom name="tke_19.12c" size="131072" crc="068741db" sha1="ab48aff639a7ac218b7d5304145e10e92d61fd9f"/>
+	</game>
+	<game name="ecofghtr">
+		<description>Eco Fighters (World 931203)</description>
+		<year>1993</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="uec.13m" size="2097152" crc="dcaf1436" sha1="ba124cc0bb10c1d1c07592a3623add4ed054182e"/>
+		<rom name="uec.15m" size="2097152" crc="2807df41" sha1="66a9800af435055737ce50a0b0ced7c5718c2004"/>
+		<rom name="uec.17m" size="2097152" crc="8a708d02" sha1="95ec527edc904a66e325667521b4d07d72579211"/>
+		<rom name="uec.19m" size="2097152" crc="de7be0ef" sha1="bf8df9a31f8923f4b726ea12fe8327368463ebe1"/>
+		<rom name="uec.14m" size="1048576" crc="1a003558" sha1="64bbd89e65dc0cf6f4ab5ea93a4cc6312d0d0802"/>
+		<rom name="uec.16m" size="1048576" crc="4ff8a6f9" sha1="03968a301417e8843d42d4e0db42aa0a3a38664b"/>
+		<rom name="uec.18m" size="1048576" crc="b167ae12" sha1="48c552d02caad27d680aa51170560794f2a51478"/>
+		<rom name="uec.20m" size="1048576" crc="1064bdc2" sha1="c51f75ac8d3f02a771feda0a933314a928555c4e"/>
+		<rom name="uec.01" size="131072" crc="c235bd15" sha1="feb7cd7db9dc0b9887b33eed9796bb0205fb719d"/>
+		<rom name="uec.11m" size="2097152" crc="81b25d39" sha1="448adfcc7d98873a48c710d857225cdd1580e5c9"/>
+		<rom name="uec.12m" size="2097152" crc="27729e52" sha1="a55c8159adf766dda70cb047f5ac85ce6bc0a3f3"/>
+	</game>
+	<game name="ecofghtru" cloneof="ecofghtr" romof="ecofghtr">
+		<description>Eco Fighters (USA 940215)</description>
+		<year>1993</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="uecu.03a" size="524288" crc="22d88a4d" sha1="0aa5a4b51ae98b8b3bfc65aef9449796ffad7f10"/>
+		<rom name="uecu.04a" size="524288" crc="6436cfcd" sha1="adb4e1ab2a01a1ea1b08a76ecf58654450e13cf9"/>
+		<rom name="uecu.05a" size="524288" crc="336f121b" sha1="93800c459b516382cc62cebeb456274f48322fab"/>
+		<rom name="uecu.06a" size="524288" crc="6f99d984" sha1="3f962197edab648bf87c1f2976956ea21e7ac3c4"/>
+		<rom name="uec.13m" merge="uec.13m" size="2097152" crc="dcaf1436" sha1="ba124cc0bb10c1d1c07592a3623add4ed054182e"/>
+		<rom name="uec.15m" merge="uec.15m" size="2097152" crc="2807df41" sha1="66a9800af435055737ce50a0b0ced7c5718c2004"/>
+		<rom name="uec.17m" merge="uec.17m" size="2097152" crc="8a708d02" sha1="95ec527edc904a66e325667521b4d07d72579211"/>
+		<rom name="uec.19m" merge="uec.19m" size="2097152" crc="de7be0ef" sha1="bf8df9a31f8923f4b726ea12fe8327368463ebe1"/>
+		<rom name="uec.14m" merge="uec.14m" size="1048576" crc="1a003558" sha1="64bbd89e65dc0cf6f4ab5ea93a4cc6312d0d0802"/>
+		<rom name="uec.16m" merge="uec.16m" size="1048576" crc="4ff8a6f9" sha1="03968a301417e8843d42d4e0db42aa0a3a38664b"/>
+		<rom name="uec.18m" merge="uec.18m" size="1048576" crc="b167ae12" sha1="48c552d02caad27d680aa51170560794f2a51478"/>
+		<rom name="uec.20m" merge="uec.20m" size="1048576" crc="1064bdc2" sha1="c51f75ac8d3f02a771feda0a933314a928555c4e"/>
+		<rom name="uec.01" merge="uec.01" size="131072" crc="c235bd15" sha1="feb7cd7db9dc0b9887b33eed9796bb0205fb719d"/>
+		<rom name="uec.11m" merge="uec.11m" size="2097152" crc="81b25d39" sha1="448adfcc7d98873a48c710d857225cdd1580e5c9"/>
+		<rom name="uec.12m" merge="uec.12m" size="2097152" crc="27729e52" sha1="a55c8159adf766dda70cb047f5ac85ce6bc0a3f3"/>
+		<rom name="ecofghtru.key" size="20" crc="611aa137" sha1="933e651779ea0b26b657de5dc62703e37821b07f"/>
+	</game>
 	<game name="ffight">
 		<description>Final Fight (World, set 1)</description>
 		<year>1989</year>
@@ -1070,6 +1169,114 @@
 		<rom name="ff_09.12b" merge="ff_09.12b" size="65536" crc="b8367eb5" sha1="ec3db29fdd6200e9a8f4f8073a7e34aef731354f"/>
 		<rom name="ff_18.11c" merge="ff_18.11c" size="131072" crc="375c66e7" sha1="36189e23209ce4ae5d9cbabd1574540d0591e7b3"/>
 		<rom name="ff_19.12c" merge="ff_19.12c" size="131072" crc="1ef137f9" sha1="974b5e72aa28b87ebfa7438efbdfeda769dedf5e"/>
+	</game>
+	<game name="forgottn">
+		<description>Forgotten Worlds (World, newer)</description>
+		<year>1988</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="lw40.12f" size="131072" crc="73e920b7" sha1="2df12fc1a66f488d06b0927db909da81466d7d07"/>
+		<rom name="lw41.12h" size="131072" crc="58210b9e" sha1="416cb56a81e74fce6f86c2b2519ba620457b785a"/>
+		<rom name="lw42.13f" size="131072" crc="bea45994" sha1="c419f65c5e0c11ae7508ec54412bf6b62fac4f72"/>
+		<rom name="lw43.13h" size="131072" crc="539b2339" sha1="8a9e452ef8ed05e0b956d36990266657d3077470"/>
+		<rom name="lw-07.10g" size="524288" crc="fd252a26" sha1="5cfb097984912a5167a8c7ec4c2e119b642f9970"/>
+		<rom name="lw_2.2b" size="131072" crc="4bd75fee" sha1="c27bfba951a0dc4f493937ceca335c50a1afeddf"/>
+		<rom name="lw_1.2a" size="131072" crc="65f41485" sha1="fb05dffc87ee2f2b1b6646d54b13671f8eee0429"/>
+		<rom name="lw-08.9b" size="524288" crc="25a8e43c" sha1="d57cee1fc508db2677e84882fb814e4d9ad20543"/>
+		<rom name="lw_18.5e" size="131072" crc="b4b6241b" sha1="92b6b530e18ce27ba8739ebba0d8096b1551026c"/>
+		<rom name="lw_17.5c" size="131072" crc="c5eea115" sha1="22fe692eaf9dd00a56a76f46c19fb76bb5e5f0d6"/>
+		<rom name="lw_30.8h" size="131072" crc="b385954e" sha1="d33adb5842e7b85d304836bd92a7a96be4ff3694"/>
+		<rom name="lw_29.8f" size="131072" crc="7bda1ac6" sha1="5b8bd05f52798f98ae16efa2ff61c06e28a4e3a0"/>
+		<rom name="lw_4.3b" size="131072" crc="50cf757f" sha1="c70d7d34ac2d6671d40dd372e241ccb60bf3bf2b"/>
+		<rom name="lw_3.3a" size="131072" crc="c03ef278" sha1="ad33b01bd8194025a2ecf7755894d6d638da457a"/>
+		<rom name="lw_20.7e" size="131072" crc="df1a3665" sha1="7ba9c0edc64d4f9a8563533ce723a0a748352a15"/>
+		<rom name="lw_19.7c" size="131072" crc="15af8440" sha1="5afd0e833593f1a78487af489fe4384ab68f52b1"/>
+		<rom name="lw_32.9h" size="131072" crc="30967a15" sha1="6f6c6ca2f40aa9beec63ed64f0571bebc7c1aa50"/>
+		<rom name="lw_31.9f" size="131072" crc="c49d37fb" sha1="ce400261a0f8d5a9b95d3823f8f52de87b8007f1"/>
+		<rom name="lw-02.6b" size="524288" crc="43e6c5c8" sha1="d3e6c971de0477ec4e178adc82508208dd8b397f"/>
+		<rom name="lw_14.10b" size="131072" crc="82862cce" sha1="727ca4ee55e076185b071a49afc87533fde9ec27"/>
+		<rom name="lw_13.10a" size="131072" crc="b81c0e96" sha1="09f4235786b8ff92a57112669c0385b64477eb01"/>
+		<rom name="lw-06.9d" size="524288" crc="5b9edffc" sha1="6fd8f4a3ab070733b52365ab1945bf86acb2bf62"/>
+		<rom name="lw_26.10e" size="131072" crc="57bcd032" sha1="6db0f96fb909ed02fe4b7ee25fe662ea23f884d2"/>
+		<rom name="lw_25.10c" size="131072" crc="bac91554" sha1="52f5de144193e0f78b9824cc8fd6f934dc19bab0"/>
+		<rom name="lw_16.11b" size="131072" crc="40b26554" sha1="b4b27573d6c329bc2bc4c64fd857475bf2a10877"/>
+		<rom name="lw_15.11a" size="131072" crc="1b7d2e07" sha1="0edf4d4b314fd9c29e7915d5d1adef6f9617f921"/>
+		<rom name="lw_28.11e" size="131072" crc="a805ad30" sha1="baded4ab5fe4e87d53233b5df88edc693c292fc4"/>
+		<rom name="lw_27.11c" size="131072" crc="103c1bd2" sha1="fc7ce74e108c30554139e55651c5348b11e9e3bd"/>
+		<rom name="lw_37.13c" size="65536" crc="59df2a63" sha1="dfe1fffc7a17179a80a2ae623e93b30a7d6df20d"/>
+		<rom name="lw-03u.12e" size="131072" crc="807d051f" sha1="720e4733787b9b11f4d1cdce0892b69475802844"/>
+		<rom name="lw-04u.13e" size="131072" crc="e6cd098e" sha1="667f6e5736f76a1c4c450c4e2035574ea89d7910"/>
+	</game>
+	<game name="forgottna" cloneof="forgottn" romof="forgottn">
+		<description>Forgotten Worlds (World)</description>
+		<year>1988</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="lw11.12f" merge="lw40.12f" size="131072" crc="73e920b7" sha1="2df12fc1a66f488d06b0927db909da81466d7d07"/>
+		<rom name="lw15.12h" size="131072" crc="50d7012d" sha1="f82a28a835f0a83b26c2c8170b824447b1d7409f"/>
+		<rom name="lw10.13f" merge="lw42.13f" size="131072" crc="bea45994" sha1="c419f65c5e0c11ae7508ec54412bf6b62fac4f72"/>
+		<rom name="lw14.13h" merge="lw43.13h" size="131072" crc="539b2339" sha1="8a9e452ef8ed05e0b956d36990266657d3077470"/>
+		<rom name="lw-07.10g" merge="lw-07.10g" size="524288" crc="fd252a26" sha1="5cfb097984912a5167a8c7ec4c2e119b642f9970"/>
+		<rom name="lw_2.2b" merge="lw_2.2b" size="131072" crc="4bd75fee" sha1="c27bfba951a0dc4f493937ceca335c50a1afeddf"/>
+		<rom name="lw_1.2a" merge="lw_1.2a" size="131072" crc="65f41485" sha1="fb05dffc87ee2f2b1b6646d54b13671f8eee0429"/>
+		<rom name="lw-08.9b" merge="lw-08.9b" size="524288" crc="25a8e43c" sha1="d57cee1fc508db2677e84882fb814e4d9ad20543"/>
+		<rom name="lw_18.5e" merge="lw_18.5e" size="131072" crc="b4b6241b" sha1="92b6b530e18ce27ba8739ebba0d8096b1551026c"/>
+		<rom name="lw_17.5c" merge="lw_17.5c" size="131072" crc="c5eea115" sha1="22fe692eaf9dd00a56a76f46c19fb76bb5e5f0d6"/>
+		<rom name="lw_30.8h" merge="lw_30.8h" size="131072" crc="b385954e" sha1="d33adb5842e7b85d304836bd92a7a96be4ff3694"/>
+		<rom name="lw_29.8f" merge="lw_29.8f" size="131072" crc="7bda1ac6" sha1="5b8bd05f52798f98ae16efa2ff61c06e28a4e3a0"/>
+		<rom name="lw_4.3b" merge="lw_4.3b" size="131072" crc="50cf757f" sha1="c70d7d34ac2d6671d40dd372e241ccb60bf3bf2b"/>
+		<rom name="lw_3.3a" merge="lw_3.3a" size="131072" crc="c03ef278" sha1="ad33b01bd8194025a2ecf7755894d6d638da457a"/>
+		<rom name="lw_20.7e" merge="lw_20.7e" size="131072" crc="df1a3665" sha1="7ba9c0edc64d4f9a8563533ce723a0a748352a15"/>
+		<rom name="lw_19.7c" merge="lw_19.7c" size="131072" crc="15af8440" sha1="5afd0e833593f1a78487af489fe4384ab68f52b1"/>
+		<rom name="lw_32.9h" merge="lw_32.9h" size="131072" crc="30967a15" sha1="6f6c6ca2f40aa9beec63ed64f0571bebc7c1aa50"/>
+		<rom name="lw_31.9f" merge="lw_31.9f" size="131072" crc="c49d37fb" sha1="ce400261a0f8d5a9b95d3823f8f52de87b8007f1"/>
+		<rom name="lw-02.6b" merge="lw-02.6b" size="524288" crc="43e6c5c8" sha1="d3e6c971de0477ec4e178adc82508208dd8b397f"/>
+		<rom name="lw_14.10b" merge="lw_14.10b" size="131072" crc="82862cce" sha1="727ca4ee55e076185b071a49afc87533fde9ec27"/>
+		<rom name="lw_13.10a" merge="lw_13.10a" size="131072" crc="b81c0e96" sha1="09f4235786b8ff92a57112669c0385b64477eb01"/>
+		<rom name="lw-06.9d" merge="lw-06.9d" size="524288" crc="5b9edffc" sha1="6fd8f4a3ab070733b52365ab1945bf86acb2bf62"/>
+		<rom name="lw_26.10e" merge="lw_26.10e" size="131072" crc="57bcd032" sha1="6db0f96fb909ed02fe4b7ee25fe662ea23f884d2"/>
+		<rom name="lw_25.10c" merge="lw_25.10c" size="131072" crc="bac91554" sha1="52f5de144193e0f78b9824cc8fd6f934dc19bab0"/>
+		<rom name="lw_16.11b" merge="lw_16.11b" size="131072" crc="40b26554" sha1="b4b27573d6c329bc2bc4c64fd857475bf2a10877"/>
+		<rom name="lw_15.11a" merge="lw_15.11a" size="131072" crc="1b7d2e07" sha1="0edf4d4b314fd9c29e7915d5d1adef6f9617f921"/>
+		<rom name="lw_28.11e" merge="lw_28.11e" size="131072" crc="a805ad30" sha1="baded4ab5fe4e87d53233b5df88edc693c292fc4"/>
+		<rom name="lw_27.11c" merge="lw_27.11c" size="131072" crc="103c1bd2" sha1="fc7ce74e108c30554139e55651c5348b11e9e3bd"/>
+		<rom name="lw_00.13c" merge="lw_37.13c" size="65536" crc="59df2a63" sha1="dfe1fffc7a17179a80a2ae623e93b30a7d6df20d"/>
+		<rom name="lw-03u.12e" merge="lw-03u.12e" size="131072" crc="807d051f" sha1="720e4733787b9b11f4d1cdce0892b69475802844"/>
+		<rom name="lw-04u.13e" merge="lw-04u.13e" size="131072" crc="e6cd098e" sha1="667f6e5736f76a1c4c450c4e2035574ea89d7910"/>
+	</game>
+	<game name="forgottnuaa" cloneof="forgottn" romof="forgottn">
+		<description>Forgotten Worlds (USA, B-Board 88618B-2, Rev. AA)</description>
+		<year>1988</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="lwu_11aa.14f" merge="lw40.12f" size="131072" crc="73e920b7" sha1="2df12fc1a66f488d06b0927db909da81466d7d07"/>
+		<rom name="lwu_15aa.14g" size="131072" crc="e47524b9" sha1="2fad1e59432cb63017caf691bb28eb7cbcecb3c6"/>
+		<rom name="lwu_10aa.13f" merge="lw42.13f" size="131072" crc="bea45994" sha1="c419f65c5e0c11ae7508ec54412bf6b62fac4f72"/>
+		<rom name="lwu_14aa.13g" merge="lw43.13h" size="131072" crc="539b2339" sha1="8a9e452ef8ed05e0b956d36990266657d3077470"/>
+		<rom name="lw-07.13e" merge="lw-07.10g" size="524288" crc="fd252a26" sha1="5cfb097984912a5167a8c7ec4c2e119b642f9970"/>
+		<rom name="lw_2.2b" merge="lw_2.2b" size="131072" crc="4bd75fee" sha1="c27bfba951a0dc4f493937ceca335c50a1afeddf"/>
+		<rom name="lw_1.2a" merge="lw_1.2a" size="131072" crc="65f41485" sha1="fb05dffc87ee2f2b1b6646d54b13671f8eee0429"/>
+		<rom name="lw-08.9f" merge="lw-08.9b" size="524288" crc="25a8e43c" sha1="d57cee1fc508db2677e84882fb814e4d9ad20543"/>
+		<rom name="lw_18.5e" merge="lw_18.5e" size="131072" crc="b4b6241b" sha1="92b6b530e18ce27ba8739ebba0d8096b1551026c"/>
+		<rom name="lw_17.5c" merge="lw_17.5c" size="131072" crc="c5eea115" sha1="22fe692eaf9dd00a56a76f46c19fb76bb5e5f0d6"/>
+		<rom name="lw_30.8h" merge="lw_30.8h" size="131072" crc="b385954e" sha1="d33adb5842e7b85d304836bd92a7a96be4ff3694"/>
+		<rom name="lw_29.8f" merge="lw_29.8f" size="131072" crc="7bda1ac6" sha1="5b8bd05f52798f98ae16efa2ff61c06e28a4e3a0"/>
+		<rom name="lw_4.3b" merge="lw_4.3b" size="131072" crc="50cf757f" sha1="c70d7d34ac2d6671d40dd372e241ccb60bf3bf2b"/>
+		<rom name="lw_3.3a" merge="lw_3.3a" size="131072" crc="c03ef278" sha1="ad33b01bd8194025a2ecf7755894d6d638da457a"/>
+		<rom name="lw_20.7e" merge="lw_20.7e" size="131072" crc="df1a3665" sha1="7ba9c0edc64d4f9a8563533ce723a0a748352a15"/>
+		<rom name="lw_19.7c" merge="lw_19.7c" size="131072" crc="15af8440" sha1="5afd0e833593f1a78487af489fe4384ab68f52b1"/>
+		<rom name="lw_32.9h" merge="lw_32.9h" size="131072" crc="30967a15" sha1="6f6c6ca2f40aa9beec63ed64f0571bebc7c1aa50"/>
+		<rom name="lw_31.9f" merge="lw_31.9f" size="131072" crc="c49d37fb" sha1="ce400261a0f8d5a9b95d3823f8f52de87b8007f1"/>
+		<rom name="lw-02.12d" merge="lw-02.6b" size="524288" crc="43e6c5c8" sha1="d3e6c971de0477ec4e178adc82508208dd8b397f"/>
+		<rom name="lw_14.10b" merge="lw_14.10b" size="131072" crc="82862cce" sha1="727ca4ee55e076185b071a49afc87533fde9ec27"/>
+		<rom name="lw_13.10a" merge="lw_13.10a" size="131072" crc="b81c0e96" sha1="09f4235786b8ff92a57112669c0385b64477eb01"/>
+		<rom name="lw-06.12e" merge="lw-06.9d" size="524288" crc="5b9edffc" sha1="6fd8f4a3ab070733b52365ab1945bf86acb2bf62"/>
+		<rom name="lw_26.10e" merge="lw_26.10e" size="131072" crc="57bcd032" sha1="6db0f96fb909ed02fe4b7ee25fe662ea23f884d2"/>
+		<rom name="lw_25.10c" merge="lw_25.10c" size="131072" crc="bac91554" sha1="52f5de144193e0f78b9824cc8fd6f934dc19bab0"/>
+		<rom name="lw_16.11b" merge="lw_16.11b" size="131072" crc="40b26554" sha1="b4b27573d6c329bc2bc4c64fd857475bf2a10877"/>
+		<rom name="lw_15.11a" merge="lw_15.11a" size="131072" crc="1b7d2e07" sha1="0edf4d4b314fd9c29e7915d5d1adef6f9617f921"/>
+		<rom name="lw_28.11e" merge="lw_28.11e" size="131072" crc="a805ad30" sha1="baded4ab5fe4e87d53233b5df88edc693c292fc4"/>
+		<rom name="lw_27.11c" merge="lw_27.11c" size="131072" crc="103c1bd2" sha1="fc7ce74e108c30554139e55651c5348b11e9e3bd"/>
+		<rom name="lwu_00.14a" merge="lw_37.13c" size="65536" crc="59df2a63" sha1="dfe1fffc7a17179a80a2ae623e93b30a7d6df20d"/>
+		<rom name="lw-03u.14c" merge="lw-03u.12e" size="131072" crc="807d051f" sha1="720e4733787b9b11f4d1cdce0892b69475802844"/>
+		<rom name="lw-04u.13c" merge="lw-04u.13e" size="131072" crc="e6cd098e" sha1="667f6e5736f76a1c4c450c4e2035574ea89d7910"/>
 	</game>
 	<game name="ghouls">
 		<description>Ghouls'n Ghosts (World)</description>
@@ -1283,6 +1490,24 @@
 		<rom name="hs2.11m" merge="hs2.11m" size="8388608" crc="0e15c359" sha1="176108b0d76d821a849324680aba0cd04b5016c1"/>
 		<rom name="hsf2j.key" size="20" crc="19455a93" sha1="925cee29b37cb7a4048383ac715ad96f83280d37"/>
 	</game>
+	<game name="knights">
+		<description>Knights of the Round (World 911127)</description>
+		<year>1991</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="kr_23e.8f" size="524288" crc="1b3997eb" sha1="724b68eff319fcdf0dd3bc1eb6662996c1f6ecd9"/>
+		<rom name="kr_22.7f" size="524288" crc="d0b671a9" sha1="9865472c5fc3f617345e23b5de5a9ba177945b5a"/>
+		<rom name="kr-5m.3a" size="524288" crc="9e36c1a4" sha1="772daae74e119371dfb76fde9775bda78a8ba125"/>
+		<rom name="kr-7m.5a" size="524288" crc="c5832cae" sha1="a188cf401cd3a2909b377d3059f14d22ec3b0643"/>
+		<rom name="kr-1m.4a" size="524288" crc="f095be2d" sha1="0427d1574062f277a9d04440019d5638b05de561"/>
+		<rom name="kr-3m.6a" size="524288" crc="179dfd96" sha1="b1844e69da7ab13474da569978d5b47deb8eb2be"/>
+		<rom name="kr-6m.7a" size="524288" crc="1f4298d2" sha1="4b162a7f649b0bcd676f8ca0c5eee9a1250d6452"/>
+		<rom name="kr-8m.9a" size="524288" crc="37fa8751" sha1="b88b39d1f08621f15a5620095aef998346fa9891"/>
+		<rom name="kr-2m.8a" size="524288" crc="0200bc3d" sha1="c900b1be2b4e49b951e5c1e3fd1e19d21b82986e"/>
+		<rom name="kr-4m.10a" size="524288" crc="0bb2b4e7" sha1="983b800925d58e4aeb4e5105f93ed5faf66d009c"/>
+		<rom name="kr_09.11a" size="65536" crc="5e44d9ee" sha1="47a7503321be8d52b5c44af838e3bb82ee15a415"/>
+		<rom name="kr_18.11c" size="131072" crc="da69d15f" sha1="9616207e693bae85705f786cef60b9f6951b5067"/>
+		<rom name="kr_19.12c" size="131072" crc="bfc654e9" sha1="01b3d92e4dedf55ea3933d387c7ddb9ba2549773"/>
+	</game>
 	<game name="kod">
 		<description>The King of Dragons (World 910805)</description>
 		<year>1991</year>
@@ -1394,6 +1619,172 @@
 		<rom name="mb-q7.3m" size="524288" crc="041e49ba" sha1="3220b033a5c0cfbbe75c0c113cf2db39fb093a7e"/>
 		<rom name="mb-q8.4m" size="524288" crc="59fe702a" sha1="807178dfc6d864e49fd7aabb5c4895835cf0e85b"/>
 	</game>
+	<game name="megaman">
+		<description>Mega Man: The Power Battle (CPS1, USA 951006)</description>
+		<year>1995</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rcmu_23b.8f" size="524288" crc="1cd33c7a" sha1="687fb3b6d660d7350447193f1911c47972e7a020"/>
+		<rom name="rcmu_22b.7f" size="524288" crc="708268c4" sha1="554e011cad285b95dd1b6aa19be61b2413662a3a"/>
+		<rom name="rcmu_21a.6f" size="524288" crc="4376ea95" sha1="7370ceffca513aa9f68a74f6869d561476589200"/>
+		<rom name="rcm_01.3a" size="524288" crc="6ecdf13f" sha1="2a8fe06bf5011e3f990f90d9224f91d8631ec0cc"/>
+		<rom name="rcm_02.4a" size="524288" crc="944d4f0f" sha1="665dc9a537e9c9b565f6136f939ff5c2861f875f"/>
+		<rom name="rcm_03.5a" size="524288" crc="36f3073c" sha1="457d68e63599d06a136e152a9ad60adac1c91edd"/>
+		<rom name="rcm_04.6a" size="524288" crc="54e622ff" sha1="36f6297e3d410f041be5e582919478b0d52520ca"/>
+		<rom name="rcm_05.7a" size="524288" crc="5dd131fd" sha1="1a7fc8cf38901245d40901996e946e7ad9c0e0c5"/>
+		<rom name="rcm_06.8a" size="524288" crc="f0faf813" sha1="adff01c2ecc4c8ce6f8a50cbd07d8f8bb9f48168"/>
+		<rom name="rcm_07.9a" size="524288" crc="826de013" sha1="47f36b1d92a487c43c8dadc8293b8e6f40649286"/>
+		<rom name="rcm_08.10a" size="524288" crc="fbff64cf" sha1="f0cb531ef195dc1dcd224a208906a62fb5d199a1"/>
+		<rom name="rcm_10.3c" size="524288" crc="4dc8ada9" sha1="776c2b3ef24c2b8f390c05a9c6728b14ceec696e"/>
+		<rom name="rcm_11.4c" size="524288" crc="f2b9ee06" sha1="db315b00d1caed1a8c0f6e0ae726e8fa05b011fa"/>
+		<rom name="rcm_12.5c" size="524288" crc="fed5f203" sha1="23db14490519b5e2d0bb92ffe6e14540d1999e4b"/>
+		<rom name="rcm_13.6c" size="524288" crc="5069d4a9" sha1="b832b98be94371af52bd4bb911e18ec57430a7db"/>
+		<rom name="rcm_14.7c" size="524288" crc="303be3bd" sha1="1e5c3fd71966ea9f457840c40582795b501c323e"/>
+		<rom name="rcm_15.8c" size="524288" crc="4f2d372f" sha1="db6a94d1f92c1b96e404b38ebcb1eedbec3ae6cc"/>
+		<rom name="rcm_16.9c" size="524288" crc="93d97fde" sha1="e4be5216f98ad08a9118d629d398be2bd54e2e2a"/>
+		<rom name="rcm_17.10c" size="524288" crc="92371042" sha1="c55833cbaddcc986edd23c009a3e3c7ff09c2708"/>
+		<rom name="rcm_09.11a" size="65536" crc="22ac8f5f" sha1="d1441d880f98034645cb4fcecd7bb746bde638af"/>
+		<rom name="rcm_18.11c" size="131072" crc="80f1f8aa" sha1="4a5b7b2a6941ad68da7472c63362c7bcd353fa54"/>
+		<rom name="rcm_19.12c" size="131072" crc="f257dbe1" sha1="967def6b6f93039dbc46373caabeb3301577be75"/>
+	</game>
+	<game name="megaman2">
+		<description>Mega Man 2: The Power Fighters (USA 960708)</description>
+		<year>1996</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rm2u.03" size="524288" crc="8ffc2cd1" sha1="919ef08311008288b31ed42fb13172580d50433a"/>
+		<rom name="rm2u.04" size="524288" crc="bb30083a" sha1="466b818a01ad367a8df6df8661f616f5a0236714"/>
+		<rom name="rm2.05" size="524288" crc="02ee9efc" sha1="1b80c40389b51a03b930051f232630616c12e6c5"/>
+		<rom name="rm2.14m" size="2097152" crc="9b1f00b4" sha1="c1c5c2d9d00121425ae6598444d704f420ef4eef"/>
+		<rom name="rm2.16m" size="2097152" crc="c2bb0c24" sha1="38724c49d9db49765a4ed9bc2dc8f57cec45ec7c"/>
+		<rom name="rm2.18m" size="2097152" crc="12257251" sha1="20cb58afda0e6200991277817485340a6a41ae2b"/>
+		<rom name="rm2.20m" size="2097152" crc="f9b6e786" sha1="aeb4acff7208e66a35198143fd2478039fdaa3a6"/>
+		<rom name="rm2.01a" size="131072" crc="d18e7859" sha1="0939fac70042d0b4db5c2fdcef1f79b95febd45e"/>
+		<rom name="rm2.02" size="131072" crc="c463ece0" sha1="5c3e41eb61610b3f8c431206f6672907e3a0bdb0"/>
+		<rom name="rm2.11m" size="2097152" crc="2106174d" sha1="0a35d9ca8ebcad74904b20648d5320f839d6377e"/>
+		<rom name="rm2.12m" size="2097152" crc="546c1636" sha1="f96b172ab899f2c6ee17a5dd1fb61af9432e3cd2"/>
+		<rom name="megaman2.key" size="20" crc="6828ed6d" sha1="1039ed396ee580dc46d104fa4cd97b6e67930ede"/>
+	</game>
+	<game name="megaman2a" cloneof="megaman2" romof="megaman2">
+		<description>Mega Man 2: The Power Fighters (Asia 960708)</description>
+		<year>1996</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rm2a.03" size="524288" crc="2b330ca7" sha1="afa86ef73f5660600d18ff221ed135c026042e05"/>
+		<rom name="rm2a.04" size="524288" crc="8b47942b" sha1="160574a38e89d31b975c56264f3f5a7a68ce760c"/>
+		<rom name="rm2.05" merge="rm2.05" size="524288" crc="02ee9efc" sha1="1b80c40389b51a03b930051f232630616c12e6c5"/>
+		<rom name="rm2.14m" merge="rm2.14m" size="2097152" crc="9b1f00b4" sha1="c1c5c2d9d00121425ae6598444d704f420ef4eef"/>
+		<rom name="rm2.16m" merge="rm2.16m" size="2097152" crc="c2bb0c24" sha1="38724c49d9db49765a4ed9bc2dc8f57cec45ec7c"/>
+		<rom name="rm2.18m" merge="rm2.18m" size="2097152" crc="12257251" sha1="20cb58afda0e6200991277817485340a6a41ae2b"/>
+		<rom name="rm2.20m" merge="rm2.20m" size="2097152" crc="f9b6e786" sha1="aeb4acff7208e66a35198143fd2478039fdaa3a6"/>
+		<rom name="rm2.01a" merge="rm2.01a" size="131072" crc="d18e7859" sha1="0939fac70042d0b4db5c2fdcef1f79b95febd45e"/>
+		<rom name="rm2.02" merge="rm2.02" size="131072" crc="c463ece0" sha1="5c3e41eb61610b3f8c431206f6672907e3a0bdb0"/>
+		<rom name="rm2.11m" merge="rm2.11m" size="2097152" crc="2106174d" sha1="0a35d9ca8ebcad74904b20648d5320f839d6377e"/>
+		<rom name="rm2.12m" merge="rm2.12m" size="2097152" crc="546c1636" sha1="f96b172ab899f2c6ee17a5dd1fb61af9432e3cd2"/>
+		<rom name="megaman2a.key" size="20" crc="d6e8dcd7" sha1="8aef786fc619ecc7572f4dc166bae789bf436c6b"/>
+	</game>
+	<game name="megamana" cloneof="megaman" romof="megaman">
+		<description>Mega Man: The Power Battle (CPS1, Asia 951006)</description>
+		<year>1995</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rcma_23b.8f" size="524288" crc="61e4a397" sha1="a90b1cbef4206a4554398bc458a4b3e2c46d4c4f"/>
+		<rom name="rcma_22b.7f" merge="rcmu_22b.7f" size="524288" crc="708268c4" sha1="554e011cad285b95dd1b6aa19be61b2413662a3a"/>
+		<rom name="rcma_21a.6f" merge="rcmu_21a.6f" size="524288" crc="4376ea95" sha1="7370ceffca513aa9f68a74f6869d561476589200"/>
+		<rom name="rcm_01.3a" merge="rcm_01.3a" size="524288" crc="6ecdf13f" sha1="2a8fe06bf5011e3f990f90d9224f91d8631ec0cc"/>
+		<rom name="rcm_02.4a" merge="rcm_02.4a" size="524288" crc="944d4f0f" sha1="665dc9a537e9c9b565f6136f939ff5c2861f875f"/>
+		<rom name="rcm_03.5a" merge="rcm_03.5a" size="524288" crc="36f3073c" sha1="457d68e63599d06a136e152a9ad60adac1c91edd"/>
+		<rom name="rcm_04.6a" merge="rcm_04.6a" size="524288" crc="54e622ff" sha1="36f6297e3d410f041be5e582919478b0d52520ca"/>
+		<rom name="rcm_05.7a" merge="rcm_05.7a" size="524288" crc="5dd131fd" sha1="1a7fc8cf38901245d40901996e946e7ad9c0e0c5"/>
+		<rom name="rcm_06.8a" merge="rcm_06.8a" size="524288" crc="f0faf813" sha1="adff01c2ecc4c8ce6f8a50cbd07d8f8bb9f48168"/>
+		<rom name="rcm_07.9a" merge="rcm_07.9a" size="524288" crc="826de013" sha1="47f36b1d92a487c43c8dadc8293b8e6f40649286"/>
+		<rom name="rcm_08.10a" merge="rcm_08.10a" size="524288" crc="fbff64cf" sha1="f0cb531ef195dc1dcd224a208906a62fb5d199a1"/>
+		<rom name="rcm_10.3c" merge="rcm_10.3c" size="524288" crc="4dc8ada9" sha1="776c2b3ef24c2b8f390c05a9c6728b14ceec696e"/>
+		<rom name="rcm_11.4c" merge="rcm_11.4c" size="524288" crc="f2b9ee06" sha1="db315b00d1caed1a8c0f6e0ae726e8fa05b011fa"/>
+		<rom name="rcm_12.5c" merge="rcm_12.5c" size="524288" crc="fed5f203" sha1="23db14490519b5e2d0bb92ffe6e14540d1999e4b"/>
+		<rom name="rcm_13.6c" merge="rcm_13.6c" size="524288" crc="5069d4a9" sha1="b832b98be94371af52bd4bb911e18ec57430a7db"/>
+		<rom name="rcm_14.7c" merge="rcm_14.7c" size="524288" crc="303be3bd" sha1="1e5c3fd71966ea9f457840c40582795b501c323e"/>
+		<rom name="rcm_15.8c" merge="rcm_15.8c" size="524288" crc="4f2d372f" sha1="db6a94d1f92c1b96e404b38ebcb1eedbec3ae6cc"/>
+		<rom name="rcm_16.9c" merge="rcm_16.9c" size="524288" crc="93d97fde" sha1="e4be5216f98ad08a9118d629d398be2bd54e2e2a"/>
+		<rom name="rcm_17.10c" merge="rcm_17.10c" size="524288" crc="92371042" sha1="c55833cbaddcc986edd23c009a3e3c7ff09c2708"/>
+		<rom name="rcm_09.11a" merge="rcm_09.11a" size="65536" crc="22ac8f5f" sha1="d1441d880f98034645cb4fcecd7bb746bde638af"/>
+		<rom name="rcm_18.11c" merge="rcm_18.11c" size="131072" crc="80f1f8aa" sha1="4a5b7b2a6941ad68da7472c63362c7bcd353fa54"/>
+		<rom name="rcm_19.12c" merge="rcm_19.12c" size="131072" crc="f257dbe1" sha1="967def6b6f93039dbc46373caabeb3301577be75"/>
+	</game>
+	<game name="mercs">
+		<description>Mercs (World 900302)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="so2_30e.11f" size="131072" crc="e17f9bf7" sha1="f44bb378de428b429c97a21f74829182d3187ace"/>
+		<rom name="so2_35e.11h" size="131072" crc="78e63575" sha1="5776de0daaaedd0dec2cec8d088a0fd8bb3d4dbe"/>
+		<rom name="so2_31e.12f" size="131072" crc="51204d36" sha1="af288fc369d092f38ea73be967705aacade06f28"/>
+		<rom name="so2_36e.12h" size="131072" crc="9cfba8b4" sha1="df8ee5e3a68f056f68f096c46fdb548f63d29446"/>
+		<rom name="so2-32m.8h" size="524288" crc="2eb5cf0c" sha1="e0d765fb6957d156ffd40cabf51ba6098cbbeb19"/>
+		<rom name="so2-6m.8a" size="524288" crc="aa6102af" sha1="4a45f3547a3640f256e5e20bfd72784f880f03f5"/>
+		<rom name="so2-8m.10a" size="524288" crc="839e6869" sha1="7741141a9f1b1e2956edc1d11f9cc3974390c4ed"/>
+		<rom name="so2-2m.4a" size="524288" crc="597c2875" sha1="440bd04db2c121a6976e5e1027071d28812942d3"/>
+		<rom name="so2-4m.6a" size="524288" crc="912a9ca0" sha1="b226a4a388e57e23d7a7559773ebee434125a2e4"/>
+		<rom name="so2_24.7d" size="131072" crc="3f254efe" sha1="5db36eb98a6d3c7acccb561d92c1988d1330cbbf"/>
+		<rom name="so2_14.7c" size="131072" crc="f5a8905e" sha1="fada8b635d490c06b75711ed505a025bb0aa4454"/>
+		<rom name="so2_26.9d" size="131072" crc="f3aa5a4a" sha1="bcb3396de5524fffd4110bfbeeeca1c936990eb3"/>
+		<rom name="so2_16.9c" size="131072" crc="b43cd1a8" sha1="01c2bb802469848a172968802a674c0045a8b8dc"/>
+		<rom name="so2_20.3d" size="131072" crc="8ca751a3" sha1="e93bbe7311f14e7e3cbfb42b83fd7fee4bb9cefc"/>
+		<rom name="so2_10.3c" size="131072" crc="e9f569fd" sha1="39ae9eacdf1f35ef90d131444c37958d7aaf7238"/>
+		<rom name="so2_22.5d" size="131072" crc="fce9a377" sha1="5de5f696f63326f2cb4c38bcb05e07bcf2246071"/>
+		<rom name="so2_12.5c" size="131072" crc="b7df8a06" sha1="b42cb0d3f55a1e8fe8afbbd9aeae50074cdc5f08"/>
+		<rom name="so2_09.12b" size="65536" crc="d09d7c7a" sha1="8e8532be08818c855d9c3ce45716eb07cfab5767"/>
+		<rom name="so2_18.11c" size="131072" crc="bbea1643" sha1="d43d68a120550067bf0b181f88687ad230cd7908"/>
+		<rom name="so2_19.12c" size="131072" crc="ac58aa71" sha1="93102272e358bc49d3936302efdc5bb68df84d68"/>
+	</game>
+	<game name="mercsj" cloneof="mercs" romof="mercs">
+		<description>Senjou no Ookami II (Japan 900302)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="so2_36.12f" merge="so2_30e.11f" size="131072" crc="e17f9bf7" sha1="f44bb378de428b429c97a21f74829182d3187ace"/>
+		<rom name="so2_42.12h" size="131072" crc="2c3884c6" sha1="98c3e93741d2344fe0a699aacdc5038bdd9007a0"/>
+		<rom name="so2_37.13f" merge="so2_31e.12f" size="131072" crc="51204d36" sha1="af288fc369d092f38ea73be967705aacade06f28"/>
+		<rom name="so2_43.13h" merge="so2_36e.12h" size="131072" crc="9cfba8b4" sha1="df8ee5e3a68f056f68f096c46fdb548f63d29446"/>
+		<rom name="so2_34.10f" size="131072" crc="b8dae95f" sha1="2db4a20afd40b772a16f1bee999a0b82d3379ac7"/>
+		<rom name="so2_40.10h" size="131072" crc="de37771c" sha1="45e1e2ef4e46dbe8881e809d700fdd3d06a03c92"/>
+		<rom name="so2_35.11f" size="131072" crc="7d24394d" sha1="2f4cf51fcfc1b960b68cfe3f1b75914402f2c702"/>
+		<rom name="so2_41.11h" size="131072" crc="914f85e0" sha1="0b32adf2d3c83e187a5f670de18728726fabb731"/>
+		<rom name="so2-6m.8a" merge="so2-6m.8a" size="524288" crc="aa6102af" sha1="4a45f3547a3640f256e5e20bfd72784f880f03f5"/>
+		<rom name="so2-8m.10a" merge="so2-8m.10a" size="524288" crc="839e6869" sha1="7741141a9f1b1e2956edc1d11f9cc3974390c4ed"/>
+		<rom name="so2-2m.4a" merge="so2-2m.4a" size="524288" crc="597c2875" sha1="440bd04db2c121a6976e5e1027071d28812942d3"/>
+		<rom name="so2-4m.6a" merge="so2-4m.6a" size="524288" crc="912a9ca0" sha1="b226a4a388e57e23d7a7559773ebee434125a2e4"/>
+		<rom name="so2_11.7b" merge="so2_24.7d" size="131072" crc="3f254efe" sha1="5db36eb98a6d3c7acccb561d92c1988d1330cbbf"/>
+		<rom name="so2_03.7a" merge="so2_14.7c" size="131072" crc="f5a8905e" sha1="fada8b635d490c06b75711ed505a025bb0aa4454"/>
+		<rom name="so2_15.11b" merge="so2_26.9d" size="131072" crc="f3aa5a4a" sha1="bcb3396de5524fffd4110bfbeeeca1c936990eb3"/>
+		<rom name="so2_07.11a" merge="so2_16.9c" size="131072" crc="b43cd1a8" sha1="01c2bb802469848a172968802a674c0045a8b8dc"/>
+		<rom name="so2_26.8e" merge="so2_20.3d" size="131072" crc="8ca751a3" sha1="e93bbe7311f14e7e3cbfb42b83fd7fee4bb9cefc"/>
+		<rom name="so2_19.8c" merge="so2_10.3c" size="131072" crc="e9f569fd" sha1="39ae9eacdf1f35ef90d131444c37958d7aaf7238"/>
+		<rom name="so2_28.10e" merge="so2_22.5d" size="131072" crc="fce9a377" sha1="5de5f696f63326f2cb4c38bcb05e07bcf2246071"/>
+		<rom name="so2_21.10c" merge="so2_12.5c" size="131072" crc="b7df8a06" sha1="b42cb0d3f55a1e8fe8afbbd9aeae50074cdc5f08"/>
+		<rom name="so2_23.13b" merge="so2_09.12b" size="65536" crc="d09d7c7a" sha1="8e8532be08818c855d9c3ce45716eb07cfab5767"/>
+		<rom name="so2_30.12c" merge="so2_18.11c" size="131072" crc="bbea1643" sha1="d43d68a120550067bf0b181f88687ad230cd7908"/>
+		<rom name="so2_31.13c" merge="so2_19.12c" size="131072" crc="ac58aa71" sha1="93102272e358bc49d3936302efdc5bb68df84d68"/>
+	</game>
+	<game name="mercsur1" cloneof="mercs" romof="mercs">
+		<description>Mercs (USA 900302)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="so2_30.11f" merge="so2_30e.11f" size="131072" crc="e17f9bf7" sha1="f44bb378de428b429c97a21f74829182d3187ace"/>
+		<rom name="so2_35.11h" size="131072" crc="4477df61" sha1="e9b42357c7073c098e8fde7e7d0e4a6e3062fd0d"/>
+		<rom name="so2_31.12f" merge="so2_31e.12f" size="131072" crc="51204d36" sha1="af288fc369d092f38ea73be967705aacade06f28"/>
+		<rom name="so2_36.12h" merge="so2_36e.12h" size="131072" crc="9cfba8b4" sha1="df8ee5e3a68f056f68f096c46fdb548f63d29446"/>
+		<rom name="so2-32m.8h" merge="so2-32m.8h" size="524288" crc="2eb5cf0c" sha1="e0d765fb6957d156ffd40cabf51ba6098cbbeb19"/>
+		<rom name="so2-6m.8a" merge="so2-6m.8a" size="524288" crc="aa6102af" sha1="4a45f3547a3640f256e5e20bfd72784f880f03f5"/>
+		<rom name="so2-8m.10a" merge="so2-8m.10a" size="524288" crc="839e6869" sha1="7741141a9f1b1e2956edc1d11f9cc3974390c4ed"/>
+		<rom name="so2-2m.4a" merge="so2-2m.4a" size="524288" crc="597c2875" sha1="440bd04db2c121a6976e5e1027071d28812942d3"/>
+		<rom name="so2-4m.6a" merge="so2-4m.6a" size="524288" crc="912a9ca0" sha1="b226a4a388e57e23d7a7559773ebee434125a2e4"/>
+		<rom name="so2_24.7d" merge="so2_24.7d" size="131072" crc="3f254efe" sha1="5db36eb98a6d3c7acccb561d92c1988d1330cbbf"/>
+		<rom name="so2_14.7c" merge="so2_14.7c" size="131072" crc="f5a8905e" sha1="fada8b635d490c06b75711ed505a025bb0aa4454"/>
+		<rom name="so2_26.9d" merge="so2_26.9d" size="131072" crc="f3aa5a4a" sha1="bcb3396de5524fffd4110bfbeeeca1c936990eb3"/>
+		<rom name="so2_16.9c" merge="so2_16.9c" size="131072" crc="b43cd1a8" sha1="01c2bb802469848a172968802a674c0045a8b8dc"/>
+		<rom name="so2_20.3d" merge="so2_20.3d" size="131072" crc="8ca751a3" sha1="e93bbe7311f14e7e3cbfb42b83fd7fee4bb9cefc"/>
+		<rom name="so2_10.3c" merge="so2_10.3c" size="131072" crc="e9f569fd" sha1="39ae9eacdf1f35ef90d131444c37958d7aaf7238"/>
+		<rom name="so2_22.5d" merge="so2_22.5d" size="131072" crc="fce9a377" sha1="5de5f696f63326f2cb4c38bcb05e07bcf2246071"/>
+		<rom name="so2_12.5c" merge="so2_12.5c" size="131072" crc="b7df8a06" sha1="b42cb0d3f55a1e8fe8afbbd9aeae50074cdc5f08"/>
+		<rom name="so2_09.12b" merge="so2_09.12b" size="65536" crc="d09d7c7a" sha1="8e8532be08818c855d9c3ce45716eb07cfab5767"/>
+		<rom name="so2_18.11c" merge="so2_18.11c" size="131072" crc="bbea1643" sha1="d43d68a120550067bf0b181f88687ad230cd7908"/>
+		<rom name="so2_19.12c" merge="so2_19.12c" size="131072" crc="ac58aa71" sha1="93102272e358bc49d3936302efdc5bb68df84d68"/>
+	</game>
 	<game name="mmatrix">
 		<description>Mars Matrix: Hyper Solid Shooting (USA 000412)</description>
 		<year>2000</year>
@@ -1453,6 +1844,25 @@
 		<rom name="mmx.11m" merge="mmx.11m" size="4194304" crc="4180b39f" sha1="cabb1c358eae1bb6cfed07f5b92e4acd38650667"/>
 		<rom name="mmx.12m" merge="mmx.12m" size="4194304" crc="95e22a59" sha1="b3431d170c0a1a0d826ad0af21300b9180e3f114"/>
 		<rom name="mmatrixj.key" size="20" crc="3b50d889" sha1="fb749a5da0a799322ec131a15a017971e586c5fc"/>
+	</game>
+	<game name="mpang">
+		<description>Mighty! Pang (Europe 001010)</description>
+		<year>2000</year>
+		<manufacturer>Mitchell (Capcom license)</manufacturer>
+		<rom name="mpne.03c" size="524288" crc="fe16fc9f" sha1="be22bf8a0abd53d2e7ebc12d3d0020bf799a25e9"/>
+		<rom name="mpne.04c" size="524288" crc="2cc5ec22" sha1="c188349c26a64bad325cfa218849ed1e94303087"/>
+		<rom name="mpn-simm.01c" size="2097152" crc="388db66b" sha1="7416cce3d0dbea71c92ea9f72f5536146f757b45"/>
+		<rom name="mpn-simm.01d" size="2097152" crc="aff1b494" sha1="d376c02ce01e71a7707d3d3fe5b0ae59ce781686"/>
+		<rom name="mpn-simm.01a" size="2097152" crc="a9c4857b" sha1="66f538105c710d1480141e48a15b1a760f5ce985"/>
+		<rom name="mpn-simm.01b" size="2097152" crc="f759df22" sha1="1678e3e819dd808f3a6fdd52b7c933eac4777b5b"/>
+		<rom name="mpn-simm.03c" size="2097152" crc="dec6b720" sha1="331776e1cba3fb82071e7c2195dc4ae27b3613a2"/>
+		<rom name="mpn-simm.03d" size="2097152" crc="f8774c18" sha1="58e0ea4dd62e39bcfaa3a2be4ef08eb2f0bd3c00"/>
+		<rom name="mpn-simm.03a" size="2097152" crc="c2aea4ec" sha1="f5e2a815fa802598611efa48e5de97e929155e77"/>
+		<rom name="mpn-simm.03b" size="2097152" crc="84d6dc33" sha1="f5ababb479facc08c425381570644230c09334e7"/>
+		<rom name="mpn.01" size="131072" crc="90c7adb6" sha1="a2653e977e5e0457b249e098e5ca0abc93dac336"/>
+		<rom name="mpn-simm.05a" size="2097152" crc="318a2e21" sha1="c573cd88f8279a062c73ef1d79cd8421dbdcd93e"/>
+		<rom name="mpn-simm.05b" size="2097152" crc="5462f4e8" sha1="299fbdab700e735e6395c5d9e3f079bb2e3dbd73"/>
+		<rom name="mpang.key" size="20" crc="95354b0f" sha1="6e015eda29ac94aa420d7c70cdebffee52fde032"/>
 	</game>
 	<game name="msh">
 		<description>Marvel Super Heroes (Europe 951024)</description>
@@ -2019,6 +2429,40 @@
 		<rom name="mvs.12m" merge="mvs.12m" size="4194304" crc="f2fd7f68" sha1="28a30d55d3eaf963006c7cbe7c288099cd3ba536"/>
 		<rom name="mshvsfu.key" size="20" crc="4c04797b" sha1="dc1d59862d07112b75348ae5ad925d3716099e82"/>
 	</game>
+	<game name="msword">
+		<description>Magic Sword: Heroic Fantasy (World 900725)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="mse_30.11f" size="131072" crc="03fc8dbc" sha1="a9e4e8a06e2d170faeae75a8b17fd65e6e5fecd4"/>
+		<rom name="mse_35.11h" size="131072" crc="d5bf66cd" sha1="37c5bc4deafd7037ec5cf09c88bb89f35ea3d95c"/>
+		<rom name="mse_31.12f" size="131072" crc="30332bcf" sha1="1c77c06028b77473276cb5dde5ecf414b43a7b78"/>
+		<rom name="mse_36.12h" size="131072" crc="8f7d6ce9" sha1="7694c940023c12520663593f973ddb4168a6bfa5"/>
+		<rom name="ms-32m.8h" size="524288" crc="2475ddfc" sha1="cc34dfae8124aa781320be6870a1929495eee456"/>
+		<rom name="ms-5m.7a" size="524288" crc="c00fe7e2" sha1="1ce82ea36996908620d3ac8aabd3650118d6c255"/>
+		<rom name="ms-7m.9a" size="524288" crc="4ccacac5" sha1="f2e30edf6ad100da411584bb0b828420256a9d5c"/>
+		<rom name="ms-1m.3a" size="524288" crc="0d2bbe00" sha1="dca13fc7ff63ad7fb175a71ada1ee22d21a8811d"/>
+		<rom name="ms-3m.5a" size="524288" crc="3a1a5bf4" sha1="88a7cc0bf29b3516a97f661691500ff28e91a362"/>
+		<rom name="ms_09.12b" size="65536" crc="57b29519" sha1="a6b4fc2b9595d1a49f2b93581f107b68d484d156"/>
+		<rom name="ms_18.11c" size="131072" crc="fb64e90d" sha1="d1a596ce2f8ac14a80b34335b173369a14b45f55"/>
+		<rom name="ms_19.12c" size="131072" crc="74f892b9" sha1="bf48db5c438154e7b96fd31fde1be4aad5cf25eb"/>
+	</game>
+	<game name="mtwins">
+		<description>Mega Twins (World 900619)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="che_30.11f" size="131072" crc="9a2a2db1" sha1="57524e76311afc8ab5d5affa76c85cb1be5a1faf"/>
+		<rom name="che_35.11h" size="131072" crc="a7f96b02" sha1="b5fda02e5069f9e1cdafbacf98334510e9af8fcd"/>
+		<rom name="che_31.12f" size="131072" crc="bbff8a99" sha1="1f931fad9f43a1494f3b8dbcf910156d5b0bd458"/>
+		<rom name="che_36.12h" size="131072" crc="0fa00c39" sha1="6404d91590c5c521c8fe944a0aa7091e35b664ae"/>
+		<rom name="ck-32m.8h" size="524288" crc="9b70bd41" sha1="28ec37d9d0ace5b9fd212fdc02e0f13dc280c068"/>
+		<rom name="ck-5m.7a" size="524288" crc="4ec75f15" sha1="a4669e3864009b01894406db784116ad5cd2eced"/>
+		<rom name="ck-7m.9a" size="524288" crc="d85d00d6" sha1="ca6ddcbfbb0f9ad98dc19f09e879fdac5b62d168"/>
+		<rom name="ck-1m.3a" size="524288" crc="f33ca9d4" sha1="480d90ff16f27777cc7d7de6925ed6378b35dc27"/>
+		<rom name="ck-3m.5a" size="524288" crc="0ba2047f" sha1="efee13b955c2ded52700025cecbb9fb301098b61"/>
+		<rom name="ch_09.12b" size="65536" crc="4d4255b7" sha1="81a76b58043af7252a854b7efc4109957ef0e679"/>
+		<rom name="ch_18.11c" size="131072" crc="f909e8de" sha1="2dd5bd4076e7d5ded98b72919f868ea700df2e4f"/>
+		<rom name="ch_19.12c" size="131072" crc="fc158cf7" sha1="294b93d0aea60663ffe96364671552e944a1264b"/>
+	</game>
 	<game name="mvsc">
 		<description>Marvel Vs. Capcom: Clash of Super Heroes (Europe 980123)</description>
 		<year>1998</year>
@@ -2175,6 +2619,23 @@
 		<rom name="mvc.12m" merge="mvc.12m" size="4194304" crc="7ccb1896" sha1="74caadf3282fcc6acffb1bbe3734106f81124121"/>
 		<rom name="mvscu.key" size="20" crc="a83db333" sha1="7f7288ceadf233d913728f7c4a8841adcb5994e8"/>
 	</game>
+	<game name="nemo">
+		<description>Nemo (World 901130)</description>
+		<year>1990</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="nme_30a.11f" size="131072" crc="d2c03e56" sha1="df468e3b5deba01a6825b742f1cc87bfb26c1981"/>
+		<rom name="nme_35a.11h" size="131072" crc="5fd31661" sha1="12f92a7255e8cae6975452db956670cf72d51768"/>
+		<rom name="nme_31a.12f" size="131072" crc="b2bd4f6f" sha1="82a59b5f36cb4c23dca05297e2a643842fc12609"/>
+		<rom name="nme_36a.12h" size="131072" crc="ee9450e3" sha1="a5454268ef58533e71fe07167b4c3fd263363f77"/>
+		<rom name="nm-32m.8h" size="524288" crc="d6d1add3" sha1="61c3013d322dbb7622cca032adcd020ba318e885"/>
+		<rom name="nm-5m.7a" size="524288" crc="487b8747" sha1="f14339b02b8f7ec2002632349e88fed4afc30050"/>
+		<rom name="nm-7m.9a" size="524288" crc="203dc8c6" sha1="d52577500e822b89904d1510d559f8575c2aaa78"/>
+		<rom name="nm-1m.3a" size="524288" crc="9e878024" sha1="9a5ce3a6a7952a8954d0709b9473db9253793d70"/>
+		<rom name="nm-3m.5a" size="524288" crc="bb01e6b6" sha1="3883e28f721d0278b2f4f877a804e95ee14f53e4"/>
+		<rom name="nme_09.12b" size="65536" crc="0f4b0581" sha1="2e5a2885149c632abfaf4292a1bf032c13c8da6c"/>
+		<rom name="nme_18.11c" size="131072" crc="bab333d4" sha1="c1d0fb61ec46f17eb7edf69e1ad5ac91b5d51daa"/>
+		<rom name="nme_19.12c" size="131072" crc="2650a0a8" sha1="e9e8cc1b27a2cb3e87124061fabcf42982f0611f"/>
+	</game>
 	<game name="nwarr">
 		<description>Night Warriors: Darkstalkers' Revenge (Europe 950316)</description>
 		<year>1995</year>
@@ -2275,6 +2736,18 @@
 		<rom name="vph.11m" merge="vph.11m" size="2097152" crc="e1837d33" sha1="e3cb69f64767bacbec7286d0b4cd0ce7a0ba13d8"/>
 		<rom name="vph.12m" merge="vph.12m" size="2097152" crc="fbd3cd90" sha1="4813c25802ad71b77ca04fd8f3a86344f99f0d6a"/>
 		<rom name="vhuntj.key" merge="vhuntj.key" size="20" crc="72854f68" sha1="657a4484c40a8b583abd74a8c7f0524ec6199dd2"/>
+	</game>
+	<game name="pang3">
+		<description>Pang! 3 (Europe 950601)</description>
+		<year>1995</year>
+		<manufacturer>Mitchell</manufacturer>
+		<rom name="pa3e_17a.11l" size="524288" crc="a213fa80" sha1="fee6b0b21e2ef573ebfb35eaa1785533101c9170"/>
+		<rom name="pa3e_16a.10l" size="524288" crc="7169ea67" sha1="1076afaff7b05c9009798a0cea13e71fa27f2b7e"/>
+		<rom name="pa3-01m.2c" size="2097152" crc="068a152c" sha1="fa491874068924c39bcc7de93dfda3b27f5d9613"/>
+		<rom name="pa3-07m.2f" size="2097152" crc="3a4a619d" sha1="cfe68e24632b53fb6cd6d03b2166d6b5ba28b778"/>
+		<rom name="pa3_11.11f" size="131072" crc="cb1423a2" sha1="3191bf5d340168647881738cb2aed09b1d86146e"/>
+		<rom name="pa3_05.10d" size="131072" crc="73a10d5d" sha1="999465e4fbc35a34746d2db61ad49f61403d5af7"/>
+		<rom name="pa3_06.11d" size="131072" crc="affa4f82" sha1="27b9292bbc121cf585f53297a79fe8f0d0a729ae"/>
 	</game>
 	<game name="pfghtj" cloneof="sgemf" romof="sgemf">
 		<description>Pocket Fighter (Japan 970904)</description>
@@ -2450,6 +2923,47 @@
 		<rom name="ps-q3.3k" merge="ps-q3.3k" size="524288" crc="0dd44491" sha1="903cea1d7f3120545ea3229d30fbd687d11ad68f"/>
 		<rom name="ps-q4.4k" merge="ps-q4.4k" size="524288" crc="bed42f03" sha1="21302f7e75f9c795392a3b34e16a959fc5f6e4e9"/>
 	</game>
+	<game name="pzloop2">
+		<description>Puzz Loop 2 (Europe 010302)</description>
+		<year>2001</year>
+		<manufacturer>Mitchell (Capcom license)</manufacturer>
+		<rom name="pl2e.03" size="524288" crc="3b1285b2" sha1="f90f98fb15068306a57109ad954845be0a99e8ab"/>
+		<rom name="pl2e.04" size="524288" crc="40a2d647" sha1="d1c5fa87b368efe0d2cc3f614d0165bd95748b81"/>
+		<rom name="pl2e.05" size="524288" crc="0f11d818" sha1="ca2d5ea892aebfa1a2a825fb45c57b7923936917"/>
+		<rom name="pl2e.06" size="524288" crc="86fbbdf4" sha1="325ba5dc54f3d82f39e1299d5f27de7227a458b2"/>
+		<rom name="pl2-simm.01c" size="2097152" crc="137b13a7" sha1="a1ca1bc8699ddfc54d5de1b39a9db9a5ac8b12e5"/>
+		<rom name="pl2-simm.01d" size="2097152" crc="a2db1507" sha1="61c84c8d698a846d54a571b5f7b4824e22136db7"/>
+		<rom name="pl2-simm.01a" size="2097152" crc="7e80ff8e" sha1="afcebfa995ace8b8973e75f1589980c5c4535bca"/>
+		<rom name="pl2-simm.01b" size="2097152" crc="cd93e6ed" sha1="e4afce48fe481d8291ed2475d5de446afad65351"/>
+		<rom name="pl2-simm.03c" size="2097152" crc="0f52bbca" sha1="e76c29d445062f5e16d06bdc4ab44640ba35aaac"/>
+		<rom name="pl2-simm.03d" size="2097152" crc="a62712c3" sha1="2abfe0209e188010a0ae969f0d9eb7d28820b3f2"/>
+		<rom name="pl2-simm.03a" size="2097152" crc="b60c9f8e" sha1="40c7985e04463fb2bd59b3bb6aa5897328d37ff3"/>
+		<rom name="pl2-simm.03b" size="2097152" crc="83fef284" sha1="ef4429f54c456d6485a7d642d49dffafef4435fe"/>
+		<rom name="pl2.01" size="131072" crc="35697569" sha1="13718923cffb9ec53cef9e22d8875370b5f3dd74"/>
+		<rom name="pl2-simm.05a" size="2097152" crc="85d8fbe8" sha1="c19d5e9084d07e610379b6e1b6be7bdf0b9b7f7f"/>
+		<rom name="pl2-simm.05b" size="2097152" crc="1ed62584" sha1="28411f610f48cca6424a2d53e2a4ac691e826317"/>
+		<rom name="pzloop2.key" size="20" crc="ae13be78" sha1="5c715f0ef1e0664027faa6c2a7f0f878462cb7ae"/>
+	</game>
+	<game name="qad">
+		<description>Quiz &amp; Dragons: Capcom Quiz Game (USA 920701)</description>
+		<year>1992</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="qdu_36a.12f" size="131072" crc="de9c24a0" sha1="458962943e8d97d1f4e5a15ac1c8d3bcaa32918b"/>
+		<rom name="qdu_42a.12h" size="131072" crc="cfe36f0c" sha1="370a47461b2dbb7807f547f5b4b33296572c5d78"/>
+		<rom name="qdu_37a.13f" size="131072" crc="10d22320" sha1="73b2876d5447f50a850c466789d9297269f732d6"/>
+		<rom name="qdu_43a.13h" size="131072" crc="15e6beb9" sha1="68d11e9bdd82775060281c5880f249e3515dc235"/>
+		<rom name="qd_09.4b" size="131072" crc="8c3f9f44" sha1="b5ab20515b7f3e7db023be42d4c7ed1941b37d9b"/>
+		<rom name="qd_01.4a" size="131072" crc="f688cf8f" sha1="1b20095e536a24406513715cded249c9be1aa1d2"/>
+		<rom name="qd_13.9b" size="131072" crc="afbd551b" sha1="02e2f12196c542a004325689bda8949213ef0333"/>
+		<rom name="qd_05.9a" size="131072" crc="c3db0910" sha1="cf3aa3d3b64031dea92a80e5650151315cf871bf"/>
+		<rom name="qd_24.5e" size="131072" crc="2f1bd0ec" sha1="017e0dc521bf402c700775ee06cbc124f7ce0e3f"/>
+		<rom name="qd_17.5c" size="131072" crc="a812f9e2" sha1="9b7ceb347fbe00c40338b97ee6e8e4d1db9e7cb3"/>
+		<rom name="qd_38.8h" size="131072" crc="ccdddd1f" sha1="8304c4cdfaa1ae6b37e2733e9a6ddce9252fd43a"/>
+		<rom name="qd_32.8f" size="131072" crc="a8d295d3" sha1="d4d0bdaeb40f652ef33b317cb2b566b4c3550242"/>
+		<rom name="qd_23.13b" size="65536" crc="cfb5264b" sha1="e662ed5555d02ccf4e62cdbcfa0bbfc019734ee1"/>
+		<rom name="qdu_30.12c" size="131072" crc="f190da84" sha1="d5cd4c69b5d135a2f2fea8ca9631251c9da79e70"/>
+		<rom name="qdu_31.13c" size="131072" crc="b7583f73" sha1="3896e0fcf375e9e5d9ba70cc1ed001cd702f9ff7"/>
+	</game>
 	<game name="ringdest">
 		<description>Ring of Destruction: Slammasters II (Europe 940902)</description>
 		<year>1994</year>
@@ -2533,6 +3047,23 @@
 		<rom name="smb.11m" merge="smb.11m" size="2097152" crc="c56935f9" sha1="ca1705e48e31ddc13505e6297bceca2bec1bb209"/>
 		<rom name="smb.12m" merge="smb.12m" size="2097152" crc="955b0782" sha1="ee09500e7b44e923126533613bfe26cdabc7ab5f"/>
 		<rom name="ringdesth.key" size="20" crc="ffb8d049" sha1="c6d111412c3960b24a1be5c49fe4ec4d17324e06"/>
+	</game>
+	<game name="rockman2j" cloneof="megaman2" romof="megaman2">
+		<description>Rockman 2: The Power Fighters (Japan 960708)</description>
+		<year>1996</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="rm2j.03" size="524288" crc="dbaa1437" sha1="849572090bdbde7d9f191959f4b6ad26f46811f4"/>
+		<rom name="rm2j.04" size="524288" crc="cf5ba612" sha1="f0b56db8df7ad676e00325c97cf16791f409e35a"/>
+		<rom name="rm2.05" merge="rm2.05" size="524288" crc="02ee9efc" sha1="1b80c40389b51a03b930051f232630616c12e6c5"/>
+		<rom name="rm2.14m" merge="rm2.14m" size="2097152" crc="9b1f00b4" sha1="c1c5c2d9d00121425ae6598444d704f420ef4eef"/>
+		<rom name="rm2.16m" merge="rm2.16m" size="2097152" crc="c2bb0c24" sha1="38724c49d9db49765a4ed9bc2dc8f57cec45ec7c"/>
+		<rom name="rm2.18m" merge="rm2.18m" size="2097152" crc="12257251" sha1="20cb58afda0e6200991277817485340a6a41ae2b"/>
+		<rom name="rm2.20m" merge="rm2.20m" size="2097152" crc="f9b6e786" sha1="aeb4acff7208e66a35198143fd2478039fdaa3a6"/>
+		<rom name="rm2.01a" merge="rm2.01a" size="131072" crc="d18e7859" sha1="0939fac70042d0b4db5c2fdcef1f79b95febd45e"/>
+		<rom name="rm2.02" merge="rm2.02" size="131072" crc="c463ece0" sha1="5c3e41eb61610b3f8c431206f6672907e3a0bdb0"/>
+		<rom name="rm2.11m" merge="rm2.11m" size="2097152" crc="2106174d" sha1="0a35d9ca8ebcad74904b20648d5320f839d6377e"/>
+		<rom name="rm2.12m" merge="rm2.12m" size="2097152" crc="546c1636" sha1="f96b172ab899f2c6ee17a5dd1fb61af9432e3cd2"/>
+		<rom name="rockman2j.key" size="20" crc="c590187a" sha1="f9140da0849711938c4d8a98fb38bc1504582a43"/>
 	</game>
 	<game name="sf2">
 		<description>Street Fighter II: The World Warrior (World 910522)</description>
@@ -3956,6 +4487,43 @@
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab" sha1="d4eb9cae66c74e956569fea8b815156fbd420f83"/>
 		<rom name="ssf2xj.key" size="20" crc="160d1424" sha1="187baff83b54acfdcedd9b9222a4cc768040c622"/>
 	</game>
+	<game name="strider">
+		<description>Strider (USA, B-Board 89624B-2)</description>
+		<year>1989</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="30.11f" size="131072" crc="da997474" sha1="3e4ac98f9a6967d61899281b31c7de779723397b"/>
+		<rom name="35.11h" size="131072" crc="5463aaa3" sha1="e2d07ec2d818e9a2e2d7a77ff0309ae4011c0083"/>
+		<rom name="31.12f" size="131072" crc="d20786db" sha1="c9c75488e6bb37cfd0d56073faf87ff5713bc9a0"/>
+		<rom name="36.12h" size="131072" crc="21aa2863" sha1="446dc9280630318deb423531210a4eedfb4adfa6"/>
+		<rom name="st-14.8h" size="524288" crc="9b3cfc08" sha1="a7d7f270a097437affa845d80bed82a1fa874878"/>
+		<rom name="st-2.8a" size="524288" crc="4eee9aea" sha1="5e619fd5f3f1181e32a8fd9dbb4661d74ff8a484"/>
+		<rom name="st-11.10a" size="524288" crc="2d7f21e4" sha1="593cec513de40ff802084d54313bb25a4561e25d"/>
+		<rom name="st-5.4a" size="524288" crc="7705aa46" sha1="6cbfa30b2852fd117d117beefba434ce41d24c2f"/>
+		<rom name="st-9.6a" size="524288" crc="5b18b722" sha1="cf71c62348ca6b404279e87a6686cb3a842eb381"/>
+		<rom name="st-1.7a" size="524288" crc="005f000b" sha1="e6f65af7cc3295be9efaaded352e7ae6320b4133"/>
+		<rom name="st-10.9a" size="524288" crc="b9441519" sha1="bb0926dc484dae4f64c5e5a6bce20afdc7aeba55"/>
+		<rom name="st-4.3a" size="524288" crc="b7d04e8b" sha1="5c5a079baa694927c33d0e0c23e5ff09d6c9d985"/>
+		<rom name="st-8.5a" size="524288" crc="6b4713b4" sha1="759b8b1fc7a5c4b00d74a27c2dd11667db44b09e"/>
+		<rom name="09.12b" size="65536" crc="2ed403bc" sha1="4ce863ea40d789db5a7cfce91d2c7c720deb9be5"/>
+		<rom name="18.11c" size="131072" crc="4386bc80" sha1="fb2b261995aeacfa13e7ee40b1a973dfb178f015"/>
+		<rom name="19.12c" size="131072" crc="444536d7" sha1="a14f5de2f6b5b29ae5161dca1f8c08c566301a91"/>
+	</game>
+	<game name="unsquad">
+		<description>U.N. Squadron (USA)</description>
+		<year>1989</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="aru_30.11f" size="131072" crc="24d8f88d" sha1="9c39aa1140e92307d6d9c0ca198003282bf78c78"/>
+		<rom name="aru_35.11h" size="131072" crc="8b954b59" sha1="33114f1417d48f60c6da3e14a094be7c0f0fd979"/>
+		<rom name="aru_31.12f" size="131072" crc="33e9694b" sha1="90db3052ac2ff859ede8473dd13e0f5be148590c"/>
+		<rom name="aru_36.12h" size="131072" crc="7cc8fb9e" sha1="f70118d1a368fd4795d9953c55d283305d1f9630"/>
+		<rom name="ar-32m.8h" size="524288" crc="ae1d7fb0" sha1="bb51e77574db5e2d807c4ca8e85a5d9661f5d3b3"/>
+		<rom name="ar-5m.7a" size="524288" crc="bf4575d8" sha1="1b268e1698be8ff9c16f80f7b9081b6be9f72601"/>
+		<rom name="ar-7m.9a" size="524288" crc="a02945f4" sha1="ff35cdbd6c1e43b16a906f68e416559cb3d5746b"/>
+		<rom name="ar-1m.3a" size="524288" crc="5965ca8d" sha1="49abf80fc012a7f73306139a2871aeac7fd6a3d0"/>
+		<rom name="ar-3m.5a" size="524288" crc="ac6db17d" sha1="78eef9ba6a392859f70467f6d7cb5aa91964abed"/>
+		<rom name="ar_09.12b" size="65536" crc="f3dd1367" sha1="09eef72e862ac6b1a5cce5a45938b45bf4e456ad"/>
+		<rom name="aru_18.11c" size="131072" crc="584b43a9" sha1="7820815c8c67d484baf2fdad7e55d8c14b98b860"/>
+	</game>
 	<game name="usf2j" cloneof="ssf2t" romof="ssf2t">
 		<description>Ultra Street Fighter II: The Final Challengers (Japan) [Backport rc9]</description>
 		<manufacturer>Steve Gordon (strygo)</manufacturer>
@@ -4076,6 +4644,26 @@
 		<rom name="vam.11m" merge="vam.11m" size="2097152" crc="4a39deb2" sha1="7e63e615869958db66a4e52a0272afee5a10e446"/>
 		<rom name="vam.12m" merge="vam.12m" size="2097152" crc="1a3e5c03" sha1="c5a556e125d6c3d68da745b4d56cd7a851f2a23d"/>
 		<rom name="vampj.key" merge="vampj.key" size="20" crc="8418cc6f" sha1="e7128ac94fc7c37a64e4640db08f1769215769e5"/>
+	</game>
+	<game name="varth">
+		<description>Varth: Operation Thunderstorm (World 920714)</description>
+		<year>1992</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="vae_30b.11f" size="131072" crc="adb8d391" sha1="5e7160509e0315eb32cc390ddd7e4ef7a4a1a70a"/>
+		<rom name="vae_35b.11h" size="131072" crc="44e5548f" sha1="17b4be1f4159f6b6803d8c2950823ece0bdde8b2"/>
+		<rom name="vae_31b.12f" size="131072" crc="1749a71c" sha1="bd9bfd5bbe2d426c94df755c977faa92a28f16ab"/>
+		<rom name="vae_36b.12h" size="131072" crc="5f2e2450" sha1="676e8d96406d81ceadd4a0a69959cdcb6d5d9ac8"/>
+		<rom name="vae_28b.9f" size="131072" crc="e524ca50" sha1="487d5ddabe852872f331362034c4fa16e0926e3d"/>
+		<rom name="vae_33b.9h" size="131072" crc="c0bbf8c9" sha1="447540b856776770af8022a291d46612c1bb5909"/>
+		<rom name="vae_29b.10f" size="131072" crc="6640996a" sha1="3ed7bd947dc8224435680dedf4955ed6041c6028"/>
+		<rom name="vae_34b.10h" size="131072" crc="fa59be8a" sha1="86a3d3a7126c021e2ca8ac20238695396367e098"/>
+		<rom name="va-5m.7a" size="524288" crc="b1fb726e" sha1="5ac0876b6c49d0a99710dda68653664f4d8c1167"/>
+		<rom name="va-7m.9a" size="524288" crc="4c6588cd" sha1="d14e8cf051ac934ccc989d8c571c6cc9eed34af5"/>
+		<rom name="va-1m.3a" size="524288" crc="0b1ace37" sha1="6f9493c22f667f683db2789972fd16bb94724679"/>
+		<rom name="va-3m.5a" size="524288" crc="44dfe706" sha1="a013a434df3161a91aafbb35dc4e20dfb3f177f4"/>
+		<rom name="va_09.12b" size="65536" crc="7a99446e" sha1="ca027f41e3e58be5abc33ad7380746658cb5380a"/>
+		<rom name="va_18.11c" size="131072" crc="de30510e" sha1="8e878696192606b76a3a0e53553e638d9621cff7"/>
+		<rom name="va_19.12c" size="131072" crc="0610a4ac" sha1="3da02ea6a7a56c85de898806d2a1cf6bc526c1b3"/>
 	</game>
 	<game name="vhunt2">
 		<description>Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)</description>
@@ -4583,6 +5171,31 @@
 		<rom name="vm3.11m" merge="vm3.11m" size="4194304" crc="e80e956e" sha1="74181fca4b764fb3c56ceef2cb4c6fd6c18ec4b6"/>
 		<rom name="vm3.12m" merge="vm3.12m" size="4194304" crc="9cd71557" sha1="7059db25698a0b286314c5961c618f6d2e6f24a1"/>
 		<rom name="vsavu.key" size="20" crc="ff21b9d7" sha1="214ea9a3bbb8e1c133f77844dbe7a4dea94e35e1"/>
+	</game>
+	<game name="willow">
+		<description>Willow (World)</description>
+		<year>1989</year>
+		<manufacturer>Capcom</manufacturer>
+		<rom name="wle_30.11f" size="131072" crc="15372aa2" sha1="ba8e1984180b0438255dfc68dc4eb560f3ecbe56"/>
+		<rom name="wle_35.11h" size="131072" crc="2e64623b" sha1="473f6fd10b2456553f1cbf92fd9a61ce94b1c59f"/>
+		<rom name="wlu_31.12f" size="131072" crc="0eb48a83" sha1="28c40c4b5d767f88922cd899e948abf11a85a864"/>
+		<rom name="wlu_36.12h" size="131072" crc="36100209" sha1="63c9338e71dba8b52daffba50b4bca31aaa10d9e"/>
+		<rom name="wlm-32.8h" size="524288" crc="dfd9f643" sha1="9c760c30af593a87e7fd39fb213a4c73c68ca440"/>
+		<rom name="wlm-7.7a" size="524288" crc="afa74b73" sha1="09081926260c76986a13ac5351dddd2ea11d7a10"/>
+		<rom name="wlm-5.9a" size="524288" crc="12a0dc0b" sha1="fea235ce9489f04919daf52f4d3f3bac9b558316"/>
+		<rom name="wlm-3.3a" size="524288" crc="c6f2abce" sha1="ff5fcfe417c43b4747bbe12db6052fdb60f5f0e4"/>
+		<rom name="wlm-1.5a" size="524288" crc="4aa4c6d3" sha1="7dd6f18f6126c380821a2ca8955439fd6864f4c6"/>
+		<rom name="wl_24.7d" size="131072" crc="6f0adee5" sha1="07b18e51b376001f25173b78e0e816f252400210"/>
+		<rom name="wl_14.7c" size="131072" crc="9cf3027d" sha1="1e8eb20d51a54f6f756c0ab9395ac38b96e67fb2"/>
+		<rom name="wl_26.9d" size="131072" crc="f09c8ecf" sha1="b39f83e80af010d6481693d9ec8b1d7e258b531d"/>
+		<rom name="wl_16.9c" size="131072" crc="e35407aa" sha1="7ddae9cef96839da72488c1fe73268c50e0262ff"/>
+		<rom name="wl_20.3d" size="131072" crc="84992350" sha1="f0ebd810ce099337cda94222dccce8ab9b3c3281"/>
+		<rom name="wl_10.3c" size="131072" crc="b87b5a36" sha1="25fb8f9698142473233ee509d4146089920e94e1"/>
+		<rom name="wl_22.5d" size="131072" crc="fd3f89f0" sha1="51ff95cff56ac78682ea56401b35a0aa63cef8cb"/>
+		<rom name="wl_12.5c" size="131072" crc="7da49d69" sha1="b0ae7ac4f858ee8d72e6877c4275da7a631e2e4c"/>
+		<rom name="wl_09.12b" size="65536" crc="f6b3d060" sha1="0ed2e2f64ba53ba2c371b66ab1e52e40b16d8baf"/>
+		<rom name="wl_18.11c" size="131072" crc="bde23d4d" sha1="d1fee2f99c858dfb07edcd600da491c7b656afe0"/>
+		<rom name="wl_19.12c" size="131072" crc="683898f5" sha1="316a77b663d78c8b9ff6d85756cb05aaaeef4003"/>
 	</game>
 	<game name="wof">
 		<description>Warriors of Fate (World 921031)</description>

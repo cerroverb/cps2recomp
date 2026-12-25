@@ -19,6 +19,7 @@
 
 #include <algorithm>
 #include <filesystem>
+#include <map>
 
 #include <cstdio>
 #include <cstdlib>
@@ -54,6 +55,7 @@ namespace {
             char *end;
             file.crc = static_cast<uint32_t>(strtoul(item.c_str() + colon + 1, &end, 16));
             file.highFirst = strcmp(end, "/be") == 0;
+            file.wide = strcmp(end, "/w") == 0;
             const bool graphics = strncmp(end, "/gfx.", 5) == 0 && end[5] >= '0' && end[5] <= '7' && end[6] == '=';
             if (graphics || strncmp(end, "/snd=", 5) == 0) {
                 const std::string from = end + (graphics ? 7 : 5);
@@ -272,6 +274,22 @@ namespace {
         return !places.folder.empty() && ReadWhole(places.folder + "/" + file.name, data) && data.size() == known->size;
     }
 
+    // Pang! 3's security chip, which its program's second half is read through (the facts as MAME's init_pang3 publishes
+    // them, BSD-3-Clause): of each word only the low byte is changed, and each of its bits, 0 to 7, turns over these of the
+    // byte read; bits 3 and 7 do when they are 0.
+    void Unscramble(std::vector<uint8_t> &program, uint32_t from) {
+        constexpr uint8_t kTurns[8] = {0x04, 0x21, 0x01, 0x50, 0x40, 0x06, 0x08, 0x88};
+        constexpr uint8_t kWhenZero = 0x88;
+        for (size_t at = from | 1; from != 0 && at < program.size(); at += 2) {
+            const unsigned read = program[at] ^ kWhenZero;
+            uint8_t byte = 0;
+            for (int bit = 0; bit < 8; bit++) {
+                byte ^= (read >> bit) & 1 ? kTurns[bit] : 0;
+            }
+            program[at] = byte;
+        }
+    }
+
     // The graphics ROMs' address lines are wired in a shuffled order; this undoes it for one bank
     // (the same recursive swap as MAME's cps2 driver)
     void Unshuffle(uint64_t *buf, size_t len) {
@@ -403,6 +421,17 @@ RomList ParseRomList(const char *program, const char *graphics, const char *soun
             if (word == "four_buttons") {
                 list.board.fourButtons = true;
             }
+            if (word == "dial") {
+                list.board.dial = true;
+            }
+            if (word.rfind("stars=", 0) == 0) { // (Board::starsAt, starsEnable)
+                unsigned at = 0, first = 0, second = 0;
+                if (sscanf(word.c_str() + 6, "%x,%x,%x", &at, &first, &second) == 3) {
+                    list.board.starsAt = at;
+                    list.board.starsEnable[0] = static_cast<uint8_t>(first);
+                    list.board.starsEnable[1] = static_cast<uint8_t>(second);
+                }
+            }
             // (hex register offsets, commas between: Board::multiply and players34)
             auto offsets = [&word](const char *key, uint8_t *to, int count) {
                 const size_t length = strlen(key);
@@ -422,6 +451,13 @@ RomList ParseRomList(const char *program, const char *graphics, const char *soun
             };
             offsets("mult=", list.board.multiply, 4);
             offsets("in34=", list.board.players34, 2);
+            offsets("eeprom=", &list.board.eepromRegister, 1);
+            if (word == "halves") {
+                list.board.graphicsHalves = true;
+            }
+            if (word.rfind("scrambled=", 0) == 0) {
+                list.board.scrambledFrom = static_cast<uint32_t>(strtoul(word.c_str() + 10, nullptr, 16));
+            }
         }
     }
     if (list.board.cps1) {
@@ -698,6 +734,7 @@ bool ReadRomSet(const std::string &path, const RomList &list, RomSet &set, std::
         }
 
         if (list.board.cps1) {
+            Unscramble(set.program, list.board.scrambledFrom);
             return true;
         }
         if (key.empty() || !readFile(key[0], why, true) || !DecodeKey(data, set)) {
@@ -806,6 +843,7 @@ bool ReadRomSet(const std::string &path, const RomList &list, RomSet &set, std::
         error.clear();
         return true;
     };
+    std::map<uint32_t, size_t> wideTaken; // (how far each file that gives two bytes a row has been read, by checksum)
     set.graphics.assign(listOnly ? 0 : list.graphicsBase, 0);
     for (size_t group = 0; group < graphics->size();) {
         if ((*graphics)[group].at > set.graphics.size()) {
@@ -813,28 +851,72 @@ bool ReadRomSet(const std::string &path, const RomList &list, RomSet &set, std::
         }
         if (!(*graphics)[group].parts.empty()) {
             const std::vector<RomFile> &parts = (*graphics)[group].parts;
-            if (parts.size() != 8) {
-                error = "game.cfg: the graphics join files only in eights";
-                return false;
-            }
-            std::vector<uint8_t> files[8];
-            for (int n = 0; n < 8; n++) {
+            // (each of the row's eight bytes: its file, where the row starts in it, and how far apart its bytes are)
+            struct Lane {
+                size_t file, from, step;
+            };
+            std::vector<Lane> lanes;
+            std::vector<std::vector<uint8_t>> files(parts.size());
+            size_t rows = 0;
+            for (size_t n = 0; n < parts.size(); n++) {
                 if (!readInto(parts[n], files[n])) {
                     return false;
                 }
-                if (files[n].size() != files[0].size()) {
-                    error = "graphics files of different sizes";
-                    return false;
+                if (!parts[n].wide) {
+                    if (rows != 0 && files[n].size() != rows) {
+                        error = "graphics files of different sizes";
+                        return false;
+                    }
+                    rows = files[n].size();
                 }
             }
+            for (size_t n = 0; n < parts.size(); n++) {
+                const size_t from = parts[n].wide ? wideTaken[parts[n].crc] : 0;
+                lanes.push_back({n, from, parts[n].wide ? 2u : 1u});
+                if (parts[n].wide) {
+                    lanes.push_back({n, from + 1, 2});
+                    wideTaken[parts[n].crc] = from + rows * 2;
+                    if (from + rows * 2 > files[n].size() && !listOnly) {
+                        error = "graphics files of different sizes";
+                        return false;
+                    }
+                }
+            }
+            if (lanes.size() != 8) {
+                error = "game.cfg: the graphics join files only in eights";
+                return false;
+            }
             const size_t base = set.graphics.size();
-            set.graphics.resize(base + files[0].size() * 8);
-            for (size_t i = 0; i < files[0].size(); i++) {
-                for (int n = 0; n < 8; n++) {
-                    set.graphics[base + i * 8 + n] = files[n][i];
+            set.graphics.resize(base + rows * 8);
+            for (size_t i = 0; i < rows; i++) {
+                for (size_t n = 0; n < 8; n++) {
+                    set.graphics[base + i * 8 + n] = files[lanes[n].file][lanes[n].from + i * lanes[n].step];
                 }
             }
             group++;
+            continue;
+        }
+        if (list.board.graphicsHalves) {
+            // (two files, a word of each: from their first halves, then from their second)
+            std::vector<uint8_t> files[2];
+            if (group + 1 >= graphics->size()) {
+                break;
+            }
+            if (!readInto((*graphics)[group], files[0]) || !readInto((*graphics)[group + 1], files[1])) {
+                return false;
+            }
+            if (files[0].size() != files[1].size()) {
+                error = "graphics files of different sizes";
+                return false;
+            }
+            const size_t base = set.graphics.size(), half = files[0].size() / 2;
+            set.graphics.resize(base + files[0].size() * 2);
+            for (size_t i = 0; i < half; i++) {
+                for (size_t n = 0; n < 4; n++) {
+                    set.graphics[base + i / 2 * 8 + n * 2 + i % 2] = files[n % 2][i + n / 2 * half];
+                }
+            }
+            group += 2;
             continue;
         }
         if (group + 3 >= graphics->size()) {

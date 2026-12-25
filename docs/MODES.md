@@ -135,13 +135,14 @@ The game's own show on a loop: everything, the introduction only, or one demonst
 ### The beat-'em-ups
 
 Alien vs. Predator, Cadillacs and Dinosaurs and Warriors of Fate have their own modes: three players at once, a stage to
-start at, a score attack, and the stage and model viewers.
+start at, a score attack, and the stage and model viewers. So has Mercs, a run-and-gun, whose stage viewer goes one way,
+up each mission to its boss, as the game only ever scrolls on.
 
 ![Cadillacs and Dinosaurs: three players](screenshots/dino/three-players.png)
 
 ### The shoot-'em-ups
 
-Giga Wing, Progear and Dimahoo have a shooter's modes instead:
+Giga Wing, Progear, Dimahoo and Eco Fighters have a shooter's modes instead:
 
 - **Training mode**: any stage, from its start or straight at its boss, with the fighter (in Progear the pilot and gunner, in Dimahoo the character),
   ships, bombs and power you choose. Backspace (a gamepad's left shoulder) puts it back as it began at once; Backslash (the left trigger with the

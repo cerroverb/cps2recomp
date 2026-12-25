@@ -604,6 +604,13 @@ launcher::Description describe_game(const GameInfo& game) {
                   "soundtrack folder in the game's own folder. CPS+ soundtrack packs (.cpk files) go here too, or in the soundtracks "
                   "folder beside settings.ini, where the kits put them: choose one on the game's Sound page.",
                   "--soundtrack"}};
+    // (Android: the activity has no folder picker, and a game reads no folder outside the app's: files are copied in)
+    d.folders[0].add_button = "Add music…";
+    d.folders[0].add_folder = "soundtrack"; // (Port::SoundtrackFolder)
+    d.folders[0].add_detail =
+        "Your own music (.ogg, .flac, .mp3, .wav), copied into this game's soundtrack folder and played in place of the board's "
+        "music while the Custom soundtrack feature is on: as a playlist, or files named as in docs/SONGS.md replace those songs. "
+        "CPS+ soundtrack packs (.cpk files) go here too: choose one on the game's Sound page.";
     // (online play: port/netplay.h)
     d.online = {"--host", "--join", 7845, true,
                 "Two players, each on their own machine with the game, anywhere: one hosts and gives the other the code their game "

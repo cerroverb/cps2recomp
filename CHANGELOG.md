@@ -8,6 +8,66 @@
   A preset that can't be drawn now says why in the menu.
 - **Shaders of your own that 2.7.0 stopped loading**: it kept each game's files in a new place and left the old folder,
   with its `shaders`, behind. The launcher now moves them over by itself, as it does the saves and settings.
+- **Knights of the Round: four players** (Board page: Players, "Four, one chute" or "Four, a chute each"), the port's own. The
+  character select is laid out for four, two players can be the same knight (the Lady of the Lake decides when more pick
+  him), the second to pick him in colours of his own (a pink Lancelot, a teal Arthur, a violet Perceval), and the four have their
+  panels, credits, points, continues and names in the ranking. At one machine or online. **Two players per knight** (Board
+  page) lets two or three players share a knight so too.
+- **Knights of the Round** (early; `games/knights`, set `knights`, World 911127): Capcom's 1991 beat-'em-up on the
+  classic CPS-1, for up to three players at one machine or online, with Lancelot, Arthur and Perceval. Free play (the
+  board's own), straight to the title, a start at any of the seven stages, cheats (infinite health, lives and time, and
+  enemies who fall in one hit), score attack, attract mode (all of it, or only the title, the story, the knights, how to
+  play, the demonstrations or the ranking), a stage viewer for every part of every stage, a model viewer (each knight at
+  any of his sixteen levels, with its armour and weapon), the custom soundtrack, the ranking kept from one
+  play to the next and the board's DIP switches on the Board page.
+- **Mega Man: The Power Battle** (early; `games/megaman`, set `megaman`, CPS-1, USA 951006, and with it `megamana`, Asia):
+  Capcom's boss fights of 1995, for two players at one machine or online, as Mega Man, Proto Man or Bass. Free play (the
+  board's own), straight to the title, a start at any of the 24 fights of the three courses, cheats (infinite energy, time
+  and weapon energy, every weapon, bosses who fall in one hit), hit boxes, score attack, the stage viewer, the model viewer
+  with every animation of the three and of the 21 bosses, attract mode (all of it, or only the story, the demonstrations or
+  the high scores), the custom soundtrack with every song named, the high scores and best times kept from one play to the
+  next and the board's switches on the Board page.
+- **Mega Man 2: The Power Fighters** (early; `games/megaman2`, set `megaman2`, USA 960708, and with it `megaman2a`, Asia, and
+  `rockman2j`, Japan): Capcom's boss fights of 1996 on the CPS-2, for two players at one machine or online, as Mega Man, Proto
+  Man, Bass or Duo. Free play (the board's own), straight to the title, a start at any of the 24 fights of the three stories,
+  cheats (infinite energy, time and weapon energy, every weapon, bosses who fall in one hit), hit boxes, score attack, the
+  stage viewer, the model viewer with every animation of the four and of the 22 bosses, attract mode (all of it, or only the story, the
+  demonstrations or the high scores), the custom soundtrack with every song named, the high scores and best times kept from
+  one play to the next and the board's settings on the Board page.
+- **Mercs** (`games/mercs`, set `mercs`, World 900302, and `mercsur1` and `mercsj`, USA and Japan 900302): Capcom's
+  1990 vertical run-and-gun for up to three players at one machine or online, or four with the port's own fourth player,
+  on its upright screen. Free play (the board has none: Start gives a credit), straight to the title, a mission to start
+  at, cheats (infinite health, infinite Mega Crash, infinite time), score attack, attract mode (all of it, or only the
+  title, the demonstrations, the story or the ranking), a stage viewer (each mission up to its boss) and a model viewer
+  (Joseph Gibson, Thomas Clarke and Howard Powell, walking, aiming and more), the custom soundtrack, the ranking kept from
+  one play to the next, and the board's settings on the Board page (players and coin slots, difficulty, continue, demo
+  sound, two coins to start).
+- **Mercs with four players** (the Board page's Players: "Four, a slot each" or "Four, one slot"): Charlie Nash, Joseph
+  Gibson in green, with a panel of his own among four equal ones, his own coin slot, credits, continue and name in the
+  ranking, his column in the missions' tally, his picture after a boss, his walk in the ending, a fourth card in the
+  story and a fourth seat in the tank; and online matches of four.
+- **The stage viewer, one way** (`beat.h`'s `oneWay`): for a game that only ever scrolls on (Mercs draws the rows
+  coming in ahead, and its stages' own scrolling is not undone going back), the viewer goes along the way only and at
+  its end begins the stage again. In a vertical game, up and down move it along the way too (up goes on).
+- **The model viewer's larger sizes** (`beat.h`'s `largeLift`): how far above its feet they centre the character, 48 as
+  before; 0 centres it on the place the game's sources give, for a small character or a vertical game's, whose picture
+  lies on its side.
+- **Strider** (early; `games/strider`, set `strider`, CPS-1, USA, B-Board 89624B-2): Capcom's ninja of 1989, for one player or two
+  who take turns, at one machine or online. A start at any of 35 places in the five stages, score attack, the stage viewer
+  (any of those places, with nobody in it), a model viewer (Strider and 19 of those he meets), attract mode by its parts, hit boxes,
+  free play (the board's own), cheats (infinite health, lives and time, a sharper sword), the custom soundtrack with every song
+  named, the ranking kept from one play to the next and the board's switches on the Board page.
+- **Forgotten Worlds** (early; `games/forgottn`, set `forgottn`, CPS-1, World, and with it `forgottna`, World, and `forgottnuaa`,
+  USA): Capcom's flying soldiers of 1988, the first game on the CPS-1, for two players at one machine or online. The arcade's
+  stick, turned to aim, is two buttons, or a gamepad's right stick. Training mode at any of the nine stages or its boss, score
+  attack, caravan, boss rush, the stage viewer, **a model viewer** (the soldiers and 37 enemies and bosses: any shooting game can
+  have one now), hit boxes, free play (the board has none), a start at any stage, cheats (infinite vitality, a full purse,
+  enemies who fall in one hit), the custom soundtrack with every song named, the ranking kept from one play to the next and the
+  board's switches on the Board page.
+- **Marvel vs. Capcom, Cross Fever**: Start after a match is won gives the winner back at once, as on the board. It went
+  into a taunt first when held for more than a frame, which cost the time for another combo.
+- **Your own music on Android**: **Add music…** on a game's page, under Sound, copies the files you pick into that game's
+  soundtrack folder. The Choose… button that was there did nothing.
 - **A menu while watching a match**: Esc (or the gamepad's menu button) opens a menu for spectators, where it only asked
   whether to stop: Network stats (the match's ping), text sizes, overlay opacity, names, chat, the picture and the sound.
   Only your own screen changes, and the match goes on.
@@ -26,6 +86,10 @@
   whole animation from it. Start hands you the character, and Start again gives the panel back. White, black, grey and green
   backgrounds. The whole character is always seen (Stage in front is gone), and the viewer starts afresh each time. The
   character stays in the middle while an animation plays.
+- **Three Wonders** (early; `games/3wonders`, set `3wonders`, CPS-1, World 910520): the three games of 1991 on one board, for one or two players,
+  at one machine or online: Midnight Wanderers (run and jump), Chariot (a shooter) and Don't Pull (a puzzle). A start at any stage of each,
+  hit boxes, score attack with a best score for each game, a stage viewer and a model viewer, attract mode by its parts, cheats, the
+  board's settings, the three rankings kept, the custom soundtrack.
 - **Model viewer, the Darkstalkers and the X-Men and Marvel games**: Play all no longer goes on to things that are not
   animations, which made the character disappear for good or ended the round. Darkstalkers' Demitri had no animations at all.
   In Darkstalkers and Night Warriors a throw no longer carries the character away. In Vampire Hunter 2 four of Demitri's,
@@ -43,13 +107,81 @@
 - **View in 3D** (Capture, Scene export; every game, not online): the picture as it is now taken apart into flat cut-outs at
   their own depths, in the game's own window: turn it, move it, pull it apart, hide a layer, take a photo. In a fight the
   layers are the stage, each fighter and the panel, or the board's own. No browser, and nothing saved but the photos.
+- **Pang! 3** (early; `games/pang3`, set `pang3`, CPS-1, Europe 950601): Mitchell's game of 1995 of balloons to split, for one or two
+  players, at one machine or online: Beginner, Normal and Panic. A start at any of the fifty stages, hit boxes, score attack, a stage
+  viewer and a model viewer (the four hunters, and the four that get in their way), attract mode by its parts, cheats, the board's
+  settings, the custom soundtrack. The toolkit takes a classic CPS-1 with a settings memory (`eeprom=`), Pang! 3's security chip
+  (`scrambled=`) and graphics in pairs of chips (`halves`): docs/TOOLKIT.md.
 - **Play in 3D** (same page; Start or P in View in 3D): the game goes on like that, from the angle chosen, with the health
   bars flat on the screen in the fighting games that tell them apart. Only the picture is changed. Not online.
 - **CRT DOS shaders** (Shader): three of Retro Crisis' presets, a sharp computer monitor made for a 4K screen: clean, dirty
   (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Willow** (early; `games/willow`, set `willow`, CPS-1, World): Capcom's 1989 game of the film, for one player or two in turn, at one
+  machine or online. A start at any of the six stages, hit boxes, score attack, attract mode by its parts, a stage viewer (with the last
+  castle's rooms) and a model viewer (Willow, Madmartigan and 22 of those they meet), free play (the board's own), cheats (infinite lives,
+  vitality and time, plenty of gold, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one
+  play to the next and the board's DIP switches on the Board page.
+- **Nemo** (early; `games/nemo`, set `nemo`, CPS-1, World 901130): Capcom's 1990 trip through Slumberland for one or two players, at one
+  machine or online. A start at any of the seven stages, hit boxes, score attack, attract mode by its parts, a stage viewer and a model
+  viewer (Nemo, Flip and 27 of those they meet), free play (the board's own), cheats (infinite lives, vitality and time, full power,
+  one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one play to the next and the board's DIP switches
+  on the Board page.
+- **Mega Twins** (early; `games/mtwins`, set `mtwins`, CPS-1, World 900619): Capcom's 1990 platform game for one or two players, at one
+  machine or online. A start at any round, hit boxes, score attack, attract mode by its parts, a viewer of the nine rounds and a model
+  viewer (the twins and 41 of those they meet), free play (the board's own), cheats (infinite lives, vitality, time and magic, full
+  power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one play to the next and the
+  board's DIP switches on the Board page.
+- **Magic Sword** (early; `games/msword`, set `msword`, CPS-1, World 900725): Capcom's climb of 1990 up the fifty floors of the
+  Dragon's Tower, for one or two players together, at one machine or online. A start at any floor, on either of the tower's two
+  ways, with a companion to match; score attack, the stage viewer (any floor with nobody on it), a model viewer (the heroes, the
+  eight companions and 24 of those they fight), attract mode by its parts, hit boxes, free play (the board's own), cheats
+  (infinite health, time and keys, a full gauge, one-hit knockouts), the custom soundtrack with its songs named, the ranking
+  kept from one play to the next and the board's switches on the Board page.
+- **Dynasty Wars** (early; `games/dynwar`, set `dynwar`, CPS-1, USA, B-Board 89624B-?): Capcom's 1989 battles on horseback for one or two
+  players, at one machine or online. A start at any stage, hit boxes, score attack, attract mode by its parts, a viewer of the eight stages
+  and a model viewer (the four heroes and 30 of those they meet), free play (the board's own), cheats (infinite men and time, free
+  tactics, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one play to the next and the
+  board's DIP switches on the Board page.
+- **Varth** (early; `games/varth`, set `varth`, CPS-1, World 920714): Capcom's vertical shooter of 1992, for one or two players
+  together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and a model
+  viewer (the two planes and 44 of those they fight), a start at any of the thirty areas, hit boxes, free play (the board's own),
+  cheats (invincibility, planes, bombs, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking
+  kept from one play to the next and the board's switches on the Board page.
+- **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
+- **U.N. Squadron** (early; `games/unsquad`, set `unsquad`, CPS-1, USA): Capcom's horizontal shooter of 1989, for one or two
+  players together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and
+  a model viewer (the three pilots' planes and 43 of those they fight), a start at any mission, hit boxes, free play (the board's
+  own), cheats (vitality, special weapons, full power, a full purse, one-hit knockouts), the custom soundtrack with its songs
+  named, the ranking kept from one play to the next and the board's switches on the Board page.
+- **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
+
+- **Quiz & Dragons** (early; `games/qad`, set `qad`, CPS-1, USA 920701): Capcom's 1992 quiz game for one or two players, at one machine or
+  online: four heroes, nine boards, fifty opponents and 5,729 questions. A start at any stage, questions about one category, score
+  attack, attract mode by its parts, a viewer of the boards and a model viewer (the heroes and every opponent), free play (the
+  board's own), cheats (the right answer marked, fewer answers, one right answer wins, no clock, infinite vitality, the die), the custom
+  soundtrack with its songs named, the ranking kept from one play to the next and the board's DIP switches on the Board page. In
+  the toolkit, a classic CPS-1 board can have four buttons a player.
+
+- **Puzz Loop 2** (early; `games/pzloop2`, set `pzloop2`, CPS-2, Europe 010302): Mitchell's puzzle game of 2001 of balls that roll to the
+  middle, for one player or two against each other, at one machine or online, with its four modes (Stage, Panic, Versus, Power). A start
+  at any of the 45 stages of its map, score attack, attract mode, the stage viewer and a model viewer (the two gunners and the winged
+  beast), free play (the board's own), cheats (no game over, slower balls, fewer colours), the custom soundtrack with its songs named, the
+  three rankings kept from one play to the next and the board's settings on the Board page.
+
+- **Mighty! Pang** (early; `games/mpang`, set `mpang`, CPS-2, Europe 001010): Mitchell's game of 2000 of balls to split, for one or two
+  players together, at one machine or online, with its three modes (Tour, Panic, Expert). A start at any stage of the Tour, score
+  attack, attract mode, the stage viewer and a model viewer (the two hunters and three animals), hit boxes, free play (the board's own),
+  cheats (invincibility, lives, time, a weapon for good), the custom soundtrack with its songs named, the three rankings kept from one
+  play to the next and the board's settings on the Board page.
+
+- **Carrier Air Wing** (early; `games/cawing`, set `cawing`, CPS-1, World 901012): Capcom's 1990 shoot-'em-up (*U.S. Navy* in Japan), for one or
+  two players at one machine or online. Training mode, hit boxes, score attack, caravan, boss rush, attract mode, a stage viewer and a
+  model viewer (the three planes and 50 of those they fight), a start at any of the ten missions, free play (the board's own), cheats
+  (infinite fuel, special weapons that never run out, full power, a full purse, one-hit knockouts), the custom soundtrack with its songs
+  named, the ranking kept from one play to the next and the board's DIP switches on the Board page.
 
 - **The sticks can be given to any action**: each way of the right stick, and of the left one, in the launcher's
   Controllers page and in the game's own Set up buttons. The right stick was not heard at all. A way of the left stick
@@ -67,6 +199,14 @@
   game's mid-screen interrupt in late (docs/TIMING.md). Online, both players need this version.
 - **Custom music volume** (Sound): how loud a custom soundtrack plays beside the game's effects and voices, from 100% down to
   off, changed as you play and kept for each game. It is on top of any `volume` in `soundtrack.ini`.
+- **Eco Fighters** (early; `games/ecofghtr`, set `ecofghtru`, USA 940215): Capcom's horizontal shoot-'em-up of 1994 on the
+  CPS-2, for two players at one machine or online, whose ships turn a weapon on an arm all the way round. Free play (the
+  board's own), straight to the title, a start at any of the seven stages, cheats (infinite ships, the arm at its highest
+  level, enemies who fall in one hit, invincibility for each player), training mode at any stage or its boss with the arm
+  you choose, the hit boxes of the ships, the enemies and their shots, score attack, caravan, boss rush, the stage viewer,
+  attract mode (all of it, or only the story, the title, the demonstrations, the arms or the high scores), the custom
+  soundtrack with every song named, the high scores kept from one play to the next and the board's settings on the Board
+  page.
 - **X-Men: Children of the Atom: Juggernaut, Magneto and Akuma on the character screen** (Hidden characters, Game page:
   **Beside the grid**). They have a row of their own under the grid, with their faces, pictures and names: move down to
   it and press any button, no code. Start held with a punch still works, and is what the choice **Hold Start** (On, before)

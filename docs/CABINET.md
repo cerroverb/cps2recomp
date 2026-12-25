@@ -62,6 +62,8 @@ the in-game menu.
 | Game | Id |
 | --- | --- |
 | 1941 Counter Attack | `1941` |
+| Varth | `varth` |
+| U.N. Squadron | `unsquad` |
 | 1944: The Loop Master | `1944` |
 | 19XX: The War Against Destiny | `x19xx` |
 | Alien vs. Predator | `avsp` |
@@ -70,6 +72,7 @@ the in-game menu.
 | Cadillacs and Dinosaurs | `dino` |
 | Cadillacs and Dinosaurs Japan | `dinoj` |
 | Captain Commando | `captcomm` |
+| Carrier Air Wing | `cawing` |
 | Cyberbots: Fullmetal Madness | `cybots` |
 | Cyberbots: Fullmetal Madness Japan | `cybotsj` |
 | Darkstalkers | `dstlk` |
@@ -77,24 +80,39 @@ the in-game menu.
 | Dimahoo | `dimahoo` |
 | Dungeons & Dragons: Shadow over Mystara | `ddsom` |
 | Dungeons & Dragons: Tower of Doom | `ddtod` |
+| Mega Twins | `mtwins` |
+| Eco Fighters | `ecofghtr` |
+| Dynasty Wars | `dynwar` |
 | Final Fight | `ffight` |
+| Nemo | `nemo` |
+| Three Wonders | `3wonders` |
+| Pang! 3 | `pang3` |
 | Ultra Final Fighter | `ffightsf2` |
 | Final Fight Anniversary Edition | `ffightae` |
+| Forgotten Worlds | `forgottn` |
 | Ghouls n Ghosts | `ghouls` |
 | Ghouls n Ghosts Japan | `daimakair` |
 | Giga Wing | `gigawing` |
 | Hyper Street Fighter II | `hsf2` |
+| Knights of the Round | `knights` |
+| Magic Sword | `msword` |
 | Mars Matrix | `mmatrix` |
 | Marvel Super Heroes | `msh` |
 | Marvel Super Heroes Japan | `mshj` |
 | Marvel Super Heroes vs. Street Fighter | `mshvsf` |
 | Marvel Super Heroes vs. Street Fighter Japan | `mshvsfj` |
 | Marvel vs. Capcom | `mvsc` |
+| Mega Man: The Power Battle | `megaman` |
+| Mighty Pang | `mpang` |
+| Mercs | `mercs` |
 | Muscle Bomber Duo | `mbombrd` |
 | Night Warriors | `nwarr` |
 | Night Warriors Japan | `vhuntj` |
 | Progear | `progear` |
 | Progear Japan | `progearj` |
+| Mega Man 2: The Power Fighters | `megaman2` |
+| Quiz & Dragons | `qad` |
+| Puzz Loop 2 | `pzloop2` |
 | Ring of Destruction | `ringdest` |
 | Saturday Night Slam Masters | `slammast` |
 | Street Fighter Alpha | `sfa` |
@@ -111,6 +129,7 @@ the in-game menu.
 | Street Fighter II The World Warrior | `sf2` |
 | Street Fighter Zero 2 Alpha | `sfz2al` |
 | Street Fighter Zero 2 Alpha Japan | `sfz2alj` |
+| Strider | `strider` |
 | Super Gem Fighter Mini Mix | `pocket_fighter` |
 | Super Puzzle Fighter II Turbo | `puzzle_fighter` |
 | Super Puzzle Fighter II Turbo USA | `spf2tu` |
@@ -125,6 +144,7 @@ the in-game menu.
 | Vampire Savior 2 | `vsav2` |
 | Vampire Savior Definitive | `vsav_definitive` |
 | Vampire Savior USA | `vsavu` |
+| Willow | `willow` |
 | X-Men vs. Street Fighter | `xmvsf` |
 | X-Men vs. Street Fighter Japan | `xmvsfj` |
 | X-Men vs. Street Fighter Japan 960910 | `xmvsfjr3` |

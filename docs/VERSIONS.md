@@ -1,6 +1,6 @@
 # Regions and patches
 
-Every ROM set CPS-2 Recomp plays: 143 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
+Every ROM set CPS-2 Recomp plays: 170 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
 included.
 
 <!-- Made by tools/versions.py from games/*/game.cfg and games/*/patched/*.cfg: change those, not this. -->
@@ -34,6 +34,12 @@ regions: they run on the same program, and play as the board plays in that regio
 | Game | Made from | Also plays |
 | --- | --- | --- |
 | [19XX: The War Against Destiny](../games/x19xx/README.md) | `19xxu` (USA 951207) | `19xxar1` (Asia 951207), `19xxjr2` (Japan 951207) |
+
+### Commando
+
+| Game | Made from | Also plays |
+| --- | --- | --- |
+| [Mercs](../games/mercs/README.md) | `mercs` (World 900302) | `mercsur1` (USA 900302), `mercsj` (Japan 900302) |
 
 ### Darkstalkers
 
@@ -118,24 +124,43 @@ regions: they run on the same program, and play as the board plays in that regio
 | [Cadillacs and Dinosaurs Japan](../games/dinoj/README.md) | `dinoj` (Japan 930201) | – |
 | [Capcom Sports Club](../games/csclub/README.md) | `csclub` (Europe 971017) | – |
 | [Captain Commando](../games/captcomm/README.md) | `captcomm` (World 911202) | `captcommj` (Japan 911202) |
+| [Carrier Air Wing](../games/cawing/README.md) | `cawing` (World 901012) | – |
 | [Cyberbots: Fullmetal Madness](../games/cybots/README.md) | `cybots` (Europe 950424) | `cybotsu` (USA 950424) |
 | [Cyberbots: Fullmetal Madness Japan](../games/cybotsj/README.md) | `cybotsj` (Japan 950420) | – |
 | [Dimahoo](../games/dimahoo/README.md) | `dimahoou` (USA 000121) | `dimahoo` (Europe 000121), `gmahou` (Japan 000121) |
+| [Dynasty Wars](../games/dynwar/README.md) | `dynwar` (USA, B-Board 89624B-?) | – |
+| [Eco Fighters](../games/ecofghtr/README.md) | `ecofghtru` (USA 940215) | – |
 | [Final Fight](../games/ffight/README.md) | `ffight` (World, set 1) | `ffightj` (Japan) |
 | [Final Fight Anniversary Edition](../games/ffightae/README.md) | `ffightae_cps2` (CPS-2) | – |
+| [Forgotten Worlds](../games/forgottn/README.md) | `forgottn` (World, newer) | `forgottna` (World), `forgottnuaa` (USA, B-Board 88618B-2, Rev. AA) |
 | [Ghouls n Ghosts](../games/ghouls/README.md) | `ghouls` (World) | – |
 | [Ghouls n Ghosts Japan](../games/daimakair/README.md) | `daimakair` (Japan Resale Ver.) | – |
 | [Giga Wing](../games/gigawing/README.md) | `gigawing` (USA 990222) | `gigawinga` (Asia 990222), `gigawingh` (Hispanic 990222), `gigawingb` (Brazil 990222), `gigawingj` (Japan 990223) |
+| [Knights of the Round](../games/knights/README.md) | `knights` (World 911127) | – |
+| [Magic Sword](../games/msword/README.md) | `msword` (World 900725) | – |
 | [Mars Matrix](../games/mmatrix/README.md) | `mmatrix` (USA 000412) | `mmatrixa` (Asia 000412), `mmatrixj` (Japan 000412) |
+| [Mega Man 2: The Power Fighters](../games/megaman2/README.md) | `megaman2` (USA 960708) | `megaman2a` (Asia 960708), `rockman2j` (Japan 960708) |
+| [Mega Man: The Power Battle](../games/megaman/README.md) | `megaman` (CPS1, USA 951006) | `megamana` (CPS1, Asia 951006) |
+| [Mega Twins](../games/mtwins/README.md) | `mtwins` (World 900619) | – |
+| [Mighty! Pang](../games/mpang/README.md) | `mpang` (Europe 001010) | – |
+| [Nemo](../games/nemo/README.md) | `nemo` (World 901130) | – |
+| [Pang! 3](../games/pang3/README.md) | `pang3` (Europe 950601) | – |
 | [Progear](../games/progear/README.md) | `progearu` (USA 010117) | `progeara` (Asia 010117), `progear` (Europe 010117) |
 | [Progear Japan](../games/progearj/README.md) | `progearj` (Japan 010117) | – |
+| [Puzz Loop 2](../games/pzloop2/README.md) | `pzloop2` (Europe 010302) | – |
+| [Quiz & Dragons](../games/qad/README.md) | `qad` (USA 920701) | – |
+| [Strider](../games/strider/README.md) | `strider` (USA, B-Board 89624B-2) | – |
 | [Super Gem Fighter Mini Mix](../games/pocket_fighter/README.md) | `sgemf` (USA 970904) | `pfghtj` (Japan 970904), `sgemfa` (Asia 970904), `sgemfh` (Hispanic 970904) |
 | [Super Puzzle Fighter II Turbo](../games/puzzle_fighter/README.md) | `spf2t` (Europe 960529) | `spf2ta` (Asia 960529) |
 | [Super Puzzle Fighter II Turbo USA](../games/spf2tu/README.md) | `spf2tu` (USA 960620) | – |
 | [The King of Dragons](../games/kod/README.md) | `kod` (World 910805) | `kodj` (Japan 910805, B-Board 90629B-3) |
 | [The Punisher](../games/punisher/README.md) | `punisheru` (USA 930422) | – |
 | [The Punisher Japan](../games/punisherj/README.md) | `punisherj` (Japan 930422) | – |
+| [Three Wonders](../games/3wonders/README.md) | `3wonders` (World 910520) | – |
+| [U.N. Squadron](../games/unsquad/README.md) | `unsquad` (USA) | – |
+| [Varth](../games/varth/README.md) | `varth` (World 920714) | – |
 | [Warriors of Fate](../games/wof/README.md) | `wof` (World 921031) | – |
+| [Willow](../games/willow/README.md) | `willow` (World) | – |
 
 ## Patches
 
