@@ -84,6 +84,7 @@ the in-game menu.
 | Eco Fighters | `ecofghtr` |
 | Dynasty Wars | `dynwar` |
 | Final Fight | `ffight` |
+| Nemo | `nemo` |
 | Three Wonders | `3wonders` |
 | Pang! 3 | `pang3` |
 | Ultra Final Fighter | `ffightsf2` |
