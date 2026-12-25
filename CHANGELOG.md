@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Your own shaders, from the launcher**: Settings has Shader again, with **Open shaders folder**, one folder for every
+  game, and **Your own preset**, which chooses among the `.slangp` presets in it (the Display page has it too while
+  playing). RetroArch packs can go in whole. Presets already in a game's own `shaders` folder still work and come first.
+  A preset that can't be drawn now says why in the menu.
+- **Shaders of your own that 2.7.0 stopped loading**: it kept each game's files in a new place and left the old folder,
+  with its `shaders`, behind. The launcher now moves them over by itself, as it does the saves and settings.
 - **Knights of the Round: four players** (Board page: Players, "Four, one chute" or "Four, a chute each"), the port's own. The
   character select is laid out for four, two players can be the same knight (the Lady of the Lake decides when more pick
   him), the second to pick him in colours of his own (a pink Lancelot, a teal Arthur, a violet Perceval), and the four have their

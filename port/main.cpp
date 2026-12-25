@@ -37,7 +37,9 @@
 #include "../recomp-common/folders.h"
 #include "../recomp-common/menu.h"
 #include "../recomp-common/proxy.h"
+#include "../recomp-common/own_shaders.h"
 #include "../recomp-common/settings.h"
+#include "../runtime/own_shader.h"
 #include "../recomp-common/state_slots.h"
 #include "../recomp-common/text.h"
 
@@ -1034,8 +1036,8 @@ void RegisterPortFeatures() {
                                   "clean, dirty (softer, the colours bleeding) or with scanlines. "
                                   "Scanlines: the lines alone, light, strong, as an OSSC draws them, or dark (a black line "
                                   "between each two, best with Whole pixels). xBRZ and ScaleFX: the pixels' edges made smooth "
-                                  "lines and curves. Your own: the first .slangp preset in the shaders folder beside the "
-                                  "game's settings. The launcher chooses which of these the menu goes through. The picture's "
+                                  "lines and curves. Your own: a RetroArch .slangp preset of yours, from the shaders folder the "
+                                  "launcher's Settings page opens (Your own preset chooses which). The launcher chooses which of these the menu goes through. The picture's "
                                   "shape and size stay as set; the shader draws its pixels in place of Scaling.")) +
         (Shading::Beside() ? "" : recomp::Tr(" Not in this build: there is no librashader beside the game, so no shader draws "
                                   "(tools/librashader.sh makes it; docs/BUILDING.md)."));
@@ -1622,6 +1624,10 @@ bool Port::Init(std::string &error) {
     };
     // (a board setting changed in the menu: said on the screen once it closes, as it is taken only when the board starts)
     menu.boardChanged = [this] { boardNote = true; };
+    menu.ownShaderFolders = [this] { // (Your own preset's row, under the Shader)
+        const ShaderFolders folders = OwnShaderFolders();
+        return std::make_pair(folders.game, folders.shared);
+    };
     menu.slotInfo = [this](int slot) { return recomp::slots::Read(StatePath(slot)); }; // (the fighters, when, a picture)
     // The 68000 and the Z80 are run the same way; each falls back to its interpreter if the build has no
     // translated code for it
@@ -1847,59 +1853,98 @@ namespace {
         "scanlines/ossc.slangp", "scanlines/integer-scaling-scanlines.slangp",
         "edge-smoothing/xbrz/xbrz-freescale-multipass.slangp", "edge-smoothing/scalefx/scalefx.slangp",
     };
-    constexpr int kYourOwnShader = 1 + static_cast<int>(std::size(kShaderPresets));
-} // namespace
+    static_assert(kYourOwnShader == 1 + static_cast<int>(std::size(kShaderPresets)), "Your own comes after Off and the presets");
 
-std::string Port::ShaderPreset() const {
-    if (!opt.shader.empty()) {
-        return opt.shader;
-    }
-    const int value = FeatureValue("display_shader");
-    std::error_code error;
-    if (value == kYourOwnShader) {
-        // (the first .slangp, by name, in shaders/ beside settings.ini)
-        if (opt.settingsPath.empty()) {
-            return "";
+    // The port's own shaders: beside the program, or in a macOS app its Resources; CPS2RECOMP_SHADERS for another folder
+    std::filesystem::path BuiltInShaders() {
+        if (const char *folder = getenv("CPS2RECOMP_SHADERS")) {
+            return TextPath(folder);
         }
-        std::vector<std::filesystem::path> found;
-        for (const auto &entry : std::filesystem::directory_iterator(TextPath(opt.settingsPath).parent_path() / "shaders", error)) {
-            if (entry.path().extension() == ".slangp") {
-                found.push_back(entry.path());
+        std::error_code error;
+        const char *base = SDL_GetBasePath();
+        const std::filesystem::path program = base ? TextPath(base) : std::filesystem::path(".");
+        for (const std::filesystem::path &at : {program / "shaders", program / ".." / "Resources" / "shaders"}) {
+            if (std::filesystem::is_directory(at, error)) {
+                return at;
             }
         }
-        std::sort(found.begin(), found.end());
-        return found.empty() ? "" : PathText(found.front());
+        return program / "shaders";
     }
-    if (value < 1 || value >= kYourOwnShader) {
-        return "";
+} // namespace
+
+Port::ShaderFolders Port::OwnShaderFolders() const {
+    ShaderFolders folders;
+    if (!opt.settingsPath.empty()) {
+        folders.game = recomp::shaders::GameFolder(TextPath(opt.settingsPath).parent_path());
     }
-    // (beside the program, or in a macOS app its Resources; CPS2RECOMP_SHADERS for another folder)
-    if (const char *folder = getenv("CPS2RECOMP_SHADERS")) {
-        return PathText(TextPath(folder) / kShaderPresets[value - 1]);
+    // (the launcher says where in RECOMP_SHADERS; a game started on its own looks in the launcher's folder)
+    if (const char *given = getenv(recomp::shaders::kEnvironment); given && *given) {
+        folders.shared = recomp::shaders::PathOf(given);
+    } else if (!opt.settingsPath.empty()) {
+        static const std::filesystem::path launcher = LauncherFolder();
+        folders.shared = launcher.empty() ? folders.game : recomp::shaders::LauncherFolder(launcher);
     }
-    const char *base = SDL_GetBasePath();
-    const std::filesystem::path program = base ? TextPath(base) : std::filesystem::path(".");
-    for (const std::filesystem::path &at : {program / "shaders", program / ".." / "Resources" / "shaders"}) {
-        if (std::filesystem::exists(at / kShaderPresets[value - 1], error)) {
-            return PathText(at / kShaderPresets[value - 1]);
-        }
-    }
-    return PathText(program / "shaders" / kShaderPresets[value - 1]);
+    return folders;
 }
 
-std::string Port::ShaderKey() const {
-    const std::string preset = ShaderPreset();
+std::string Port::OwnShader() const {
+    if (opt.settingsPath.empty()) {
+        return "";
+    }
+    recomp::Ini settings(opt.settingsPath);
+    settings.load();
+    return recomp::shaders::Chosen(settings);
+}
+
+std::string Port::ShaderPreset(std::string &why) const {
+    why.clear();
+    std::string file;
+    const int value = FeatureValue("display_shader");
+    if (!opt.shader.empty()) {
+        file = opt.shader;
+    } else if (value == kYourOwnShader) {
+        // (the one chosen by name; with none chosen the first, one in the folder itself before those in folders in it, so
+        // that a pack put beside a preset of the player's does not take its place)
+        const ShaderFolders folders = OwnShaderFolders();
+        std::vector<recomp::shaders::Preset> found = recomp::shaders::Find(folders.game, folders.shared);
+        std::stable_partition(found.begin(), found.end(),
+                              [](const recomp::shaders::Preset &one) { return one.name.find('/') == std::string::npos; });
+        const recomp::shaders::Preset *preset = recomp::shaders::Pick(found, OwnShader(), why);
+        if (!preset) {
+            why += " (" + recomp::shaders::Utf8(folders.shared) + ")";
+            return "";
+        }
+        file = recomp::shaders::Utf8(preset->file);
+    } else if (value < 1 || value > static_cast<int>(std::size(kShaderPresets))) {
+        return "";
+    } else {
+        return PathText(BuiltInShaders() / kShaderPresets[value - 1]);
+    }
+    // (a pack made for RetroArch's folders, whose paths lead to its shaders_slang: its files looked for in the player's
+    // folders, then the port's own; recomp-common own_shaders.h's Resolve)
+    const ShaderFolders folders = OwnShaderFolders();
+    std::string missing;
+    const std::filesystem::path made =
+        recomp::shaders::Resolve(recomp::shaders::PathOf(file), {folders.shared, folders.game, BuiltInShaders()}, missing);
+    if (!missing.empty()) {
+        why = recomp::i18n::TrFormat("{} wasn't found. A pack made for RetroArch needs RetroArch's slang-shaders in the shaders folder too",
+                                     {missing});
+    }
+    return recomp::shaders::Utf8(made);
+}
+
+std::string Port::ShaderKey(const std::string &preset) const {
     if (preset.empty()) {
         return "";
     }
-    const std::filesystem::path file = TextPath(preset);
     if (!opt.shader.empty()) {
-        return "file:" + PathText(file.filename());
+        return "file:" + PathText(TextPath(opt.shader).filename());
     }
     if (FeatureValue("display_shader") == kYourOwnShader) {
-        return "own:" + PathText(file.filename());
+        const std::string own = OwnShader();
+        return "own:" + (own.empty() ? PathText(TextPath(preset).filename()) : own);
     }
-    return PathText(file.stem());
+    return PathText(TextPath(preset).stem());
 }
 
 std::string Port::BezelFolder() const {
@@ -7039,6 +7084,8 @@ std::string LauncherFeatureList() {
         // (set once: the in-game menu leaves them to the launcher, port/menu.cpp's InGameMenu)
         "socd", "slowdown", "hidden_characters", "skip_intro", "export_svg", "video_size", "video_replay", "scene_clip_length",
         "model_export_size",
+        // (in the menu as well: the shaders folder, and which of the player's presets Your own is)
+        "display_shader",
     };
     for (recomp::FeatureInfo &f : list) {
         // (and a game's Advanced options: a fix for one game's own board fault, say; on its page under their own heading)

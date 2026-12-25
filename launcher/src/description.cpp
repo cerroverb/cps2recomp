@@ -13,6 +13,7 @@
 #include "romcheck.h"
 #include "../../games/mvsc/gauge_settings.h"
 #include "../../recomp-common/folders.h"
+#include "../../runtime/own_shader.h"
 
 #include "../../machine/romset.h"
 #include "../../recomp-common/archive.h"
@@ -633,6 +634,10 @@ launcher::Description describe_game(const GameInfo& game) {
     // (every one is global in the collection: one setting on the Games page for every game, and a game that has no
     // Widescreen ignores it; recomp-common's Toggle::global)
     d.display = {{"fullscreen", "Full screen", "F11 switches while playing.", false, nullptr, true}};  // (a window unless asked)
+#ifndef __ANDROID__
+    // (the Shader's Your own: the player's presets, in the shaders folder every game shares, beside launcher.ini)
+    d.own_shaders = {"display_shader", cps2recomp::kYourOwnShader};
+#endif
     for (const FeatureSwitch& one : switches) {
         d.display.push_back({keep(one.name), keep(one.title), keep(one.detail), false, nullptr, true});
     }
