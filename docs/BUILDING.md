@@ -74,6 +74,7 @@ the build tells you which one is missing or different.
 | [Ghouls'n Ghosts (Japan)](../games/daimakair/README.md) | `daimakair` | `daimakair` (Japan, the resale version) |
 | [Strider](../games/strider/README.md) | `strider` | `strider` (USA, B-Board 89624B-2) |
 | [Capcom Sports Club](../games/csclub/README.md) | `csclub` | `csclub` (Europe 971017) |
+| [Three Wonders](../games/3wonders/README.md) | `3wonders` | `3wonders` (World 910520) |
 | [Pang! 3](../games/pang3/README.md) | `pang3` | `pang3` (Europe 950601) |
 | [Quiz & Dragons](../games/qad/README.md) | `qad` | `qad` (USA 920701) |
 | [Dynasty Wars](../games/dynwar/README.md) | `dynwar` | `dynwar` (USA, B-Board 89624B-?) |
