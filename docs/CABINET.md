@@ -78,6 +78,7 @@ the in-game menu.
 | Dungeons & Dragons: Shadow over Mystara | `ddsom` |
 | Dungeons & Dragons: Tower of Doom | `ddtod` |
 | Final Fight | `ffight` |
+| Three Wonders | `3wonders` |
 | Ultra Final Fighter | `ffightsf2` |
 | Final Fight Anniversary Edition | `ffightae` |
 | Ghouls n Ghosts | `ghouls` |
