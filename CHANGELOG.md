@@ -75,6 +75,11 @@
   (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Dynasty Wars** (early; `games/dynwar`, set `dynwar`, CPS-1, USA, B-Board 89624B-?): Capcom's 1989 battles on horseback for one or two
+  players, at one machine or online. A start at any stage, hit boxes, score attack, attract mode by its parts, a viewer of the eight stages
+  and a model viewer (the four heroes and 30 of those they meet), free play (the board's own), cheats (infinite men and time, free
+  tactics, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one play to the next and the
+  board's DIP switches on the Board page.
 - **Varth** (early; `games/varth`, set `varth`, CPS-1, World 920714): Capcom's vertical shooter of 1992, for one or two players
   together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and a model
   viewer (the two planes and 44 of those they fight), a start at any of the thirty areas, hit boxes, free play (the board's own),
