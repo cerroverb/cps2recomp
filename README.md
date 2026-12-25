@@ -100,6 +100,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**Puzz Loop 2**](games/pzloop2/README.md) (2001, early) | `pzloop2` (Europe 010302) | Mitchell's marble shooter, for one or two, in all four of its modes: a start at any stage of its map, score attack, stage and model viewers, cheats |
 | [**Dimahoo**](games/dimahoo/README.md) (2000) | `dimahoou` (USA 000121) | Raizing's vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
 | [**1941: Counter Attack**](games/1941/README.md) (1990, CPS-1) | `1941u` (USA 900227) | Capcom's vertical shoot-'em-up: training mode, true hit boxes, score attack, caravan, boss rush |
+| [**Eco Fighters**](games/ecofghtr/README.md) (1994, early) | `ecofghtru` (USA 940215) | Capcom's horizontal shoot-'em-up with a weapon on a turning arm: two players, training mode, hit boxes, score attack, caravan, boss rush, stage viewer |
 | [**Carrier Air Wing**](games/cawing/README.md) (1990, CPS-1, early) | `cawing` (World 901012) | Horizontal shoot-'em-up with a hangar of weapons between its missions: training mode, hit boxes, score attack, caravan, boss rush, model viewer |
 | [**Varth**](games/varth/README.md) (1992, CPS-1, early) | `varth` (World 920714) | Vertical shoot-'em-up, two planes together with their pods: training mode, hit boxes, a start at any of thirty areas, score attack, caravan, boss rush, stage and model viewers, cheats |
 | [**U.N. Squadron**](games/unsquad/README.md) (1989, CPS-1, early) | `unsquad` (USA) | Horizontal shoot-'em-up, two players together: training mode, hit boxes, a start at any mission, score attack, caravan, boss rush, stage and model viewers, cheats |
@@ -222,7 +223,7 @@ Linux, the Steam Deck and Windows can play each other.
   and stopped with F4 and set back with Shift+F4, and in the videos you record ([more](docs/FEATURES.md#speedrun-timer)).
 - **Ball battle**, a ball game in the Vampire Savior games, the Street Fighter Alphas, the Street Fighter IIs and Marvel vs. Capcom: each fighter on a half of the stage, hitting a big ball past the other with
   their attacks, first to 3, 5 or 10 ([more](docs/COURT.md)).
-- **Shoot-'em-up training mode** in Giga Wing, Mars Matrix, Progear, Dimahoo, 1941, Varth, U.N. Squadron, 19XX and 1944: any stage or straight at its boss, back to the start with one
+- **Shoot-'em-up training mode** in Giga Wing, Mars Matrix, Progear, Dimahoo, 1941, Eco Fighters, Varth, U.N. Squadron, 19XX and 1944: any stage or straight at its boss, back to the start with one
   button, or to a practice point you set anywhere, and rewind through the last half a minute ([more](docs/PRACTICE.md)); the ships' true hit boxes, the enemies' and their shots' in any mode; a score attack,
   a caravan and a boss rush; and the board's slowdown, or none ([more](docs/MODES.md#the-shoot-em-ups)).
 - **The picture your way**: sharp or smooth scaling, 4:3 or square pixels (a vertical game stood upright), and RetroArch shaders (CRT, scanlines,
@@ -362,7 +363,7 @@ The repository holds no game data and nothing derived from it.
 
 This project is not affiliated with, endorsed by, or sponsored by Capcom or Marvel. *Street Fighter*, *Super Puzzle
 Fighter*, *Super Gem Fighter*, *Pocket Fighter*, *Vampire Savior*, *Vampire Hunter*, *Night Warriors*, *Darkstalkers*, *Mega Man*,
-*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
+*Ghouls'n Ghosts*, *Strider*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Eco Fighters*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
 *The Punisher* and their characters are trademarks of Marvel Characters, Inc.; *Alien vs. Predator*, *Cadillacs and Dinosaurs*,
 *Warriors of Fate*, *Pang! 3*, *Puzz Loop 2*, *Mighty! Pang* and *Dungeons & Dragons* are trademarks of their owners; "CPS-1", "CPS-2" and "QSound" are names and trademarks of their
 owners, used here only to say what the programs work with.

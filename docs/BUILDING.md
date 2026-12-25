@@ -56,6 +56,7 @@ the build tells you which one is missing or different.
 | [Puzz Loop 2](../games/pzloop2/README.md) | `pzloop2` | `pzloop2` (Europe 010302) |
 | [Dimahoo](../games/dimahoo/README.md) | `dimahoo` | `dimahoou` (USA 000121) |
 | [1941: Counter Attack](../games/1941/README.md) | `1941` | `1941u` (USA 900227) |
+| [Eco Fighters](../games/ecofghtr/README.md) | `ecofghtr` | `ecofghtru` (USA 940215) |
 | [Carrier Air Wing](../games/cawing/README.md) | `cawing` | `cawing` (World 901012) |
 | [Varth](../games/varth/README.md) | `varth` | `varth` (World 920714) |
 | [U.N. Squadron](../games/unsquad/README.md) | `unsquad` | `unsquad` (USA) |
