@@ -57,6 +57,12 @@
   (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Varth** (early; `games/varth`, set `varth`, CPS-1, World 920714): Capcom's vertical shooter of 1992, for one or two players
+  together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and a model
+  viewer (the two planes and 44 of those they fight), a start at any of the thirty areas, hit boxes, free play (the board's own),
+  cheats (invincibility, planes, bombs, full power, one-hit knockouts), the custom soundtrack with its songs named, the ranking
+  kept from one play to the next and the board's switches on the Board page.
+- **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
 - **U.N. Squadron** (early; `games/unsquad`, set `unsquad`, CPS-1, USA): Capcom's horizontal shooter of 1989, for one or two
   players together, at one machine or online. Training mode, score attack, caravan, boss rush, attract mode, the stage viewer and
   a model viewer (the three pilots' planes and 43 of those they fight), a start at any mission, hit boxes, free play (the board's
