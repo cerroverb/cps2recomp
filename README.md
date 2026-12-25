@@ -253,7 +253,8 @@ Linux, the Steam Deck and Windows can play each other.
 - **An in-game menu**: save states (on a gamepad button too, each slot saying what it holds), reset and quit always in its top row, every option under the same tabs in every
   game (Game, Display, Sound, Online, Training, Modes, Stage, Cheats, Capture), rewind and a practice point, speed and
   pause, frame advance; for a keyboard, a gamepad (LB/RB change tab, X puts an option back) or the mouse. On an arcade
-  monitor it is drawn at the board's own resolution, sharp on a 15 kHz CRT.
+  monitor it is drawn at the board's own resolution, sharp on a 15 kHz CRT. The cog in its top row changes its colours:
+  ready-made themes, or every colour your own, which export as a file to share.
 - **English, Brazilian Portuguese, Spanish or Korean** in the launcher and every game's menu: chosen once in the launcher (or
   the system's language). The games' own words are left as they are.
 - **The board's speed**: the processor runs as on the real board, so every game plays at the board's speed and
