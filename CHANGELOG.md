@@ -94,6 +94,13 @@
 - **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
 
+- **Quiz & Dragons** (early; `games/qad`, set `qad`, CPS-1, USA 920701): Capcom's 1992 quiz game for one or two players, at one machine or
+  online: four heroes, nine boards, fifty opponents and 5,729 questions. A start at any stage, questions about one category, score
+  attack, attract mode by its parts, a viewer of the boards and a model viewer (the heroes and every opponent), free play (the
+  board's own), cheats (the right answer marked, fewer answers, one right answer wins, no clock, infinite vitality, the die), the custom
+  soundtrack with its songs named, the ranking kept from one play to the next and the board's DIP switches on the Board page. In
+  the toolkit, a classic CPS-1 board can have four buttons a player.
+
 - **Puzz Loop 2** (early; `games/pzloop2`, set `pzloop2`, CPS-2, Europe 010302): Mitchell's puzzle game of 2001 of balls that roll to the
   middle, for one player or two against each other, at one machine or online, with its four modes (Stage, Panic, Versus, Power). A start
   at any of the 45 stages of its map, score attack, attract mode, the stage viewer and a model viewer (the two gunners and the winged

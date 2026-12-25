@@ -102,6 +102,7 @@ the in-game menu.
 | Night Warriors Japan | `vhuntj` |
 | Progear | `progear` |
 | Progear Japan | `progearj` |
+| Quiz & Dragons | `qad` |
 | Puzz Loop 2 | `pzloop2` |
 | Ring of Destruction | `ringdest` |
 | Saturday Night Slam Masters | `slammast` |
