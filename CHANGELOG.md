@@ -5,6 +5,11 @@
 - **View in 3D** (Capture, Scene export; every game, not online): the picture as it is now taken apart into flat cut-outs at
   their own depths, in the game's own window: turn it, move it, pull it apart, hide a layer, take a photo. In a fight the
   layers are the stage, each fighter and the panel, or the board's own. No browser, and nothing saved but the photos.
+- **Pang! 3** (early; `games/pang3`, set `pang3`, CPS-1, Europe 950601): Mitchell's game of 1995 of balloons to split, for one or two
+  players, at one machine or online: Beginner, Normal and Panic. A start at any of the fifty stages, hit boxes, score attack, a stage
+  viewer and a model viewer (the four hunters, and the four that get in their way), attract mode by its parts, cheats, the board's
+  settings, the custom soundtrack. The toolkit takes a classic CPS-1 with a settings memory (`eeprom=`), Pang! 3's security chip
+  (`scrambled=`) and graphics in pairs of chips (`halves`): docs/TOOLKIT.md.
 - **Play in 3D** (same page; Start or P in View in 3D): the game goes on like that, from the angle chosen, with the health
   bars flat on the screen in the fighting games that tell them apart. Only the picture is changed. Not online.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
