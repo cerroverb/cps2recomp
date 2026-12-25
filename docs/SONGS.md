@@ -27,6 +27,7 @@ no name for yet by number.
 - [Marvel Super Heroes](#marvel-super-heroes) (22)
 - [Marvel Super Heroes vs. Street Fighter](#marvel-super-heroes-vs-street-fighter) (29)
 - [Marvel vs. Capcom](#marvel-vs-capcom) (28)
+- [Mighty! Pang](#mighty-pang) (26)
 - [Mercs](#mercs) (19)
 - [Night Warriors](#night-warriors) (24)
 - [Progear](#progear) (10)
@@ -596,6 +597,37 @@ no name for yet by number.
 | `staff_roll` | `1D` | Staff roll |
 | `game_over` | `0A` | Game over |
 | `rankings` | `2F` | The rankings |
+
+## Mighty! Pang
+
+| File name | Number | What it is |
+|---|---|---|
+| `title` | `00` | The Title |
+| `mode_select` | `0E` | Mode Select |
+| `world_map` | `1E` | The World Map (and How to Play) |
+| `himeji_castle` | `16` | Himeji Castle (and Himalaya, Mont-St-Michel and Quebec) |
+| `great_wall` | `0F` | The Great Wall |
+| `ayers_rock` | `17` | Ayers Rock (and Arctic Circle and Big Ben) |
+| `angkor_wat` | `10` | Angkor Wat |
+| `kremlin` | `11` | Kremlin |
+| `kilimanjaro` | `12` | Kilimanjaro (and Sahara) |
+| `abu_simbel` | `13` | Abu Simbel |
+| `santorini` | `14` | Santorini (and Colosseo) |
+| `neuschwanstein` | `15` | Neuschwanstein (and Amsterdam) |
+| `amazon` | `1A` | The Amazon (and Angel Fall and Mayan Ruin) |
+| `monument_valley` | `18` | Monument Valley |
+| `statue_of_liberty` | `19` | The Statue of Liberty |
+| `bonus_stage` | `1B` | Bonus Stage |
+| `hurry_up` | `07` | Hurry Up |
+| `last_seconds` | `02` | The Last Seconds |
+| `stage_clear` | `09` | Stage Clear (played once) |
+| `tour_clear` | `0A` | The Tour Is Over |
+| `ending` | `0B` | Ending (Tour and Expert) |
+| `ending_panic` | `0C` | Ending (Panic) |
+| `continue` | `05` | Continue |
+| `name_entry` | `03` | Enter Your Name |
+| `game_over` | `04` | Game Over (played once) |
+| `ranking` | `0D` | The Rankings |
 
 ## Mercs
 

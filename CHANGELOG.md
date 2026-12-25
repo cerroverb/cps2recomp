@@ -94,6 +94,12 @@
 - **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
 
+- **Mighty! Pang** (early; `games/mpang`, set `mpang`, CPS-2, Europe 001010): Mitchell's game of 2000 of balls to split, for one or two
+  players together, at one machine or online, with its three modes (Tour, Panic, Expert). A start at any stage of the Tour, score
+  attack, attract mode, the stage viewer and a model viewer (the two hunters and three animals), hit boxes, free play (the board's own),
+  cheats (invincibility, lives, time, a weapon for good), the custom soundtrack with its songs named, the three rankings kept from one
+  play to the next and the board's settings on the Board page.
+
 - **Carrier Air Wing** (early; `games/cawing`, set `cawing`, CPS-1, World 901012): Capcom's 1990 shoot-'em-up (*U.S. Navy* in Japan), for one or
   two players at one machine or online. Training mode, hit boxes, score attack, caravan, boss rush, attract mode, a stage viewer and a
   model viewer (the three planes and 50 of those they fight), a start at any of the ten missions, free play (the board's own), cheats
