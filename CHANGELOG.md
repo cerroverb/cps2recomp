@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Strider** (early; `games/strider`, set `strider`, CPS-1, USA, B-Board 89624B-2): Capcom's ninja of 1989, for one player or two
+  who take turns, at one machine or online. A start at any of 35 places in the five stages, score attack, the stage viewer
+  (any of those places, with nobody in it), a model viewer (Strider and 19 of those he meets), attract mode by its parts, hit boxes,
+  free play (the board's own), cheats (infinite health, lives and time, a sharper sword), the custom soundtrack with every song
+  named, the ranking kept from one play to the next and the board's switches on the Board page.
 - **Forgotten Worlds** (early; `games/forgottn`, set `forgottn`, CPS-1, World, and with it `forgottna`, World, and `forgottnuaa`,
   USA): Capcom's flying soldiers of 1988, the first game on the CPS-1, for two players at one machine or online. The arcade's
   stick, turned to aim, is two buttons, or a gamepad's right stick. Training mode at any of the nine stages or its boss, score
