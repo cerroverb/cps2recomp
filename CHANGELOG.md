@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Marvel vs. Capcom, Cross Fever**: Start after a match is won gives the winner back at once, as on the board. It went
+  into a taunt first when held for more than a frame, which cost the time for another combo.
 - **QSound as the chip makes it.** On the board every voice goes through the chip's own filters and delays, which is what
   gives QSound its wide stereo; the port only panned it between left and right. With the chip's program (`dl-1425.bin`, in
   many ROM sets, or in a `qsound.zip` or `qsound_hle.zip` beside yours) the sound is now the same as that program's, sample
