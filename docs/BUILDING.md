@@ -78,6 +78,7 @@ the build tells you which one is missing or different.
 | [Mega Man 2: The Power Fighters](../games/megaman2/README.md) | `megaman2` | `megaman2` (USA 960708), `megaman2a` (Asia 960708) or `rockman2j` (Japan 960708) |
 | [Strider](../games/strider/README.md) | `strider` | `strider` (USA, B-Board 89624B-2) |
 | [Capcom Sports Club](../games/csclub/README.md) | `csclub` | `csclub` (Europe 971017) |
+| [Mega Twins](../games/mtwins/README.md) | `mtwins` | `mtwins` (World 900619) |
 | [Three Wonders](../games/3wonders/README.md) | `3wonders` | `3wonders` (World 910520) |
 | [Pang! 3](../games/pang3/README.md) | `pang3` | `pang3` (Europe 950601) |
 | [Quiz & Dragons](../games/qad/README.md) | `qad` | `qad` (USA 920701) |

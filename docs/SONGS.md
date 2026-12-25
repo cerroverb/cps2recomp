@@ -29,6 +29,7 @@ no name for yet by number.
 - [Marvel Super Heroes](#marvel-super-heroes) (22)
 - [Marvel Super Heroes vs. Street Fighter](#marvel-super-heroes-vs-street-fighter) (29)
 - [Marvel vs. Capcom](#marvel-vs-capcom) (28)
+- [Mega Twins](#mega-twins) (25)
 - [Mega Man: The Power Battle](#mega-man-the-power-battle) (31)
 - [Mega Man 2: The Power Fighters](#mega-man-2-the-power-fighters) (45)
 - [Mighty! Pang](#mighty-pang) (26)
@@ -664,6 +665,36 @@ no name for yet by number.
 | `staff_roll` | `1D` | Staff roll |
 | `game_over` | `0A` | Game over |
 | `rankings` | `2F` | The rankings |
+
+## Mega Twins
+
+| File name | Number | What it is |
+|---|---|---|
+| `world_map` | `00` | Your Name (and the World Map) |
+| `round_1` | `02` | Round 1: the Earth |
+| `round_2` | `03` | Round 2: the Heavens |
+| `round_3` | `04` | Round 3: the Sea |
+| `monster_castle` | `05` | Monster Castle Appears |
+| `round_4_map` | `19` | Round 4: the Map |
+| `round_4_1` | `06` | Round 4, Stage 1: Discovery of Monster Castle |
+| `round_4_2` | `07` | Round 4, Stage 2: Invasion of Monster Castle |
+| `round_4_3` | `08` | Round 4, Stage 3: Monster Castle's Dungeon |
+| `round_4_4` | `09` | Round 4, Stage 4: into the Sky |
+| `round_4_5` | `0A` | Round 4, Stage 5: Top of Monster Castle |
+| `round_5` | `0B` | Round 5: Escape to Paradise |
+| `boss` | `0D` | Boss |
+| `boss_wind_and_thunder` | `1E` | Boss: Wind and Thunder (Round 2) |
+| `boss_clown` | `0F` | Boss: the Clown |
+| `tower_in_the_sky` | `10` | The Tower in the Heavens (Round 2) |
+| `boss_beaten` | `16` | Boss Beaten (played once) |
+| `sea_palace` | `1C` | The Palace under the Sea (Round 3) (played once) |
+| `round_clear` | `0E` | Round Clear (played once) |
+| `down` | `1A` | A Twin Is Down (played once) |
+| `continue` | `12` | Continue? |
+| `epilogue` | `18` | Epilogue |
+| `staff` | `1F` | Staff |
+| `ending` | `11` | The End |
+| `ranking` | `13` | Your Ranking |
 
 ## Mega Man: The Power Battle
 

@@ -80,6 +80,7 @@ the in-game menu.
 | Dimahoo | `dimahoo` |
 | Dungeons & Dragons: Shadow over Mystara | `ddsom` |
 | Dungeons & Dragons: Tower of Doom | `ddtod` |
+| Mega Twins | `mtwins` |
 | Eco Fighters | `ecofghtr` |
 | Dynasty Wars | `dynwar` |
 | Final Fight | `ffight` |

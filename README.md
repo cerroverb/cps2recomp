@@ -91,6 +91,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**Ring of Destruction**](games/ringdest/README.md) (1994, CPS-2, early) | `ringdest` (Europe 940902) | Fighting: free play, cheats |
 | [**Mega Man 2: The Power Fighters**](games/megaman2/README.md) (1996, CPS-2, early) | `megaman2` (USA 960708), `megaman2a` (Asia), `rockman2j` (Japan) | Boss fights for two: three stories, a boss to start at, hit boxes, score attack, stage and model viewers, free play, cheats |
 | [**Capcom Sports Club**](games/csclub/README.md) (1997, CPS-2) | `csclub` (Europe 971017) | Soccer, basketball and tennis, or one alone (Kick Stars, Smash Stars, Dunk Stars); soccer co-op and golden goal, extra and secret teams; widescreen, cheats |
+| [**Mega Twins**](games/mtwins/README.md) (1990, CPS-1, early) | `mtwins` (World 900619) | A platform game for one or two players: any round to start at, hit boxes, stage viewer, model viewer, score attack |
 | [**Three Wonders**](games/3wonders/README.md) (1991, CPS-1, early) | `3wonders` (World 910520) | Three games on one board for one or two players, Midnight Wanderers, Chariot and Don't Pull: a start at any stage of each, stage and model viewers, hit boxes, cheats |
 | [**Pang! 3**](games/pang3/README.md) (1995, CPS-1, early) | `pang3` (Europe 950601) | Mitchell's balloons to split in front of the world's masterpieces, for one or two players: a start at any of the fifty stages, stage and model viewers, hit boxes, cheats |
 | [**Quiz & Dragons**](games/qad/README.md) (1992, CPS-1, early) | `qad` (USA 920701) | A quiz over nine boards, for one or two players: any stage to start at, questions about one category, board viewer, model viewer, score attack |
@@ -366,7 +367,7 @@ The repository holds no game data and nothing derived from it.
 
 This project is not affiliated with, endorsed by, or sponsored by Capcom or Marvel. *Street Fighter*, *Super Puzzle
 Fighter*, *Super Gem Fighter*, *Pocket Fighter*, *Vampire Savior*, *Vampire Hunter*, *Night Warriors*, *Darkstalkers*, *Mega Man*,
-*Ghouls'n Ghosts*, *Strider*, *Magic Sword*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Eco Fighters*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
+*Ghouls'n Ghosts*, *Strider*, *Magic Sword*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Mega Twins*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Eco Fighters*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
 *The Punisher* and their characters are trademarks of Marvel Characters, Inc.; *Alien vs. Predator*, *Cadillacs and Dinosaurs*,
 *Warriors of Fate*, *Pang! 3*, *Puzz Loop 2*, *Mighty! Pang* and *Dungeons & Dragons* are trademarks of their owners; "CPS-1", "CPS-2" and "QSound" are names and trademarks of their
 owners, used here only to say what the programs work with.

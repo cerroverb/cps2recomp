@@ -98,6 +98,11 @@
   (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Mega Twins** (early; `games/mtwins`, set `mtwins`, CPS-1, World 900619): Capcom's 1990 platform game for one or two players, at one
+  machine or online. A start at any round, hit boxes, score attack, attract mode by its parts, a viewer of the nine rounds and a model
+  viewer (the twins and 41 of those they meet), free play (the board's own), cheats (infinite lives, vitality, time and magic, full
+  power, one-hit knockouts), the custom soundtrack with its songs named, the ranking kept from one play to the next and the
+  board's DIP switches on the Board page.
 - **Magic Sword** (early; `games/msword`, set `msword`, CPS-1, World 900725): Capcom's climb of 1990 up the fifty floors of the
   Dragon's Tower, for one or two players together, at one machine or online. A start at any floor, on either of the tower's two
   ways, with a companion to match; score attack, the stage viewer (any floor with nobody on it), a model viewer (the heroes, the
