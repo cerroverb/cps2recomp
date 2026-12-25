@@ -98,6 +98,12 @@
   (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
+- **Magic Sword** (early; `games/msword`, set `msword`, CPS-1, World 900725): Capcom's climb of 1990 up the fifty floors of the
+  Dragon's Tower, for one or two players together, at one machine or online. A start at any floor, on either of the tower's two
+  ways, with a companion to match; score attack, the stage viewer (any floor with nobody on it), a model viewer (the heroes, the
+  eight companions and 24 of those they fight), attract mode by its parts, hit boxes, free play (the board's own), cheats
+  (infinite health, time and keys, a full gauge, one-hit knockouts), the custom soundtrack with its songs named, the ranking
+  kept from one play to the next and the board's switches on the Board page.
 - **Dynasty Wars** (early; `games/dynwar`, set `dynwar`, CPS-1, USA, B-Board 89624B-?): Capcom's 1989 battles on horseback for one or two
   players, at one machine or online. A start at any stage, hit boxes, score attack, attract mode by its parts, a viewer of the eight stages
   and a model viewer (the four heroes and 30 of those they meet), free play (the board's own), cheats (infinite men and time, free
