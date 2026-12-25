@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- **Knights of the Round: four players** (Board page: Players, "Four, one chute" or "Four, a chute each"), the port's own. The
+  character select is laid out for four, two players can be the same knight (the Lady of the Lake decides when more pick
+  him), the second to pick him in colours of his own (a pink Lancelot, a teal Arthur, a violet Perceval), and the four have their
+  panels, credits, points, continues and names in the ranking. At one machine or online. **Two players per knight** (Board
+  page) lets two or three players share a knight so too.
+- **Knights of the Round** (early; `games/knights`, set `knights`, World 911127): Capcom's 1991 beat-'em-up on the
+  classic CPS-1, for up to three players at one machine or online, with Lancelot, Arthur and Perceval. Free play (the
+  board's own), straight to the title, a start at any of the seven stages, cheats (infinite health, lives and time, and
+  enemies who fall in one hit), score attack, attract mode (all of it, or only the title, the story, the knights, how to
+  play, the demonstrations or the ranking), a stage viewer for every part of every stage, a model viewer (each knight at
+  any of his sixteen levels, with its armour and weapon), the custom soundtrack, the ranking kept from one
+  play to the next and the board's DIP switches on the Board page.
 - **Mega Man: The Power Battle** (early; `games/megaman`, set `megaman`, CPS-1, USA 951006, and with it `megamana`, Asia):
   Capcom's boss fights of 1995, for two players at one machine or online, as Mega Man, Proto Man or Bass. Free play (the
   board's own), straight to the title, a start at any of the 24 fights of the three courses, cheats (infinite energy, time

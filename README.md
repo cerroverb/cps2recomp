@@ -85,6 +85,7 @@ for how split, merged and non-merged sets work and why files may be missing.
 | [**Mega Man: The Power Battle**](games/megaman/README.md) (1995, CPS-1, early) | `megaman` (USA 951006), `megamana` (Asia) | Boss fights for two: three courses, a boss to start at, hit boxes, score attack, stage and model viewers, free play, cheats |
 | [**Forgotten Worlds**](games/forgottn/README.md) (1988, CPS-1, early) | `forgottn` (World), `forgottna` (World), `forgottnuaa` (USA) | Shoot-'em-up all around for two: nine stages, aim with a stick or buttons, training mode, boss rush, stage and model viewers, free play, cheats |
 | [**The King of Dragons**](games/kod/README.md) (1991, CPS-1, early) | `kod` (World 910805) | Fantasy beat-'em-up: three players, or four with the port's own, five characters who level up, a stage to start at, score attack, stage viewer |
+| [**Knights of the Round**](games/knights/README.md) (1991, CPS-1, early) | `knights` (World 911127) | Beat-'em-up: three players, or four with the port's own, three knights who level up, a stage to start at, score attack, stage and model viewers |
 | [**Mercs**](games/mercs/README.md) (1990, CPS-1) | `mercs` (World 900302), `mercsur1` (USA 900302), `mercsj` (Japan 900302) | Run-and-gun on an upright screen: three players, or four with the port's own, a mission to start at, score attack, stage and model viewers, free play, cheats |
 | [**Saturday Night Slam Masters**](games/slammast/README.md) (1993, CPS-1, early) | `slammastu` (USA 930713) | Wrestling: up to four players, free play, cheats |
 | [**Muscle Bomber Duo**](games/mbombrd/README.md) (1993, CPS-1, early) | `mbombrd` (World 931206) | Wrestling, two against two: up to four players, widescreen, free play, cheats |
@@ -123,10 +124,11 @@ Each game's page has all it does, with pictures.
 
 [Alien vs. Predator](games/avsp/README.md#four-players), [Armored Warriors](games/armwar/README.md#four-players),
 [Cadillacs and Dinosaurs](games/dino/README.md#four-players) (`dino`), [Warriors of
-Fate](games/wof/README.md#four-players), [The King of Dragons](games/kod/README.md#four-players) and
-[Mercs](games/mercs/README.md#four-players) were made for three players; the port adds a fourth. Choose "Four, one
-chute" or "Four, a chute each" (Mercs says "slot") in the Board page's **Players** setting: the fourth has its own panel and "4P" cursor, credits and place in the high scores, and the enemies come as for
-three.
+Fate](games/wof/README.md#four-players), [The King of Dragons](games/kod/README.md#four-players), [Knights of
+the Round](games/knights/README.md#four-players) and [Mercs](games/mercs/README.md#four-players) were made for three
+players; the port adds a fourth. Choose "Four, one chute" or "Four, a chute each" (Mercs says "slot") in the Board
+page's **Players** setting: the fourth has its own panel and "4P" cursor, credits and place in the high scores, and the
+enemies come as for three.
 
 ## Training mode
 
@@ -369,7 +371,7 @@ The repository holds no game data and nothing derived from it.
 
 This project is not affiliated with, endorsed by, or sponsored by Capcom or Marvel. *Street Fighter*, *Super Puzzle
 Fighter*, *Super Gem Fighter*, *Pocket Fighter*, *Vampire Savior*, *Vampire Hunter*, *Night Warriors*, *Darkstalkers*, *Mega Man*,
-*Ghouls'n Ghosts*, *Strider*, *Magic Sword*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Nemo*, *Mega Twins*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Eco Fighters*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
+*Ghouls'n Ghosts*, *Strider*, *Magic Sword*, *Captain Commando*, *Carrier Air Wing*, *The King of Dragons*, *Knights of the Round*, *Cyberbots*, *Giga Wing*, *Mars Matrix*, *Battle Circuit*, *Progear*, *Nemo*, *Mega Twins*, *Three Wonders*, *Quiz & Dragons*, *Dynasty Wars*, *Dimahoo*, *U.N. Squadron*, *1941: Counter Attack*, *Eco Fighters*, *Varth: Operation Thunderstorm*, *19XX: The War Against Destiny* and *1944: The Loop Master* are trademarks of Capcom Co., Ltd.; *X-Men*, *Marvel Super Heroes*,
 *The Punisher* and their characters are trademarks of Marvel Characters, Inc.; *Alien vs. Predator*, *Cadillacs and Dinosaurs*,
 *Willow*, *Warriors of Fate*, *Pang! 3*, *Puzz Loop 2*, *Mighty! Pang* and *Dungeons & Dragons* are trademarks of their owners; "CPS-1", "CPS-2" and "QSound" are names and trademarks of their
 owners, used here only to say what the programs work with.

@@ -94,6 +94,7 @@ the in-game menu.
 | Ghouls n Ghosts Japan | `daimakair` |
 | Giga Wing | `gigawing` |
 | Hyper Street Fighter II | `hsf2` |
+| Knights of the Round | `knights` |
 | Magic Sword | `msword` |
 | Mars Matrix | `mmatrix` |
 | Marvel Super Heroes | `msh` |
