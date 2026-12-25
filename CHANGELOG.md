@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Marvel vs. Capcom, Cross Fever**: Start after a match is won gives the winner back at once, as on the board. It went
+  into a taunt first when held for more than a frame, which cost the time for another combo.
 - **A menu while watching a match**: Esc (or the gamepad's menu button) opens a menu for spectators, where it only asked
   whether to stop: Network stats (the match's ping), text sizes, overlay opacity, names, chat, the picture and the sound.
   Only your own screen changes, and the match goes on.
