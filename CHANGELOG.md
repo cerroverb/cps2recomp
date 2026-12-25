@@ -94,6 +94,12 @@
 - **A model viewer for the shooters** (`shmup/model.cpp`), and a training mode for one whose player has a vitality and no ships.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
 
+- **Puzz Loop 2** (early; `games/pzloop2`, set `pzloop2`, CPS-2, Europe 010302): Mitchell's puzzle game of 2001 of balls that roll to the
+  middle, for one player or two against each other, at one machine or online, with its four modes (Stage, Panic, Versus, Power). A start
+  at any of the 45 stages of its map, score attack, attract mode, the stage viewer and a model viewer (the two gunners and the winged
+  beast), free play (the board's own), cheats (no game over, slower balls, fewer colours), the custom soundtrack with its songs named, the
+  three rankings kept from one play to the next and the board's settings on the Board page.
+
 - **Mighty! Pang** (early; `games/mpang`, set `mpang`, CPS-2, Europe 001010): Mitchell's game of 2000 of balls to split, for one or two
   players together, at one machine or online, with its three modes (Tour, Panic, Expert). A start at any stage of the Tour, score
   attack, attract mode, the stage viewer and a model viewer (the two hunters and three animals), hit boxes, free play (the board's own),
