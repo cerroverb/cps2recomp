@@ -1819,6 +1819,7 @@ inline constexpr recomp::i18n::Entry kKorean[] = {
     {"Stage behind", "뒤쪽 스테이지"},
     {"Shadows and the rest", "그림자와 나머지"},
     {"Panel", "상태 표시"},
+    {"Stars", "별"},
     {"Scroll screen", "스크롤 화면"},
     {"Objects", "오브젝트"},
     {"Left stick / arrows / drag: turn", "왼쪽 스틱 / 방향키 / 드래그: 회전"},

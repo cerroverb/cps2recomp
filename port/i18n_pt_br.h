@@ -1819,6 +1819,7 @@ inline constexpr recomp::i18n::Entry kPortuguese[] = {
     {"Stage behind", "Cenário atrás"},
     {"Shadows and the rest", "Sombras e o resto"},
     {"Panel", "Painel"},
+    {"Stars", "Estrelas"},
     {"Scroll screen", "Tela de rolagem"},
     {"Objects", "Objetos"},
     {"Left stick / arrows / drag: turn", "Analógico esq. / setas / arrastar: girar"},
