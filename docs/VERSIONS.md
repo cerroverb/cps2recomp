@@ -1,6 +1,6 @@
 # Regions and patches
 
-Every ROM set CPS-2 Recomp plays: 157 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
+Every ROM set CPS-2 Recomp plays: 158 of Capcom's, 1 community game, 56 patched ones, and 5 mods. No game files and no patches are
 included.
 
 <!-- Made by tools/versions.py from games/*/game.cfg and games/*/patched/*.cfg: change those, not this. -->
@@ -137,6 +137,7 @@ regions: they run on the same program, and play as the board plays in that regio
 | [Giga Wing](../games/gigawing/README.md) | `gigawing` (USA 990222) | `gigawinga` (Asia 990222), `gigawingh` (Hispanic 990222), `gigawingb` (Brazil 990222), `gigawingj` (Japan 990223) |
 | [Mars Matrix](../games/mmatrix/README.md) | `mmatrix` (USA 000412) | `mmatrixa` (Asia 000412), `mmatrixj` (Japan 000412) |
 | [Mighty! Pang](../games/mpang/README.md) | `mpang` (Europe 001010) | – |
+| [Pang! 3](../games/pang3/README.md) | `pang3` (Europe 950601) | – |
 | [Progear](../games/progear/README.md) | `progearu` (USA 010117) | `progeara` (Asia 010117), `progear` (Europe 010117) |
 | [Progear Japan](../games/progearj/README.md) | `progearj` (Japan 010117) | – |
 | [Puzz Loop 2](../games/pzloop2/README.md) | `pzloop2` (Europe 010302) | – |
