@@ -4,6 +4,33 @@
 
 - **Your own music on Android**: **Add music…** on a game's page, under Sound, copies the files you pick into that game's
   soundtrack folder. The Choose… button that was there did nothing.
+- **A menu while watching a match**: Esc (or the gamepad's menu button) opens a menu for spectators, where it only asked
+  whether to stop: Network stats (the match's ping), text sizes, overlay opacity, names, chat, the picture and the sound.
+  Only your own screen changes, and the match goes on.
+- **The text over the game is larger, and you choose its size**: online names, network stats, notices, the FPS counter and
+  the timer were in tiny letters. **Overlay text** (Display) has Small, Medium (the usual), Large and Extra large, all made
+  of the game's own pixels, so they read on a CRT too. Every letter has a dark outline and the panels are a little darker.
+  A match's code is always Large or more. Chat text has the same sizes.
+- **Network stats take up less room**: Simple is one line at the bottom, the ping and how much it varies (JIT). Detailed adds
+  rollbacks and each player's delay and run-ahead, in words. The spectator count shows for a few seconds as someone comes
+  or goes, not all match.
+- **The online ping is the real one**: it could say 0 ms between players near each other, and be up to a frame (17 ms) off
+  for anyone, as each packet was timed when the game next read it. It is now timed as it comes.
+- **Network stats** show the jitter to a tenth of a millisecond.
+- **A better model viewer**: it is worked from a panel beside the character, with your controller. Step through an animation
+  a frame at a time (each with how long the game shows it), move the view, hide the panel, and save the picture or the
+  whole animation from it. Start hands you the character, and Start again gives the panel back. White, black, grey and green
+  backgrounds. The whole character is always seen (Stage in front is gone), and the viewer starts afresh each time. The
+  character stays in the middle while an animation plays.
+- **Model viewer, the Darkstalkers and the X-Men and Marvel games**: Play all no longer goes on to things that are not
+  animations, which made the character disappear for good or ended the round. Darkstalkers' Demitri had no animations at all.
+  In Darkstalkers and Night Warriors a throw no longer carries the character away. In Vampire Hunter 2 four of Demitri's,
+  which reset the game, are left out.
+- **Super Gem Fighter Mini Mix, model viewer**: the costumes are in their own colours (Sakura's bunny suit, Morrigan's nurse,
+  Ibuki's penguin), where they were drawn in the character's usual ones, and Play all goes through every animation: it
+  stopped at the first gap in a character's list, so many were never shown.
+- **Armored Warriors, model viewer**: on Stage 1 (1) it opens once the mech has landed, not with some fifteen seconds of empty
+  space first.
 - **QSound as the chip makes it.** On the board every voice goes through the chip's own filters and delays, which is what
   gives QSound its wide stereo; the port only panned it between left and right. With the chip's program (`dl-1425.bin`, in
   many ROM sets, or in a `qsound.zip` or `qsound_hle.zip` beside yours) the sound is now the same as that program's, sample
@@ -14,6 +41,8 @@
   layers are the stage, each fighter and the panel, or the board's own. No browser, and nothing saved but the photos.
 - **Play in 3D** (same page; Start or P in View in 3D): the game goes on like that, from the angle chosen, with the health
   bars flat on the screen in the fighting games that tell them apart. Only the picture is changed. Not online.
+- **CRT DOS shaders** (Shader): three of Retro Crisis' presets, a sharp computer monitor made for a 4K screen: clean, dirty
+  (softer, the colours bleeding) and with scanlines.
 - **Mono sound** (Sound): left and right played together, the same in both ears, so that with one earbud in nothing is
   missed. Recordings stay stereo.
 - Opening a game executable without arguments uses the launcher’s saved ROM path and settings. If the set is missing, the launcher opens that game’s setup page.
