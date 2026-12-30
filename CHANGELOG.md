@@ -6,6 +6,8 @@
   Windows, and puts the desktop back at the end. CRT picture works there too. Before, it only took a mode the system listed.
 - **How the computer player works** ([docs/COMPUTER_PLAYER.md](docs/COMPUTER_PLAYER.md)): the design the Vampire Savior and Alpha games share,
   where each game's notes are, and how to teach it a new mode.
+- **One Input delay on the Online page**: it was there twice, and Your input delay, under In a match, won over the other. A delay chosen
+  there is kept.
 
 ## 2.9.0
 

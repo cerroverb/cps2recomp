@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 cps2recomp contributors. Part of cps2recomp.
-"""Check the delay actually negotiated by two local MVC processes with isolated launcher/game settings."""
+"""Check the delay actually negotiated by two local MVC processes with isolated launcher settings."""
 import argparse
 from pathlib import Path
 import re
@@ -13,9 +13,8 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def play(work, program, rom, global_delay, game_delay, cli, expected):
-    # An untouched dropdown uses index zero; numeric choices are stored with an offset of one.
-    (work / 'game.ini').write_text(f'[features]\nonline_host_delay={0 if game_delay is None else game_delay + 1}\n')
+def play(work, program, rom, global_delay, cli, expected):
+    (work / 'game.ini').write_text('')
     prefs = work / 'user/CPS-2 Recomp/launcher.ini'
     prefs.write_text('[online]\n' + ('' if global_delay is None else f'delay={global_delay}\n'))
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as available:
@@ -34,7 +33,7 @@ def play(work, program, rom, global_delay, game_delay, cli, expected):
     pattern = rf'the match is on: .*\({expected} frames? of delay\)'
     if host.returncode or guest.returncode or not all(re.search(pattern, log) for log in (host_log, guest.stderr)):
         raise RuntimeError(f'expected {expected} frames on both peers\n{host_log}\n{guest.stderr}')
-    print(f'PASS {global_delay=} {game_delay=} {cli=} → {expected} frames on both peers', flush=True)
+    print(f'PASS {global_delay=} {cli=} → {expected} frames on both peers', flush=True)
 
 
 def main():
@@ -51,12 +50,11 @@ def main():
         (work / 'portable.txt').touch()
         (work / 'user/CPS-2 Recomp').mkdir(parents=True)
         for case in (
-            (None, None, [], 2),
-            (5, None, [], 5),
-            (0, None, [], 0),
-            (5, None, ['--launcher-net-delay', '5'], 5),
-            (5, 3, ['--launcher-net-delay', '5'], 3),
-            (5, 3, ['--net-delay', '0', '--launcher-net-delay', '5'], 0),
+            (None, [], 2),
+            (5, [], 5),
+            (0, [], 0),
+            (5, ['--launcher-net-delay', '5'], 5),
+            (5, ['--net-delay', '0', '--launcher-net-delay', '5'], 0),
         ):
             play(work, program, args.rom.resolve(), *case)
 
