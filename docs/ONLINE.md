@@ -71,7 +71,7 @@ who has it. Direct address hosting with `--net-service off` bypasses the service
 
 **Your input delay.** Each player chooses their own, as on Fightcade: it holds back that player's own controls, in
 every match they host or join, and the other player's choice is theirs. An explicit `--net-delay N` wins, including
-zero. Otherwise it is **Input delay** on the launcher's Online page (0–8 frames, two unless chosen), the same in every
+zero. Otherwise it is **Input delay** on the launcher's Online page (0–8 frames, 0 unless chosen), the same in every
 game. Each machine says its delay as it joins, and it holds for the
 whole match. A larger value adds your own response time and gives the other machines more time to receive your
 inputs: fewer of your moves are corrected on their screens. For a distant group, compare the same route and match with two delay settings and record
