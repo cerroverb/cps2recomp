@@ -13,6 +13,8 @@ mode, online play with rollback, widescreen and new modes.
 
 **[Get started →](#getting-started)** · **[The games](#the-games)** · **[Pictures](#pictures)**
 
+![The title screens of the games](docs/screenshots/titles.jpg)
+
 **No game files are included.** You need your own copy of each game: its arcade ROM set (a CPS-2 game's with its key
 file). Only the versions named below work for each game, and this project cannot help you get one.
 [`dat/cps2recomp.dat`](dat/cps2recomp.dat) (also included in every release download) lists every set and the files each
