@@ -626,7 +626,7 @@ launcher::Description describe_game(const GameInfo& game) {
     d.saves_folder = true;
     // (the custom soundtrack's files: port/soundtrack.h)
     d.folders = {{"soundtrack", "Custom soundtrack",
-                  "Your own music, played in place of the board's music while the Custom soundtrack feature is on: a folder of music "
+                  "Your own music, played in place of the board's music when Soundtrack on its Sound page is My music: a folder of music "
                   "plays as a playlist, or files named as the songs.txt the game writes there replace those songs. None chosen: the "
                   "soundtrack folder in the game's own folder. CPS+ soundtrack packs (.cpk files) go here too, or in the soundtracks "
                   "folder beside launcher.ini, for every game: choose one on the game's Sound page.",
@@ -636,7 +636,7 @@ launcher::Description describe_game(const GameInfo& game) {
     d.folders[0].add_folder = "soundtrack"; // (Port::SoundtrackFolder)
     d.folders[0].add_detail =
         "Your own music (.ogg, .flac, .mp3, .wav), copied into this game's soundtrack folder and played in place of the board's "
-        "music while the Custom soundtrack feature is on: as a playlist, or files named as in docs/SONGS.md replace those songs. "
+        "music when Soundtrack on its Sound page is My music: as a playlist, or files named as in docs/SONGS.md replace those songs. "
         "CPS+ soundtrack packs (.cpk files) go here too: choose one on the game's Sound page.";
     // (online play: port/netplay.h)
     d.online = {"--host", "--join", 7845, true,
@@ -900,7 +900,8 @@ const launcher::Collection& launcher::describe_collection() {
             // number here, so one that came later goes at the end)
             {"shader", "Shader", "Every game through the same shader, or each as its own Display page has it. For this run only.",
              {"Off", "CRT Geom", "CRT Lottes", "CRT Royale", "CRT Guest", "CRT Light", "Scanlines: light", "Scanlines: strong", "Scanlines: OSSC",
-              "Scanlines: dark", "xBRZ", "ScaleFX", "Your own", "As each game is set", "CRT DOS: clean", "CRT DOS: dirty", "CRT DOS: scanlines"},
+              "Scanlines: dark", "xBRZ", "ScaleFX", "Your own", "As each game is set", "CRT DOS: clean", "CRT DOS: dirty", "CRT DOS: scanlines",
+              "Cathode"},
              13},
             // (port/zoom.h: --zoom 1:3, the camera on both fighters from the start; 1:4, by their distance)
             {"zoom", "Zoom", "Both fighters: in every game the camera follows the two fighters, as close as they allow (the zoom's L3 and R3 "
@@ -946,8 +947,8 @@ const launcher::Collection& launcher::describe_collection() {
             if (values[9] != 13) {
                 static const char* const kShaders[] = {"off", "crt", "crt-lottes", "crt-royale", "crt-guest", "crt-light", "scanlines-light",
                     "scanlines-strong", "scanlines-ossc", "scanlines-dark", "xbrz", "scalefx", "your-own", "", "crt-dos-clean",
-                    "crt-dos-dirty", "crt-dos-scanlines"};
-                give(std::string("display_shader=") + kShaders[std::clamp(values[9], 0, 16)]);
+                    "crt-dos-dirty", "crt-dos-scanlines", "cathode"};
+                give(std::string("display_shader=") + kShaders[std::clamp(values[9], 0, 17)]);
             }
             if (!display.empty()) {
                 args.push_back("--features");
